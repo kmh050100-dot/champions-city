@@ -1,0 +1,2491 @@
+/* /var/www/html/assets/css/style.css */
+
+/* ✅ FONT (Pretendard) */
+@import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/pretendardvariable.css");
+
+:root{
+  --font-main: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", Roboto, "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", Arial, sans-serif;
+}
+
+/* ===== Base ===== */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; 
+  overflow-x: hidden;
+  -webkit-overflow-scrolling: touch;}
+body{
+  font-family: var(--font-main);
+  background: #fff;
+  color: #111;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+button, input, textarea, select{ font-family: var(--font-main); }
+
+.count-num,
+.blink-phone,
+.footer__call,
+.topbar__callText{
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum";
+}
+
+a { color: inherit; text-decoration: none; }
+img { width: 100%; height: auto; display: block; }
+
+/* ===== Topbar ===== */
+.topbar{
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 90;
+  background: transparent;
+  transition: background 180ms ease, box-shadow 180ms ease, backdrop-filter 180ms ease;
+}
+.topbar.is-scrolled{
+  background: rgba(255,255,255,0.82);
+  box-shadow: 0 14px 40px rgba(0,0,0,0.10);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(0,0,0,0.06);
+}
+
+/* ✅✅✅ 여기부터 핵심 수정 */
+.topbar__inner{
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 28px 90px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: nowrap;
+}
+
+.topbar__left{
+  display:flex;
+  align-items:center;
+  gap:14px;
+  min-width:0;
+  flex: 1 1 auto;
+}
+
+.topbar__logo{ width:250px; height:auto; object-fit:contain; }
+.topbar__site{ display:grid; gap:2px; min-width:0; }
+
+/* ✅ 현장명 */
+.topbar__siteSub{
+  font-size: 24px;
+  font-weight: 1000;
+  color:#fff;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 55vw;
+  text-shadow: 0 10px 26px rgba(255, 255, 255, 0.7);
+}
+
+.topbar__call{
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  padding:0;
+  background:transparent;
+  border:0;
+
+  color:#111;
+
+  margin-left: auto;
+  white-space: nowrap;
+  flex: 0 0 auto;
+
+  text-shadow: 0 10px 26px rgba(255, 255, 255, 0.7);
+}
+/* ✅✅✅ 핵심 수정 끝 */
+
+/* ✅ 아이콘/번호 (여기 매우 중요: img는 font-size 안 먹어서 width/height로 고정) */
+.topbar__callIcon{
+  width: 34px;
+  height: 34px;
+  object-fit: contain;
+  flex: 0 0 auto;
+}
+.topbar__callText{ font-weight:1000; font-size:34px; letter-spacing:-0.02em; }
+
+/* =========================================================
+   ✅ 상단 전화번호 1초마다 색 변경 (검정 ↔ 네이비)
+========================================================= */
+@keyframes phoneBlink{
+  0%,49% { color:#111; }
+  50%,100% { color:#6f0512; }
+}
+.topbar__callText{
+  animation: phoneBlink 1s infinite steps(1,end);
+}
+
+@keyframes blinkPhone{
+  0%,49% { filter:none; transform: translateY(0); opacity:1; }
+  50%,100% { filter: drop-shadow(0 0 10px rgba(255,0,0,0.35)); transform: translateY(-0.5px); opacity:0.85; }
+}
+.blink-phone{ display:inline-block; animation: blinkPhone 0.9s infinite ease-in-out; }
+
+/* ===== Hero ===== */
+.hero{
+  position: relative;
+  width: 100%;
+
+  /* 수정 */
+  min-height: 100svh;
+  height: auto;
+
+  overflow: hidden;
+}
+.hero__bg{
+  position:absolute;
+  inset:0;
+  background: url("../images/hero.png") center/cover no-repeat;
+  transform: scale(1.10);
+  animation: heroZoomOut 8.5s ease-out infinite alternate;
+  will-change: transform;
+}
+.hero::before{
+  content:"";
+  position:absolute;
+  left:0; right:0; top:0;
+  height: 180px;
+  background: linear-gradient(to bottom, rgba(255, 255, 255, 0.2), rgba(0,0,0,0));
+  z-index:1;
+  pointer-events:none;
+}
+@keyframes heroZoomOut { from{transform:scale(1.10);} to{transform:scale(1.00);} }
+.hero__titleWrap{
+  position:absolute;
+  left:0; right:0;
+  top:45%;
+  transform: translateY(-50%);
+  display:flex;
+  justify-content:center;
+  padding:0 16px;
+  pointer-events:none;
+  z-index:2;
+}
+.hero__titleImg{
+  width: min(650px, 72vw);
+  height:auto;
+  filter: drop-shadow(0 8px 18px rgba(0,0,0,0.35));
+}
+.hero__scroll{
+  position:absolute;
+  left:50%;
+  bottom:18px;
+  transform: translateX(-50%);
+  width:40px; height:40px;
+  border-radius:999px;
+  background: rgba(255,255,255,0.85);
+  display:grid;
+  place-items:center;
+  color:#6f0512;
+  font-weight:900;
+  border:1px solid rgba(0,0,0,0.08);
+  z-index:2;
+}
+
+/* ===== Stack ===== */
+.stack{ width:100%; }
+
+/* ✅ 스크롤 등장 모션 기본값 */
+.section-img{
+  width:100%;
+  height:auto;
+  display:block;
+  margin: 0 0 18px;
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 520ms ease, transform 520ms ease;
+  will-change: opacity, transform;
+}
+.section-img.is-inview{
+  opacity: 1;
+  transform: translateY(0);
+}
+
+#section01{ scroll-margin-top: 120px; }
+@media (min-width: 901px){
+  .section-img{
+    width: min(1100px, 92vw);
+    margin: 0 auto 18px;
+    border-radius: 0;
+  }
+}
+
+/* ===== Inline Reservation ===== */
+.inline-resv{
+  background:#fff;
+  padding: 26px 0 28px;
+  border-top: 1px solid rgba(0,0,0,0.06);
+  border-bottom: 1px solid rgba(0,0,0,0.06);
+}
+.inline-resv--first{ padding-top: 34px; }
+.inline-resv__inner{
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+.inline-resv__title{
+  margin: 0 0 14px;
+  text-align:center;
+  font-size: 30px;
+  font-weight: 1000;
+  color:#6f0512;
+  letter-spacing: -0.02em;
+}
+
+/* ===== Form ===== */
+.form{ display:grid; gap:10px; }
+.input, .textarea{
+  width:100%;
+  padding: 12px 12px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  font-size: 14px;
+  outline:none;
+}
+.textarea{ min-height: 92px; resize: vertical; }
+.grid2{ display:grid; grid-template-columns: 1fr 1fr; gap:10px; }
+@media (max-width: 720px){ .grid2{ grid-template-columns: 1fr; } }
+
+.checkbox-row{
+  display:flex;
+  gap:8px;
+  align-items:center;
+  font-size:13px;
+  color:#333;
+}
+.agree-row{
+  display:flex;
+  align-items:center;
+  justify-content: space-between;
+  gap:10px;
+}
+.linklike{
+  border:0;
+  background:transparent;
+  color:#111;
+  font-size:13px;
+  font-weight:800;
+  cursor:pointer;
+  padding: 6px 8px;
+  border-radius: 8px;
+}
+.linklike:hover{ background: rgba(0,0,0,0.05); }
+
+.submit-btn{
+  margin-top: 6px;
+  height: 56px;
+  border:0;
+  border-radius: 999px;
+  background:#6f0512;
+  color:#fff;
+  font-size:16px;
+  font-weight:1000;
+  cursor:pointer;
+}
+
+/* ===== (추가) Media Section (Video) ===== */
+.media-section{
+  background:#fff;
+  padding: 46px 0 54px;
+  border-top: 1px solid rgba(0,0,0,0.06);
+  border-bottom: 1px solid rgba(0,0,0,0.06);
+}
+.media-section__inner{
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 0 16px;
+  text-align:center;
+}
+.media-section__title{
+  margin:0 0 10px;
+  font-size:28px;
+  font-weight:1000;
+  color:#6f0512;
+  letter-spacing: -0.02em;
+}
+.media-section__desc{
+  margin:0 0 20px;
+  font-size:14px;
+  color:#666;
+}
+.media-video{
+  width:100%;
+  border-radius: 0;
+  overflow:hidden;
+  box-shadow: 0 18px 55px rgba(0,0,0,0.16);
+  background:#000;
+
+  position: relative;
+  isolation: isolate;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.media-video iframe{
+  width:100%;
+  aspect-ratio:16/9;
+  border:0;
+  display:block;
+}
+.media-section__note{
+  margin: 10px 0 0;
+  font-size:12px;
+  color:#888;
+}
+
+/* ===== PC right rail ===== */
+.pc-rail{ display:block; }
+.float-rail{
+  position: fixed;
+  right: 18px;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index:55;
+  display:flex;
+  flex-direction: column;
+  gap:10px;
+}
+.float-btn{
+  width: 70px;
+  height: 70px;
+  border-radius: 20px;
+  display:grid;
+  place-items:center;
+  background:#6f0512;
+  color:#fff;
+  font-size:13px;
+  font-weight:900;
+  border:0;
+  cursor:pointer;
+  box-shadow: 0 14px 40px rgba(0,0,0,0.18);
+}
+
+/* ===== Count balloon ===== */
+.count-balloon{
+  position: fixed;
+  right: 105px;
+  top: calc(50% - 120px);
+  z-index:56;
+  background:#fff;
+  border-radius: 16px;
+  padding: 14px 14px 14px 16px;
+  box-shadow: 0 18px 60px rgba(0,0,0,0.18);
+  display:flex;
+  align-items:center;
+  gap:10px;
+  max-width: min(420px, calc(100vw - 150px));
+}
+.count-balloon.is-hidden{ display:none; }
+.count-balloon__text{ font-size:14px; font-weight:800; color:#111; line-height:1.3; }
+.count-num{ font-weight:1000; animation: blinkCount 0.8s infinite ease-in-out; }
+@keyframes blinkCount{
+  0%,49% { color:#ff2b2b; filter: drop-shadow(0 0 10px rgba(255,0,0,0.35)); }
+  50%,100% { color:#111; filter:none; }
+}
+.count-balloon__close{
+  width:30px; height:30px;
+  border-radius:999px;
+  border:0;
+  background:#f1f1f1;
+  cursor:pointer;
+  font-size:16px;
+  font-weight:900;
+  display:grid;
+  place-items:center;
+}
+.count-balloon__tail{
+  position:absolute;
+  right:-10px;
+  top:22px;
+  width:18px; height:18px;
+  background:#fff;
+  transform: rotate(45deg);
+  box-shadow: 10px -10px 30px rgba(0,0,0,0.06);
+}
+
+/* ===== Mobile bottom bar ===== */
+.m-bottombar{
+  display:none;
+  position: fixed;
+  left:0; right:0; bottom:0;
+  z-index:70;
+  height:72px;
+  background:#0b0f0e;
+  border-top: 1px solid rgba(255,255,255,0.12);
+}
+.m-btn{
+  width:33.33%;
+  border:0;
+  background:transparent;
+  color:#fff;
+  font-weight:900;
+  font-size:13px;
+  display:grid;
+  place-items:center;
+  gap:0px;
+  cursor:pointer;
+}
+.m-btn--green{ background:#6f0512; }
+.m-btn--dark{ background:#000000; }
+.m-ico{ width:20px!important; height:20px!important; object-fit:contain; display:inline-block; }
+
+.count-balloon--mobile{
+  position:absolute;
+  right:12px;
+  bottom:86px;
+  top:auto;
+  max-width: min(420px, calc(100vw - 24px));
+}
+.count-balloon--mobile .count-balloon__tail{
+  right:26px;
+  top:auto;
+  bottom:-8px;
+  transform: rotate(45deg);
+}
+
+@media (max-width: 900px){
+  .pc-rail{ display:none; }
+  .m-bottombar{ display:flex; }
+  body{ padding-bottom: 72px; }
+  #section01{ scroll-margin-top: 98px; }
+
+  .topbar__inner{ padding: 18px 14px 10px; }
+  .topbar__logo{ width: 160px; }
+
+  .topbar__siteSub{ font-size: 16px; max-width: 52vw; }
+
+  /* 모바일 상단 전화 영역 */
+  .topbar__callIcon{ width: 22px; height: 22px; }
+  .topbar__callText{ font-size: 25px; }
+
+  .hero{
+    min-height: 0;
+    height: 120vw;
+    max-height: none;
+  }
+
+  .hero__bg{
+    background-size: cover;
+    background-position: center center;
+  }
+
+  .hero::before{ height: 140px; }
+
+  .media-section__title{ font-size:22px; }
+}
+
+/* 초소형 기기 안전망 */
+@media (max-width: 420px){
+  .topbar__inner{ padding: 14px 12px 8px; }
+  .topbar__logo{ width: 140px; }
+  .topbar__callText{ font-size: 22px; }
+}
+
+/* ===== Overlay + Modal ===== */
+.overlay{
+  position: fixed;
+  inset:0;
+  background: rgba(0,0,0,0.55);
+  z-index:100;
+  display:none;
+}
+.overlay.is-open{ display:block; }
+
+.modal{
+  position: fixed;
+  right:24px;
+  top:50%;
+  transform: translateY(-50%);
+  width: min(420px, calc(100vw - 48px));
+  background:#fff;
+  border-radius: 18px;
+  z-index:110;
+  display:none;
+  box-shadow: 0 30px 80px rgba(0,0,0,0.35);
+  overflow:hidden;
+}
+.modal.is-open{ display:block; }
+
+.modal__head{
+  padding: 18px 18px 12px;
+  display:flex;
+  align-items:center;
+  justify-content: space-between;
+  gap:10px;
+}
+.modal__title{
+  margin:0;
+  font-size:22px;
+  font-weight:1000;
+  color:#6f0512;
+}
+.modal__close{
+  width:34px; height:34px;
+  border-radius: 10px;
+  border:0;
+  background:#f1f1f1;
+  cursor:pointer;
+  font-size:18px;
+  font-weight:1000;
+}
+.modal__body{ padding: 0 18px 18px; }
+
+.modal--privacy{ width: min(520px, calc(100vw - 48px)); }
+.privacy-box{
+  border: 1px solid #e7e7e7;
+  background:#fafafa;
+  border-radius: 14px;
+  padding: 14px;
+}
+.privacy-p{
+  margin: 0 0 10px;
+  font-size:13px;
+  line-height:1.6;
+  color:#222;
+}
+
+
+
+/* ===== Footer ===== */
+.footer{
+  background:#f2f2f2;          /* 밝은 회색 배경 */
+  color:#1f2f40;               /* 기본 글자 네이비 */
+  padding: 140px 16px 130px;   /* PC용 넓은 여백 */
+}
+.footer__inner{
+  max-width: 980px;
+  margin: 0 auto;
+  display:grid;
+  justify-items:center;
+  text-align:center;
+  gap:24px;
+}
+.footer__logo{
+  width: 240px;
+  height:auto;
+  object-fit: contain;
+  filter: drop-shadow(0 10px 24px rgba(0,0,0,0.25));
+}
+.footer__meta{
+  display:grid;
+  gap:6px;
+  font-size:22px;
+  opacity:0.95;
+  line-height:1.7;
+}
+.footer__row{
+  display:flex;
+  gap:10px;
+  justify-content:center;
+  flex-wrap:wrap;
+}
+.footer__row .k{ font-weight:900; }
+.footer__row .v{ opacity:0.95; }
+.footer__callTitle{
+  margin-top: 8px;
+  margin-bottom: 4px;
+  font-weight:500;
+  font-size:40px;
+  color:#1a2d3f;
+  opacity:0.95;
+}
+.footer__call{
+  margin-top:0;
+  font-size:54px;
+  font-weight:1000;
+  letter-spacing: -0.02em;
+  color:#0f2b45;
+}
+
+/* ✅✅✅ 모바일에서 푸터 안 깨지게 “자동 축소” (가장 중요) */
+@media (max-width: 900px){
+  .footer{
+    padding: 64px 16px 88px;      /* 모바일: 여백 줄이기 */
+  }
+  .footer__inner{
+    gap: 16px;
+  }
+  .footer__logo{
+    width: min(180px, 55vw);      /* 420px 고정 방지 */
+    filter: none;
+  }
+  .footer__meta{
+    font-size: 14px;              /* 22px → 14px */
+    line-height: 1.65;
+    gap: 8px;
+  }
+  .footer__row{
+    gap: 6px;
+  }
+  .footer__callTitle{
+    font-size: 22px;              /* 40px → 22px */
+    margin-top: 6px;
+    margin-bottom: 2px;
+  }
+  .footer__call{
+    font-size: 34px;              /* 54px → 34px */
+  }
+}
+@media (max-width: 420px){
+  .footer__meta{ font-size: 13px; }
+  .footer__call{ font-size: 30px; }
+}
+
+/* =========================
+   스샷형 방문예약 폼
+========================= */
+.mh-resv{
+  background:#efefef;
+  padding: 28px 0 34px;
+  border-top: 1px solid rgba(0,0,0,0.06);
+  border-bottom: 1px solid rgba(0,0,0,0.06);
+}
+.mh-resv__inner{
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+.mh-resv__title{
+  margin:0;
+  text-align:center;
+  font-size:34px;
+  font-weight:1000;
+  letter-spacing: -0.04em;
+  color:#111;
+}
+.mh-resv__sub{
+  margin: 10px 0 18px;
+  text-align:center;
+  font-size:14px;
+  color:#666;
+}
+.mh-info{
+  margin: 0 auto 18px;
+  border: 1px solid rgba(0,0,0,0.08);
+  background:#fff;
+}
+.mh-info__row{
+  display:grid;
+  grid-template-columns: 180px 1fr;
+  border-top: 1px solid rgba(0,0,0,0.08);
+}
+.mh-info__row:first-child{ border-top:none; }
+.mh-info__label{
+  background:#6f0512;
+  color:#fff;
+  font-weight:1000;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding: 18px 10px;
+}
+.mh-info__value{
+  background:#f7f7f7;
+  padding: 14px 18px;
+}
+.mh-info__main{ font-weight:1000; color:#111; margin-bottom: 6px; }
+.mh-info__note{ font-size:12px; color:#444; }
+.mh-bullets{
+  margin:0;
+  padding-left: 18px;
+  color:#222;
+  font-size:13px;
+  line-height:1.55;
+}
+
+.mh-form{ margin: 0 auto; }
+.mh-step{
+  margin: 14px 0 10px;
+  background:#6f0512;
+  color:#fff;
+  font-weight:1000;
+  text-align:center;
+  padding: 12px 14px;
+  font-size:13px;
+  letter-spacing: -0.02em;
+}
+.mh-fields{
+  display:grid;
+  grid-template-columns: 1fr 1fr;
+  gap:12px;
+  background:#f7f7f7;
+  border: 1px solid rgba(0,0,0,0.08);
+  padding: 14px;
+}
+.mh-input{
+  width:100%;
+  height:46px;
+  border: 1px solid rgba(0,0,0,0.12);
+  background:#fff;
+  padding: 0 12px;
+  font-size:14px;
+  border-radius: 12px;
+  outline:none;
+}
+.mh-grid{
+  display:grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap:14px;
+  background:#f7f7f7;
+  border: 1px solid rgba(0,0,0,0.08);
+  padding: 14px;
+}
+.mh-cal{
+  background:#fff;
+  border: 1px solid rgba(0,0,0,0.10);
+}
+.mh-cal__head{
+  display:grid;
+  grid-template-columns: 46px 1fr 46px;
+  align-items:center;
+  border-bottom: 1px solid rgba(0,0,0,0.10);
+}
+.mh-cal__nav{
+  height:44px;
+  border:0;
+  background:transparent;
+  font-size:18px;
+  cursor:pointer;
+}
+.mh-cal__month{
+  text-align:center;
+  font-weight:1000;
+  padding: 10px 0;
+}
+.mh-cal__wrap{ padding: 10px; }
+.mh-cal__dow{
+  display:grid;
+  grid-template-columns: repeat(7, 1fr);
+  font-weight:900;
+  color:#333;
+  text-align:center;
+  font-size:12px;
+  margin-bottom: 6px;
+}
+.mh-cal__days{
+  display:grid;
+  grid-template-columns: repeat(7, 1fr);
+  border: 1px solid rgba(0,0,0,0.10);
+  min-height: 252px;
+}
+.mh-day{
+  height:42px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  border-right: 1px solid rgba(0,0,0,0.10);
+  border-bottom: 1px solid rgba(0,0,0,0.10);
+  font-size:13px;
+  cursor:pointer;
+  user-select:none;
+  background:#fff;
+}
+.mh-day:nth-child(7n){ border-right:none; }
+.mh-day.is-empty{ background:#fafafa; cursor: default; }
+.mh-day.is-disabled{ color:#bbb; background:#f5f5f5; cursor:not-allowed; }
+.mh-day.is-selected{ background:#6f0512; color:#fff; font-weight:1000; }
+
+.mh-time{
+  background:#fff;
+  border: 1px solid rgba(0,0,0,0.10);
+  padding: 12px;
+}
+.mh-time__title{ font-weight:1000; margin: 4px 0 10px; }
+.mh-time__grid{
+  display:grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px 12px;
+}
+.mh-radio{
+  display:flex;
+  align-items:center;
+  gap:8px;
+  font-size:13px;
+  cursor:pointer;
+  user-select:none;
+}
+.mh-submit{
+  width:220px;
+  height:54px;
+  margin: 18px auto 0;
+  display:block;
+  border:0;
+  background:#6f0512;
+  color:#fff;
+  font-weight:1000;
+  font-size:16px;
+  cursor:pointer;
+  border-radius: 999px;
+}
+
+@media (max-width: 900px){
+  .mh-resv__title{ font-size: 28px; }
+  .mh-info__row{ grid-template-columns: 1fr; }
+  .mh-info__label{ justify-content:flex-start; padding: 14px 16px; }
+  .mh-info__value{ padding: 12px 16px; }
+  .mh-fields{ grid-template-columns: 1fr; }
+  .mh-grid{ grid-template-columns: 1fr; }
+  .mh-time__grid{ grid-template-columns: repeat(2, 1fr); }
+}
+
+/* ===== 모바일에서 현장명 숨김 ===== */
+@media (max-width: 900px){
+  .topbar__site{ display:none; }
+}
+
+/* =========================================================
+   ✅ (완성) Unit Slider - 버튼 안 사라지게 최종 고정
+========================================================= */
+.unit-slider{
+  background:#f4f7fb;
+  padding: 48px 0 58px;
+  border-top: 1px solid rgba(0,0,0,0.06);
+}
+.unit-slider__inner{
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 16px;
+  text-align:center;
+}
+.unit-slider__title{
+  margin:0 0 10px;
+  font-size:28px;
+  font-weight:1000;
+  color:#6f0512;
+  letter-spacing:-0.02em;
+}
+.unit-slider__desc{
+  margin:0 0 18px;
+  font-size:14px;
+  color:#666;
+}
+
+.unit-slider__shell{
+  position: relative;
+  max-width: 1100px;
+  margin: 0 auto;
+  overflow: visible;
+  padding: 0 64px;
+}
+
+.unit-slider__wrap{
+  overflow-x: auto;
+  overflow-y: hidden;
+  white-space: nowrap;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+  scroll-behavior: smooth;
+  padding: 10px 6px 14px;
+  border-radius: 18px;
+  position: relative;
+  z-index: 1;
+}
+.unit-slider__wrap::-webkit-scrollbar{ display:none; }
+
+.unit-slider__track{
+  display:flex;
+  gap:16px;
+  align-items:stretch;
+  padding: 2px;
+  width: max-content;
+}
+.unit-slider__track img{
+  flex: 0 0 85%;
+  max-width: 85%;
+  scroll-snap-align: center;
+  border-radius: 0;
+  box-shadow: 0 16px 45px rgba(0,0,0,0.18);
+  background:#fff;
+  object-fit: contain;
+  max-height: 52vh;
+}
+
+.unit-nav{
+  position:absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 54px;
+  height: 54px;
+  border-radius: 999px;
+  border: 1px solid rgba(0,0,0,0.10);
+  background: rgba(255,255,255,0.95);
+  box-shadow: 0 14px 40px rgba(0,0,0,0.22);
+  cursor:pointer;
+
+  font-size: 34px;
+  font-weight: 900;
+  line-height: 1;
+
+  display:grid;
+  place-items:center;
+
+  z-index: 9999;
+  user-select:none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.unit-nav--prev{ left: 14px; }
+.unit-nav--next{ right: 14px; }
+
+.unit-nav.is-disabled{
+  opacity: 0.35;
+  pointer-events: none;
+  filter: grayscale(1);
+}
+
+@media (max-width: 900px){
+  .unit-slider__title{ font-size:22px; }
+
+  .unit-slider__shell{
+    padding: 0 52px;
+  }
+  .unit-nav{
+    width: 46px;
+    height: 46px;
+    font-size: 30px;
+  }
+  .unit-nav--prev{ left: 10px; }
+  .unit-nav--next{ right: 10px; }
+
+  .unit-slider__wrap{ padding: 10px 0 14px; }
+
+  .unit-slider__track img{
+    flex: 0 0 78vw !important;
+    max-width: 78vw !important;
+    height: auto;
+    max-height: 44vh;
+  }
+}
+
+@media (min-width: 901px){
+  .unit-slider__track img{
+    flex: 0 0 420px;
+    max-width: 420px;
+  }
+}
+
+.unit-slider__note{
+  margin: 10px 0 0;
+  font-size:12px;
+  color:#888;
+}
+
+/* =========================
+   ✅ 멀티 팝업
+========================= */
+.multi-popup{
+  position: fixed;
+  inset:0;
+  z-index:99999;
+  display:none;
+}
+
+.multi-popup.is-open{
+  display:block;
+}
+
+.multi-popup__overlay{
+  position:absolute;
+  inset:0;
+  background: rgba(0,0,0,0.75);
+  pointer-events: auto;   /* 🔥 클릭 가능하게 */
+}
+
+/* 컨테이너 */
+.multi-popup__wrap{
+  position:relative;
+  z-index:2;
+  height:100%;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:16px;
+  padding:20px;
+  flex-wrap:wrap;
+}
+
+/* 팝업 개별 */
+.popup-item{
+  position:relative;
+  width: calc(25% - 16px);
+  max-width:380px;
+  background:#fff;
+  border-radius:0;
+  overflow:hidden;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.4);
+}
+
+/* 이미지 비율 유지 */
+.popup-item img{
+  width:100%;
+  height:auto;
+  display:block;
+}
+
+/* 닫기 버튼 */
+.popup-close{
+  position:absolute;
+  top:6px;
+  right:6px;
+  width:30px;
+  height:30px;
+  border-radius:50%;
+  border:0;
+  background: rgba(0,0,0,0.7);
+  color:#fff;
+  font-size:18px;
+  cursor:pointer;
+}
+
+/* =========================
+   📱 모바일 (1개씩)
+========================= */
+@media (max-width: 768px){
+
+  .multi-popup__wrap{
+    position:relative;
+  }
+
+  .popup-item{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform: translate(-50%, -50%);
+    
+    width:80%;
+    max-width:300px;
+
+    /* 겹치게 */
+    z-index:1;
+  }
+
+  /* 순서대로 쌓기 */
+  .popup-item:nth-child(1){ z-index:4; }
+  .popup-item:nth-child(2){ z-index:3; }
+  .popup-item:nth-child(3){ z-index:2; }
+  .popup-item:nth-child(4){ z-index:1; }
+}
+
+/* =========================
+   🎬 전체 팝업 슬라이드 다운
+========================= */
+
+.multi-popup{
+  position: fixed;
+  inset:0;
+  z-index:99999;
+
+  display:none;          /* 🔥 display로 제어 */
+}
+
+/* 열릴 때 */
+.multi-popup.is-open{
+  display:block;
+}
+
+.multi-popup__footer {
+  position: fixed;       /* 🔥 absolute → fixed */
+  bottom: 20px;          /* 🔥 top 제거 */
+  left: 50%;
+  transform: translateX(-50%);
+
+  display: flex;
+  gap: 12px;
+  align-items: center;
+
+  color: #fff;
+  font-size: 11px;
+  z-index: 100000;       /* 🔥 팝업 위에 확실히 */
+}
+
+.multi-popup__footer button {
+  font-size: 11px;    /* 🔥 버튼 글씨도 같이 */
+}
+
+.multi-popup__footer label {
+  color: #fff;
+}
+
+.popup-all-close {
+  background: #fff;
+  color: #000;
+  border: none;
+  padding: 6px 12px;
+  cursor: pointer;
+}
+
+@media (max-width: 768px){
+  .multi-popup{
+    height: 100%;
+    overflow-y: auto;
+  }
+}
+
+/* =========================================================
+   방문예약 팝업 모바일
+   상도 엑소디움 ZIP 모바일 크기 기준
+========================================================= */
+/* =========================================================
+   방문예약 팝업 최종 디자인
+   PC + 모바일 공통
+========================================================= */
+
+/* 기존 오른쪽 사이드 모달 위치 무시 */
+#reservationModal.reservation-modal {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  right: auto;
+
+  width: 470px;
+  max-width: calc(100vw - 30px);
+
+  margin: 0;
+  padding: 0;
+
+  transform: translate(-50%, -50%);
+
+  background: #f7f7f7;
+  border: 1px solid #07185b;
+  border-radius: 27px;
+
+  box-shadow: 0 25px 70px rgba(0, 0, 0, 0.35);
+
+  overflow: hidden;
+  z-index: 110;
+}
+
+/* JS에서 is-open이 붙을 때 표시 */
+#reservationModal.reservation-modal.is-open {
+  display: block;
+}
+
+#reservationModal .reservation-box {
+  display: block;
+  width: 100%;
+  padding: 28px 30px 30px;
+}
+
+#reservationModal .reservation-heading {
+  position: relative;
+  width: 100%;
+  margin: 0 0 13px;
+}
+
+#reservationModal .reservation-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  margin: 0;
+  padding: 0;
+
+  color: #6f0512;
+  font-size: 28px;
+  line-height: 1.15;
+  font-weight: 900;
+  letter-spacing: -1.4px;
+}
+
+#reservationModal .reservation-title-icon {
+  display: block;
+  width: 19px;
+  height: 19px;
+
+  flex: 0 0 19px;
+
+  border: 1px solid #6f0512;
+
+  background:
+    repeating-linear-gradient(
+      45deg,
+      transparent 0,
+      transparent 2px,
+      #6f0512 2px,
+      #6f0512 3px
+    );
+}
+
+#reservationModal .reservation-description {
+  margin: 7px 0 0;
+  padding: 0;
+
+  color: #333;
+  font-size: 14px;
+  line-height: 1.4;
+  font-weight: 400;
+  letter-spacing: -0.4px;
+}
+
+#reservationModal .reservation-required {
+  position: absolute;
+  top: 25px;
+  right: 0;
+
+  color: #d00000;
+  font-size: 14px;
+  line-height: 1;
+  font-weight: 800;
+}
+
+#reservationModal .reservation-form {
+  display: block;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+#reservationModal .reservation-row {
+  display: flex;
+  align-items: center;
+
+  width: 100%;
+  height: 48px;
+
+  margin: 0 0 10px;
+  padding: 0;
+
+  background: #fff;
+  border: 1px solid #999;
+  border-radius: 7px;
+
+  overflow: hidden;
+}
+
+#reservationModal .reservation-label {
+  display: flex;
+  align-items: center;
+
+  width: 99px;
+  height: 100%;
+
+  padding: 0 0 0 13px;
+
+  color: #222;
+  font-size: 15px;
+  font-weight: 400;
+  white-space: nowrap;
+
+  flex: 0 0 99px;
+}
+
+#reservationModal .reservation-label b {
+  margin-right: 2px;
+  color: #d00000;
+  font-weight: 500;
+}
+
+#reservationModal .reservation-row input {
+  display: block;
+
+  width: 100%;
+  min-width: 0;
+  height: 100%;
+
+  margin: 0;
+  padding: 0 12px;
+
+  border: 0;
+  border-radius: 0;
+  outline: 0;
+
+  background: transparent;
+  box-shadow: none;
+
+  color: #222;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+#reservationModal .reservation-row input::placeholder {
+  color: #a5abad;
+  opacity: 1;
+  font-weight: 600;
+}
+
+#reservationModal .reservation-row input[type="date"] {
+  color: #9ca2a5;
+}
+
+#reservationModal .reservation-agree {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+
+  width: 100%;
+
+  margin: 15px 0 19px;
+  padding: 0;
+
+  color: #222;
+  font-size: 15px;
+  line-height: 1.35;
+  font-weight: 600;
+  letter-spacing: -0.6px;
+}
+
+#reservationModal .reservation-agree > input {
+  appearance: auto;
+  -webkit-appearance: checkbox;
+
+  display: block;
+
+  width: 18px;
+  height: 18px;
+
+  margin: 0;
+  padding: 0;
+
+  accent-color: #1673c9;
+
+  flex: 0 0 18px;
+}
+
+#reservationModal .reservation-agree > span {
+  display: inline;
+  margin: 0;
+  padding: 0;
+}
+
+#reservationModal .reservation-privacy-button {
+  display: inline;
+
+  margin: 0;
+  padding: 0;
+
+  border: 0;
+  background: transparent;
+
+  color: #222;
+  font-family: inherit;
+  font-size: inherit;
+  line-height: inherit;
+  font-weight: 800;
+
+  cursor: pointer;
+}
+
+#reservationModal .reservation-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+#reservationModal .reservation-actions button {
+  display: block;
+
+  width: 100%;
+  height: 60px;
+
+  margin: 0;
+  padding: 0;
+
+  border: 0;
+  border-radius: 7px;
+
+  font-family: inherit;
+  font-size: 18px;
+  line-height: 1;
+  font-weight: 800;
+
+  cursor: pointer;
+}
+
+#reservationModal .reservation-submit {
+  background: #6f0512;
+  color: #fff;
+}
+
+#reservationModal .reservation-close {
+  background: #a5a5a5;
+  color: #fff;
+}
+
+
+/* =========================================================
+   모바일 화면
+========================================================= */
+
+@media (max-width: 900px) {
+
+  #reservationModal.reservation-modal {
+    top: 50%;
+    left: 50%;
+    right: auto;
+
+    width: calc(100vw - 26px);
+    max-width: 470px;
+
+    max-height: calc(100dvh - 30px);
+
+    transform: translate(-50%, -50%);
+
+    border-radius: 22px;
+
+    overflow-x: hidden;
+    overflow-y: auto;
+  }
+
+  #reservationModal .reservation-box {
+    padding: 20px 19px 22px;
+  }
+
+  #reservationModal .reservation-heading {
+    margin-bottom: 11px;
+  }
+
+  #reservationModal .reservation-title {
+    gap: 8px;
+
+    font-size: 23px;
+    line-height: 1.1;
+    letter-spacing: -1px;
+  }
+
+  #reservationModal .reservation-title-icon {
+    width: 17px;
+    height: 17px;
+
+    flex-basis: 17px;
+  }
+
+  #reservationModal .reservation-description {
+    margin-top: 6px;
+    font-size: 12px;
+  }
+
+  #reservationModal .reservation-required {
+    top: 22px;
+    right: 0;
+
+    font-size: 12px;
+  }
+
+  #reservationModal .reservation-row {
+    height: 43px;
+    margin-bottom: 8px;
+    border-radius: 6px;
+  }
+
+  #reservationModal .reservation-label {
+    width: 84px;
+    padding-left: 10px;
+
+    font-size: 13px;
+
+    flex-basis: 84px;
+  }
+
+  #reservationModal .reservation-row input {
+    padding: 0 8px;
+    font-size: 13px;
+  }
+
+  #reservationModal .reservation-row input::placeholder {
+    font-size: 13px;
+  }
+
+  #reservationModal .reservation-agree {
+    justify-content: flex-start;
+    gap: 5px;
+
+    margin: 12px 0 14px;
+
+    font-size: 12px;
+    line-height: 1.3;
+    letter-spacing: -0.65px;
+
+    white-space: nowrap;
+  }
+
+  #reservationModal .reservation-agree > input {
+    width: 15px;
+    height: 15px;
+
+    flex-basis: 15px;
+  }
+
+  #reservationModal .reservation-actions {
+    gap: 8px;
+  }
+
+  #reservationModal .reservation-actions button {
+    height: 51px;
+
+    border-radius: 6px;
+
+    font-size: 15px;
+  }
+}
+
+
+/* 폭이 매우 좁은 휴대전화 */
+@media (max-width: 360px) {
+
+  #reservationModal.reservation-modal {
+    width: calc(100vw - 18px);
+  }
+
+  #reservationModal .reservation-box {
+    padding: 17px 14px 18px;
+  }
+
+  #reservationModal .reservation-title {
+    font-size: 21px;
+  }
+
+  #reservationModal .reservation-required {
+    top: 20px;
+    font-size: 11px;
+  }
+
+  #reservationModal .reservation-label {
+    width: 76px;
+    flex-basis: 76px;
+    font-size: 12px;
+  }
+
+  #reservationModal .reservation-row input,
+  #reservationModal .reservation-row input::placeholder {
+    font-size: 12px;
+  }
+
+  #reservationModal .reservation-agree {
+    font-size: 10.5px;
+    letter-spacing: -0.7px;
+  }
+
+  #reservationModal .reservation-actions button {
+    height: 47px;
+    font-size: 14px;
+  }
+}
+
+
+
+@media (max-width: 900px) {
+
+  #reservationModal.reservation-modal {
+    left: 50% !important;
+    right: auto !important;
+    top: 50% !important;
+
+    width: 334px !important;
+    max-width: 88vw !important;
+
+    max-height: calc(100vh - 24px) !important;
+
+    transform: translate(-50%, -50%) !important;
+
+    border: 1px solid #07145a !important;
+    border-radius: 20px !important;
+
+    overflow-y: auto !important;
+    overflow-x: hidden !important;
+  }
+
+  #reservationModal .reservation-box {
+    width: 100% !important;
+    padding: 20px 20px 23px !important;
+  }
+
+  #reservationModal .reservation-heading {
+    margin-bottom: 12px !important;
+  }
+
+  #reservationModal .reservation-title {
+    gap: 7px !important;
+
+    font-size: 24px !important;
+    line-height: 1 !important;
+    letter-spacing: -1px !important;
+  }
+
+  #reservationModal .reservation-title-icon {
+    width: 18px !important;
+    height: 18px !important;
+
+    flex: 0 0 18px !important;
+  }
+
+  #reservationModal .reservation-description {
+    margin: 7px 0 0 !important;
+
+    font-size: 12px !important;
+    line-height: 1.3 !important;
+  }
+
+  #reservationModal .reservation-required {
+    top: 19px !important;
+    right: 0 !important;
+
+    font-size: 12px !important;
+  }
+
+  #reservationModal .reservation-row {
+    height: 40px !important;
+
+    margin-bottom: 9px !important;
+
+    border-radius: 5px !important;
+  }
+
+  #reservationModal .reservation-label {
+    width: 88px !important;
+
+    padding-left: 10px !important;
+
+    font-size: 13px !important;
+  }
+
+  #reservationModal .reservation-row input {
+    height: 100% !important;
+
+    padding: 0 8px !important;
+
+    font-size: 13px !important;
+  }
+
+  #reservationModal .reservation-row input::placeholder {
+    font-size: 13px !important;
+  }
+
+  #reservationModal .reservation-agree {
+    gap: 4px !important;
+
+    margin: 12px 0 14px !important;
+
+    font-size: 12px !important;
+    line-height: 1.35 !important;
+    letter-spacing: -0.6px !important;
+
+    white-space: nowrap !important;
+  }
+
+  #reservationModal .reservation-agree input {
+    width: 14px !important;
+    height: 14px !important;
+
+    flex: 0 0 14px !important;
+  }
+
+  #reservationModal .reservation-privacy-button {
+    font-size: 12px !important;
+  }
+
+  #reservationModal .reservation-actions {
+    gap: 8px !important;
+  }
+
+  #reservationModal .reservation-actions button {
+    height: 50px !important;
+
+    border-radius: 6px !important;
+
+    font-size: 15px !important;
+  }
+}
+
+/* =========================================================
+   메인 화면 관심고객등록
+   PC 가로형 / 모바일 세로형
+========================================================= */
+
+.main-customer-form {
+  width: 100%;
+  padding: 48px 20px;
+
+  background: #f5f6f5;
+  border: 0;
+}
+
+.main-customer-card {
+  width: 100%;
+  max-width: 1180px;
+
+  margin: 0 auto;
+  padding: 0;
+
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+/* 제목 영역 */
+.main-customer-heading {
+  position: relative;
+
+  width: 100%;
+  max-width: 1180px;
+
+  margin: 0 auto 20px;
+}
+
+.main-customer-title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+
+  margin: 0;
+
+  color: #6f0512;
+  font-size: 32px;
+  line-height: 1.2;
+  font-weight: 900;
+  letter-spacing: -1.5px;
+}
+
+.main-customer-icon {
+  display: block;
+
+  width: 20px;
+  height: 20px;
+
+  flex: 0 0 20px;
+
+  border: 1px solid #6f0512;
+
+  background:
+    repeating-linear-gradient(
+      45deg,
+      transparent 0,
+      transparent 2px,
+      #6f0512 2px,
+      #6f0512 3px
+    );
+}
+
+.main-customer-description {
+  margin: 7px 0 0;
+
+  color: #555;
+  font-size: 14px;
+  line-height: 1.4;
+  text-align: center;
+}
+
+.main-customer-required {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+
+  color: #d00000;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+/* PC 폼 가로형 */
+.main-customer-fields {
+  display: grid;
+  grid-template-columns:
+    minmax(190px, 1fr)
+    minmax(240px, 1.25fr)
+    minmax(210px, 1fr)
+    minmax(180px, 0.9fr);
+
+  gap: 12px;
+
+  width: 100%;
+  max-width: 1180px;
+
+  margin: 0 auto;
+  padding: 0;
+}
+
+/* 입력칸 */
+.main-customer-row {
+  display: flex;
+  align-items: center;
+
+  width: 100%;
+  height: 56px;
+
+  margin: 0;
+  padding: 0;
+
+  background: #fff;
+  border: 1px solid #d6d6d6;
+  border-radius: 8px;
+
+  overflow: hidden;
+}
+
+.main-customer-label {
+  display: flex;
+  align-items: center;
+
+  width: 82px;
+  height: 100%;
+
+  padding-left: 14px;
+
+  color: #222;
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+
+  flex: 0 0 82px;
+}
+
+.main-customer-label b {
+  margin-right: 2px;
+
+  color: #d00000;
+  font-weight: 600;
+}
+
+.main-customer-row input {
+  display: block;
+
+  width: 100%;
+  min-width: 0;
+  height: 100%;
+
+  margin: 0;
+  padding: 0 12px;
+
+  border: 0;
+  border-radius: 0;
+  outline: 0;
+
+  background: transparent;
+  box-shadow: none;
+
+  color: #222;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.main-customer-row input::placeholder {
+  color: #a4aaac;
+  opacity: 1;
+}
+
+.main-customer-row input[type="date"] {
+  color: #767d80;
+}
+
+/* 동의 영역은 다음 줄 전체 */
+.main-customer-agree {
+  grid-column: 1 / 4;
+
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 7px;
+
+  min-height: 48px;
+
+  margin: 2px 0 0;
+  padding: 0 4px;
+
+  color: #333;
+  font-size: 14px;
+  line-height: 1.35;
+  font-weight: 600;
+}
+
+.main-customer-agree > input {
+  width: 18px;
+  height: 18px;
+
+  margin: 0;
+
+  accent-color: #6f0512;
+
+  flex: 0 0 18px;
+}
+
+.main-customer-privacy {
+  display: inline;
+
+  margin: 0;
+  padding: 0;
+
+  border: 0;
+  background: transparent;
+
+  color: #222;
+  font-family: inherit;
+  font-size: inherit;
+  line-height: inherit;
+  font-weight: 800;
+
+  cursor: pointer;
+}
+
+/* 등록 버튼 */
+.main-customer-submit {
+  grid-column: 4 / 5;
+  grid-row: 2;
+
+  display: block;
+
+  width: 100%;
+  height: 48px;
+
+  margin: 2px 0 0;
+  padding: 0;
+
+  border: 0;
+  border-radius: 8px;
+
+  background: #6f0512;
+  color: #fff;
+
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 900;
+
+  cursor: pointer;
+}
+
+.main-customer-submit:hover {
+  background: #00382e;
+}
+
+
+/* =========================================================
+   태블릿
+========================================================= */
+
+@media (max-width: 1000px) and (min-width: 701px) {
+
+  .main-customer-form {
+    padding: 40px 24px;
+  }
+
+  .main-customer-fields {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .main-customer-agree {
+    grid-column: 1 / 2;
+  }
+
+  .main-customer-submit {
+    grid-column: 2 / 3;
+    grid-row: auto;
+  }
+}
+
+
+/* =========================================================
+   모바일
+========================================================= */
+
+@media (max-width: 700px) {
+
+  .main-customer-form {
+    padding: 28px 14px 32px;
+  }
+
+  .main-customer-card {
+    width: 100%;
+    max-width: 500px;
+  }
+
+  .main-customer-heading {
+    margin-bottom: 16px;
+  }
+
+  .main-customer-title {
+    justify-content: center;
+    gap: 8px;
+
+    font-size: 25px;
+    letter-spacing: -1px;
+  }
+
+  .main-customer-icon {
+    width: 18px;
+    height: 18px;
+
+    flex-basis: 18px;
+  }
+
+  .main-customer-description {
+    margin-top: 6px;
+
+    font-size: 13px;
+    text-align: center;
+  }
+
+  .main-customer-required {
+    right: 0;
+    bottom: 1px;
+
+    font-size: 11px;
+  }
+
+  .main-customer-fields {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+
+    width: 100%;
+  }
+
+  .main-customer-row {
+    height: 50px;
+
+    border-radius: 7px;
+  }
+
+  .main-customer-label {
+    width: 90px;
+
+    padding-left: 12px;
+
+    font-size: 13px;
+
+    flex-basis: 90px;
+  }
+
+  .main-customer-row input {
+    padding: 0 10px;
+
+    font-size: 14px;
+  }
+
+  .main-customer-agree {
+    grid-column: auto;
+
+    min-height: auto;
+
+    margin: 3px 0 2px;
+    padding: 0;
+
+    font-size: 12px;
+    line-height: 1.4;
+
+    white-space: normal;
+  }
+
+  .main-customer-agree > input {
+    width: 16px;
+    height: 16px;
+
+    flex-basis: 16px;
+  }
+
+  .main-customer-submit {
+    grid-column: auto;
+    grid-row: auto;
+
+    height: 54px;
+
+    margin: 0;
+
+    border-radius: 8px;
+
+    font-size: 16px;
+  }
+}
+
+
+/* 매우 좁은 모바일 */
+@media (max-width: 360px) {
+
+  .main-customer-form {
+    padding-right: 10px;
+    padding-left: 10px;
+  }
+
+  .main-customer-title {
+    font-size: 22px;
+  }
+
+  .main-customer-required {
+    font-size: 10px;
+  }
+
+  .main-customer-label {
+    width: 78px;
+    flex-basis: 78px;
+
+    padding-left: 9px;
+
+    font-size: 12px;
+  }
+
+  .main-customer-row input,
+  .main-customer-row input::placeholder {
+    font-size: 12px;
+  }
+
+  .main-customer-agree {
+    font-size: 11px;
+  }
+}
+
+/* =========================================================
+   메인 관심고객등록 PC 최종 수정
+   모바일 디자인은 기존 그대로 유지
+========================================================= */
+
+@media (min-width: 901px) {
+
+  .main-customer-form {
+    padding: 64px 30px 70px;
+    background: #f5f6f5;
+  }
+
+  .main-customer-card {
+    width: 100%;
+    max-width: 900px;
+
+    margin: 0 auto;
+    padding: 0;
+
+    background: transparent;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+  }
+
+  .main-customer-heading {
+    width: 100%;
+    max-width: 900px;
+
+    margin: 0 auto 28px;
+  }
+
+  .main-customer-title {
+    justify-content: center;
+    gap: 12px;
+
+    font-size: 38px;
+    line-height: 1.2;
+    letter-spacing: -1.8px;
+  }
+
+  .main-customer-icon {
+    width: 24px;
+    height: 24px;
+
+    flex: 0 0 24px;
+
+    border-width: 2px;
+  }
+
+  .main-customer-description {
+    margin-top: 10px;
+
+    font-size: 17px;
+    line-height: 1.5;
+    text-align: center;
+  }
+
+  .main-customer-required {
+    right: 0;
+    bottom: 3px;
+
+    font-size: 15px;
+  }
+
+  /* PC에서도 입력칸 한 줄씩 */
+  .main-customer-fields {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 15px;
+
+    width: 100%;
+    max-width: 900px;
+
+    margin: 0 auto;
+  }
+
+  .main-customer-row {
+    width: 100%;
+    height: 68px;
+
+    margin: 0;
+
+    border: 2px solid #c7c7c7;
+    border-radius: 10px;
+
+    background: #fff;
+  }
+
+  .main-customer-row:focus-within {
+    border-color: #6f0512;
+    box-shadow: 0 0 0 3px rgba(1, 69, 56, 0.1);
+  }
+
+  .main-customer-label {
+    width: 145px;
+
+    padding-left: 24px;
+
+    font-size: 18px;
+    font-weight: 700;
+
+    flex: 0 0 145px;
+  }
+
+  .main-customer-label b {
+    margin-right: 4px;
+    font-size: 18px;
+  }
+
+  .main-customer-row input {
+    padding: 0 20px;
+
+    font-size: 18px;
+    font-weight: 600;
+  }
+
+  .main-customer-row input::placeholder {
+    font-size: 18px;
+  }
+
+  .main-customer-agree {
+    grid-column: auto;
+
+    justify-content: flex-start;
+
+    min-height: 54px;
+
+    margin: 3px 0 0;
+    padding: 0 5px;
+
+    font-size: 16px;
+    line-height: 1.45;
+  }
+
+  .main-customer-agree > input {
+    width: 21px;
+    height: 21px;
+
+    flex: 0 0 21px;
+  }
+
+  .main-customer-submit {
+    grid-column: auto;
+    grid-row: auto;
+
+    width: 100%;
+    height: 66px;
+
+    margin: 0;
+
+    border-radius: 10px;
+
+    font-size: 20px;
+    font-weight: 900;
+  }
+}
+
+
+/* =========================================================
+   ✅ 민희 소장 페이지 추가 스타일 (네이버 폼 예약·관심고객등록)
+========================================================= */
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
+
+/* 관심고객등록 → 네이버 폼 CTA */
+.mc-cta {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  display: grid;
+  gap: 12px;
+}
+.mc-cta__primary {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  min-height: 62px;
+  padding: 12px 20px;
+  border-radius: 10px;
+  background: #6f0512;
+  color: #fff;
+  font-size: 19px;
+  font-weight: 900;
+  letter-spacing: -0.02em;
+  text-align: center;
+  box-shadow: 0 12px 28px rgba(111,5,18,0.22);
+  transition: background 180ms ease, transform 180ms ease;
+}
+.mc-cta__primary:hover { background: #8a0a19; transform: translateY(-1px); }
+.mc-cta__sub {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+.mc-cta__ghost {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 52px;
+  padding: 10px 14px;
+  border: 2px solid #6f0512;
+  border-radius: 10px;
+  background: #fff;
+  color: #6f0512;
+  font-size: 15px;
+  font-weight: 800;
+  text-align: center;
+}
+.mc-cta__ghost:hover { background: #6f0512; color: #fff; }
+.mc-cta__note {
+  margin: 2px 0 0;
+  text-align: center;
+  font-size: 13px;
+  line-height: 1.6;
+  color: #666;
+  word-break: keep-all;
+}
+.mc-cta__note strong { color: #6f0512; }
+@media (max-width: 700px) {
+  .mc-cta__primary { min-height: 56px; font-size: 16px; padding: 10px 14px; }
+  .mc-cta__sub { grid-template-columns: 1fr; gap: 9px; }
+  .mc-cta__ghost { min-height: 48px; font-size: 14px; }
+  .mc-cta__note { font-size: 12px; }
+}
+
+/* 모델하우스 방문예약 → 네이버 폼 임베드 */
+.mh-naver {
+  width: 100%;
+  margin: 0 auto;
+}
+.mh-naver__bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding: 18px 20px;
+  background: #fff;
+  border: 1px solid rgba(0,0,0,0.08);
+  border-bottom: 0;
+}
+.mh-naver__txt { min-width: 0; flex: 1 1 320px; }
+.mh-naver__txt strong {
+  display: block;
+  font-size: 18px;
+  font-weight: 900;
+  letter-spacing: -0.02em;
+  color: #111;
+}
+.mh-naver__txt span {
+  display: block;
+  margin-top: 4px;
+  font-size: 13px;
+  line-height: 1.55;
+  color: #555;
+  word-break: keep-all;
+}
+.mh-naver__actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  flex: 0 1 auto;
+}
+.mh-naver__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 52px;
+  padding: 0 24px;
+  border-radius: 999px;
+  background: #6f0512;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 900;
+  letter-spacing: -0.02em;
+  text-align: center;
+  box-shadow: 0 10px 26px rgba(111,5,18,0.28);
+  transition: background 180ms ease, transform 180ms ease;
+}
+.mh-naver__btn:hover { background: #8a0a19; transform: translateY(-1px); }
+.mh-naver__call {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 52px;
+  padding: 0 20px;
+  border: 2px solid #6f0512;
+  border-radius: 999px;
+  background: #fff;
+  color: #6f0512;
+  font-size: 15px;
+  font-weight: 900;
+  text-align: center;
+}
+.mh-naver__call:hover { background: #6f0512; color: #fff; }
+.mh-naver__frameWrap {
+  background: #fff;
+  border: 1px solid rgba(0,0,0,0.08);
+  overflow: hidden;
+}
+.mh-naver__frame {
+  display: block;
+  width: 100%;
+  height: 880px;
+  border: 0;
+  background: #fff;
+}
+.mh-naver__fallback {
+  margin: 10px 0 0;
+  text-align: center;
+  font-size: 12px;
+  line-height: 1.6;
+  color: #666;
+}
+.mh-naver__fallback a {
+  color: #6f0512;
+  font-weight: 800;
+  text-decoration: underline;
+}
+@media (max-width: 900px) {
+  .mh-naver__bar { padding: 16px; gap: 12px; }
+  .mh-naver__txt strong { font-size: 16px; }
+  .mh-naver__actions { width: 100%; flex-direction: column; gap: 8px; }
+  .mh-naver__btn, .mh-naver__call { width: 100%; min-height: 50px; padding: 0 14px; font-size: 15px; }
+  .mh-naver__frame { height: 800px; }
+}
+
+/* 푸터 면책 안내 */
+.footer__note {
+  max-width: 860px;
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.7;
+  color: #55657a;
+  word-break: keep-all;
+}
+@media (max-width: 900px) {
+  .footer__note { font-size: 11px; line-height: 1.6; }
+}
+
+/* 모바일 하단 바 링크형 버튼 */
+a.m-btn { text-decoration: none; }
+a.float-btn { text-decoration: none; }

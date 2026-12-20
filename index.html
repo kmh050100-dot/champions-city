@@ -1,1473 +1,336 @@
-<!DOCTYPE html>
-<html lang="ko">
+<!doctype html>
+<html lang="ko" id="top">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>올 뉴 챔피언스시티 1차 | 민희 소장 분양 상담 · 방문예약</title>
-<meta name="description" content="광주 북구 임동 올 뉴 챔피언스시티 1차 3,216세대. 타입별 분양가, 맞춤 견적 계산기, 입지·커뮤니티 안내와 방문예약. 분양 상담 민희 소장 010-3204-0100.">
-<meta name="theme-color" content="#b42800">
-<meta property="og:title" content="올 뉴 챔피언스시티 1차 | 민희 소장 분양 상담 · 방문예약">
-<meta property="og:description" content="광주의 중심에 도시의 미래를 짓다. 1차 3,216세대 · 최고 49층 · 12개동. 분양가·견적 계산·방문예약 안내.">
-<meta property="og:type" content="website">
-<meta property="og:locale" content="ko_KR">
-<script>document.documentElement.className += ' js';</script>
-<style>
-/* ============================================================
-   올 뉴 챔피언스시티 1차 — 분양 상담 페이지 (민희 소장)
-   ============================================================ */
-:root{
-  --burgundy:#b42800;
-  --burgundy-700:#8f1f00;
-  --burgundy-900:#4d1100;
-  --wine:#2a0900;
-  --espresso:#301405;
-  --ink:#22160f;
-  --body:#57493f;
-  --muted:#87766b;
-  --line:#e9ddd3;
-  --line-strong:#d9c6b8;
-  --ivory:#faf6f0;
-  --paper:#ffffff;
-  --sand:#f4ede4;
-  --gold:#c39a5f;
-  --gold-light:#eccf9f;
-  --gold-pale:#f8ecd9;
-  --radius:18px;
-  --shadow:0 18px 44px rgba(48,20,5,.09);
-  --shadow-sm:0 6px 18px rgba(48,20,5,.07);
-  --serif:"Noto Serif KR","Nanum Myeongjo",serif;
-  --sans:"Pretendard","Pretendard Variable",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic","맑은 고딕",sans-serif;
-  --topbar-h:68px;
-}
-*,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{
-  margin:0;
-  background:var(--ivory);
-  color:var(--body);
-  font-family:var(--sans);
-  font-size:16px;
-  line-height:1.7;
-  letter-spacing:-.01em;
-  word-break:keep-all;
-  overflow-wrap:anywhere;
-  padding-bottom:env(safe-area-inset-bottom);
-}
-h1,h2,h3,h4,p,ul,ol,dl,dd,figure{margin:0}
-ul,ol{padding:0;list-style:none}
-a{color:inherit;text-decoration:none}
-button{font:inherit;color:inherit;cursor:pointer;border:0;background:none;padding:0}
-svg{display:block}
-strong{font-weight:700}
-::selection{background:var(--burgundy);color:#fff}
-:focus-visible{outline:3px solid #e2a24a;outline-offset:3px;border-radius:6px}
-.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
-.skip{position:absolute;left:12px;top:-60px;z-index:200;background:var(--espresso);color:#fff;padding:10px 16px;border-radius:10px;font-weight:700;transition:top .2s}
-.skip:focus{top:10px}
-.container{width:100%;max-width:1180px;margin:0 auto;padding:0 24px}
-.container.narrow{max-width:920px}
-section[id]{scroll-margin-top:calc(var(--topbar-h) + 12px)}
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>올 뉴 챔피언스시티 1차 | 분양 상담 010-3204-0100 · 방문예약</title>
 
-/* ---------- Buttons ---------- */
-.btn{
-  display:inline-flex;align-items:center;justify-content:center;gap:8px;
-  min-height:52px;padding:14px 26px;border-radius:14px;
-  font-weight:800;font-size:16px;letter-spacing:-.02em;line-height:1.2;
-  text-align:center;white-space:nowrap;
-  transition:transform .18s ease, box-shadow .18s ease, background .18s ease, color .18s ease, border-color .18s ease;
-}
-.btn:active{transform:translateY(1px)}
-.btn-primary{background:linear-gradient(135deg,var(--burgundy),var(--burgundy-700));color:#fff;box-shadow:0 10px 24px rgba(180,40,0,.28)}
-.btn-primary:hover{box-shadow:0 14px 30px rgba(180,40,0,.36)}
-.btn-gold{background:linear-gradient(135deg,#f0d2a4,#c9944f);color:#2b0f03;box-shadow:0 10px 24px rgba(0,0,0,.22)}
-.btn-gold:hover{filter:brightness(1.04)}
-.btn-ghost{background:rgba(255,255,255,.06);color:#fff;border:1.5px solid rgba(255,236,214,.5)}
-.btn-ghost:hover{background:rgba(255,255,255,.14)}
-.btn-outline{background:#fff;color:var(--burgundy);border:1.5px solid rgba(180,40,0,.35)}
-.btn-outline:hover{background:#fdf3ea;border-color:var(--burgundy)}
-.btn-sm{min-height:40px;padding:8px 16px;border-radius:11px;font-size:14px}
-.btn-block{width:100%}
+  <meta name="description" content="최고 49층, 최대 3,216세대 광주의 중심에 도시의 미래를 짓다. 올 뉴 챔피언스시티 1차 분양 상담·방문예약 010-3204-0100." />
+  <meta name="theme-color" content="#07182d" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta property="og:site_name" content="올 뉴 챔피언스시티 1차" />
+  <meta property="og:title" content="올 뉴 챔피언스시티 1차 | 분양 상담 010-3204-0100" />
+  <meta property="og:description" content="최고 49층, 최대 3,216세대 광주의 중심에 도시의 미래를 짓다. 방문예약·분양 상담 010-3204-0100." />
+  <meta property="og:url" content="https://kmh050100-dot.github.io/champions-city/" />
+  <meta property="og:image" content="https://kmh050100-dot.github.io/champions-city/assets/images/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="canonical" href="https://kmh050100-dot.github.io/champions-city/" />
 
-/* ---------- Top bar ---------- */
-.topbar{
-  position:fixed;inset:0 0 auto 0;z-index:100;
-  height:var(--topbar-h);
-  background:rgba(255,253,250,.93);
-  -webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);
-  border-bottom:1px solid rgba(48,20,5,.08);
-  transition:box-shadow .25s ease, background .25s ease;
-}
-.topbar.scrolled{box-shadow:0 8px 26px rgba(48,20,5,.1);background:rgba(255,253,250,.98)}
-.topbar-in{height:100%;display:flex;align-items:center;gap:20px}
-.brand{display:flex;align-items:center;gap:10px;flex-shrink:0}
-.brand-sym{height:32px;width:auto}
-.brand-name{font-size:17px;font-weight:800;color:var(--espresso);letter-spacing:-.03em;white-space:nowrap}
-.brand-name .lite{color:var(--burgundy);font-weight:800}
-.nav{display:flex;align-items:center;gap:22px;margin-left:auto}
-.nav a{font-size:14.5px;font-weight:600;color:var(--body);white-space:nowrap;transition:color .15s}
-.nav a:hover{color:var(--burgundy)}
-.topbar-cta{display:flex;align-items:center;gap:12px;flex-shrink:0}
-.top-phone{display:inline-flex;align-items:center;gap:5px;font-weight:800;font-size:15.5px;color:var(--burgundy);white-space:nowrap;letter-spacing:-.01em}
-.top-phone:hover{text-decoration:underline;text-underline-offset:3px}
-@media (max-width:1120px){.nav{display:none}.topbar-in>.topbar-cta{margin-left:auto}}
-
-/* ---------- Hero ---------- */
-.hero{
-  position:relative;overflow:hidden;
-  color:#fff8f0;
-  background:
-    radial-gradient(1100px 560px at 84% 14%, rgba(255,176,104,.30), transparent 62%),
-    radial-gradient(800px 480px at 8% 92%, rgba(255,110,40,.16), transparent 65%),
-    linear-gradient(140deg,#240700 0%,#4e1100 46%,#8c1f00 100%);
-}
-.hero-bg{position:absolute;inset:0;pointer-events:none}
-.hero-sky{position:absolute;left:0;right:0;bottom:0;width:100%;height:76%;min-height:380px}
-.hero-grain{position:absolute;inset:0;opacity:.05;background-image:radial-gradient(rgba(255,255,255,.9) .6px, transparent .7px);background-size:5px 5px}
-.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center;padding:calc(var(--topbar-h) + 64px) 0 44px}
-.eyebrow{display:inline-flex;align-items:center;gap:12px;font-size:12px;font-weight:700;letter-spacing:.32em;color:var(--gold-light);text-transform:uppercase;margin-bottom:22px}
-.eyebrow::before{content:"";display:block;width:34px;height:1px;background:var(--gold-light);opacity:.8}
-.hero h1{font-size:clamp(2.35rem,5.4vw,4.35rem);line-height:1.14;font-weight:800;letter-spacing:-.045em;color:#fffaf3;text-wrap:balance}
-.hero h1 em{font-style:normal;color:#f4cf9b;position:relative;white-space:nowrap}
-.hero h1 em::after{content:"";position:absolute;left:2%;right:2%;bottom:.06em;height:.11em;border-radius:99px;background:linear-gradient(90deg,rgba(240,200,140,.75),rgba(240,200,140,.12))}
-.hero-lead{margin-top:22px;max-width:560px;font-size:clamp(15px,1.5vw,17.5px);line-height:1.75;color:rgba(255,243,231,.86)}
-.hero-meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
-.hero-meta li{
-  display:inline-flex;align-items:center;gap:6px;
-  padding:8px 14px;border-radius:999px;
-  background:rgba(255,255,255,.075);border:1px solid rgba(240,200,140,.32);
-  font-size:13.5px;font-weight:600;color:#fff5e8;letter-spacing:-.01em;
-}
-.hero-meta li b{color:#f6d3a2;font-weight:800}
-.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
-.hero-actions .btn{min-width:190px;min-height:56px;font-size:16.5px}
-.hero-note{margin-top:16px;font-size:12.5px;color:rgba(255,236,218,.62)}
-
-/* hero poster */
-.hero-visual{position:relative;display:flex;justify-content:center}
-.hero-poster{
-  position:relative;width:min(100%,420px);aspect-ratio:4/4.5;
-  border-radius:30px;padding:26px 24px 18px;
-  background:linear-gradient(160deg,rgba(255,255,255,.13),rgba(255,255,255,.03));
-  border:1px solid rgba(240,200,140,.38);
-  -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);
-  box-shadow:0 40px 80px rgba(0,0,0,.32), inset 0 1px 0 rgba(255,255,255,.18);
-}
-.poster-art{width:100%;height:100%}
-.poster-tag{
-  position:absolute;display:flex;flex-direction:column;line-height:1.25;
-  padding:11px 15px;border-radius:14px;
-  background:rgba(30,8,0,.72);border:1px solid rgba(240,200,140,.42);
-  -webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);
-  box-shadow:0 12px 28px rgba(0,0,0,.25);
-}
-.poster-tag b{font-size:19px;font-weight:800;color:#ffe4bf;letter-spacing:-.02em}
-.poster-tag span{font-size:11.5px;color:rgba(255,240,225,.78);letter-spacing:.02em}
-.poster-tag.t1{top:26px;left:-26px}
-.poster-tag.t2{top:44%;right:-22px}
-.poster-tag.t3{bottom:44px;left:-30px}
-
-/* hero stats */
-.hero-stats{
-  position:relative;z-index:2;
-  display:grid;grid-template-columns:repeat(5,1fr);
-  margin:0 auto 46px;
-  background:rgba(255,255,255,.065);
-  border:1px solid rgba(240,200,140,.28);
-  border-radius:20px;
-  -webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);
-  overflow:hidden;
-}
-.hero-stats .stat{padding:22px 20px;border-left:1px solid rgba(240,200,140,.18)}
-.hero-stats .stat:first-child{border-left:0}
-.stat b{display:block;font-size:clamp(1.3rem,2.2vw,1.75rem);font-weight:800;color:#fffaf2;letter-spacing:-.03em;line-height:1.25}
-.stat b small{font-size:.56em;font-weight:700;color:#f0cf9f;margin-left:3px}
-.stat span{display:block;margin-top:4px;font-size:12.5px;color:rgba(255,240,225,.68);letter-spacing:.01em}
-
-/* ---------- Section basics ---------- */
-.section{padding:104px 0;position:relative}
-.section-head{max-width:760px;margin-bottom:48px}
-.section-head.center{margin-left:auto;margin-right:auto;text-align:center}
-.kicker{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.24em;color:var(--burgundy);margin-bottom:14px;text-transform:uppercase}
-.section-head h2{font-size:clamp(1.75rem,3.4vw,2.65rem);font-weight:800;letter-spacing:-.04em;line-height:1.25;color:var(--espresso);text-wrap:balance}
-.section-head h2 .accent{color:var(--burgundy)}
-.section-head .lead{margin-top:16px;font-size:clamp(15px,1.4vw,17px);line-height:1.75;color:var(--body)}
-.section-head .lead strong{color:var(--burgundy);font-weight:700}
-.fine{margin-top:20px;font-size:12.5px;line-height:1.7;color:var(--muted)}
-
-/* reveal */
-.js .reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease, transform .7s cubic-bezier(.2,.7,.2,1)}
-.js .reveal.in{opacity:1;transform:none}
-
-/* ---------- Key points ---------- */
-.points{background:linear-gradient(180deg,#fbf8f3 0%,var(--ivory) 100%)}
-.points-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.point-card{
-  position:relative;overflow:hidden;
-  background:var(--paper);border:1px solid var(--line);border-radius:22px;
-  padding:30px 28px 28px;
-  box-shadow:var(--shadow-sm);
-  transition:transform .25s ease, box-shadow .25s ease, border-color .25s ease;
-}
-.point-card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--line-strong)}
-.point-num{position:absolute;top:14px;right:22px;font-size:46px;font-weight:900;letter-spacing:-.05em;line-height:1;color:rgba(180,40,0,.08);font-family:"Bodoni Moda",Georgia,serif}
-.point-icon{width:50px;height:50px;border-radius:15px;display:flex;align-items:center;justify-content:center;background:linear-gradient(145deg,#fbeee1,#f5e2cf);color:var(--burgundy);margin-bottom:18px}
-.point-icon svg{width:26px;height:26px}
-.point-card h3{font-size:19px;font-weight:800;letter-spacing:-.03em;color:var(--espresso);margin-bottom:8px}
-.point-card p{font-size:14.8px;line-height:1.7;color:var(--body)}
-.point-card p b{color:var(--burgundy);font-weight:700}
-
-/* ---------- Overview ---------- */
-.overview{background:#fff}
-.overview-grid{display:grid;grid-template-columns:.82fr 1.18fr;gap:28px;align-items:start}
-.overview-card{
-  position:relative;overflow:hidden;
-  border-radius:24px;padding:34px 30px 30px;
-  color:#fff6ec;
-  background:radial-gradient(420px 260px at 90% 0%,rgba(255,164,90,.28),transparent 65%),linear-gradient(155deg,#2c0a01,#5c1500 62%,#7d1c00);
-  box-shadow:0 24px 50px rgba(74,17,0,.28);
-}
-.overview-card::after{content:"";position:absolute;right:-70px;bottom:-90px;width:260px;height:260px;border-radius:50%;border:1px solid rgba(240,200,140,.25)}
-.oc-label{font-size:12.5px;letter-spacing:.16em;color:var(--gold-light);font-weight:700}
-.oc-big{margin-top:6px;font-size:clamp(3rem,5vw,4rem);font-weight:800;letter-spacing:-.05em;line-height:1.05;color:#fffaf3}
-.oc-big small{font-size:.34em;font-weight:700;margin-left:6px;color:var(--gold-light);letter-spacing:0}
-.oc-sub{font-size:13.5px;color:rgba(255,238,222,.72)}
-.oc-list{margin:24px 0 26px;border-top:1px solid rgba(240,200,140,.24)}
-.oc-list li{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid rgba(240,200,140,.16);font-size:14px}
-.oc-list span{color:rgba(255,238,222,.66)}
-.oc-list strong{color:#fff3e4;font-weight:700;text-align:right}
-.table-wrap{min-width:0}
-.ov-table{width:100%;border-collapse:separate;border-spacing:0;border:1px solid var(--line);border-radius:20px;overflow:hidden;background:#fff;font-size:15px}
-.ov-table th,.ov-table td{padding:16px 20px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
-.ov-table tr:last-child th,.ov-table tr:last-child td{border-bottom:0}
-.ov-table th{width:172px;background:#faf4ed;color:var(--espresso);font-weight:700;white-space:nowrap}
-.ov-table td{color:var(--ink);font-weight:500}
-.ov-table td .sub{color:var(--muted);font-weight:400;font-size:13.5px}
-.ov-table td strong{color:var(--burgundy)}
-
-/* ---------- Location / tabs ---------- */
-.location{background:var(--sand)}
-.tabs{margin-top:8px}
-.tablist{
-  display:inline-flex;gap:4px;padding:5px;border-radius:999px;
-  background:#fff;border:1px solid var(--line);box-shadow:var(--shadow-sm);
-  max-width:100%;overflow-x:auto;
-}
-.tab{
-  padding:11px 24px;border-radius:999px;font-size:15px;font-weight:700;
-  color:var(--body);white-space:nowrap;transition:background .2s, color .2s;
-}
-.tab:hover{color:var(--burgundy)}
-.tab[aria-selected="true"]{background:linear-gradient(135deg,var(--burgundy),var(--burgundy-700));color:#fff;box-shadow:0 8px 18px rgba(180,40,0,.25)}
-.tabpanel{padding-top:26px}
-.info-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.info-card{
-  background:#fff;border:1px solid var(--line);border-radius:20px;padding:26px 24px;
-  box-shadow:var(--shadow-sm);
-}
-.info-badge{
-  display:inline-block;padding:4px 11px;border-radius:999px;
-  background:var(--gold-pale);color:#8a5a1c;font-size:11.5px;font-weight:800;letter-spacing:.08em;
-  margin-bottom:14px;
-}
-.info-card h3{font-size:17.5px;font-weight:800;letter-spacing:-.03em;color:var(--espresso);margin-bottom:8px}
-.info-card p{font-size:14.5px;line-height:1.72;color:var(--body)}
-.info-card p b{color:var(--burgundy);font-weight:700}
-.tab-note{margin-top:16px;font-size:12.5px;color:var(--muted)}
-.visit-strip{
-  margin-top:30px;display:grid;grid-template-columns:repeat(3,1fr);
-  background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:var(--shadow-sm);
-}
-.visit-strip li{display:flex;gap:12px;align-items:flex-start;padding:20px 22px;border-left:1px solid var(--line)}
-.visit-strip li:first-child{border-left:0}
-.vs-ic{flex:0 0 auto;width:38px;height:38px;border-radius:12px;background:#fbeee1;color:var(--burgundy);display:flex;align-items:center;justify-content:center}
-.vs-ic svg{width:20px;height:20px}
-.visit-strip small{display:block;font-size:12px;color:var(--muted);letter-spacing:.04em}
-.visit-strip strong{display:block;font-size:14.5px;font-weight:700;color:var(--espresso);letter-spacing:-.02em;line-height:1.5}
-.visit-strip a strong:hover{color:var(--burgundy)}
-
-/* ---------- Price ---------- */
-.price{background:var(--ivory)}
-.price-list{display:grid;gap:18px}
-.price-group{
-  background:#fff;border:1px solid var(--line);border-radius:22px;
-  padding:26px 28px 14px;box-shadow:var(--shadow-sm);
-}
-.pg-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:10px 18px;padding-bottom:16px;border-bottom:1px solid var(--line)}
-.pg-head h3{font-size:21px;font-weight:800;letter-spacing:-.035em;color:var(--espresso);line-height:1.3}
-.pg-size{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.06em;color:var(--burgundy);margin-bottom:2px}
-.pg-ext{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:700;color:#8a5a1c;background:var(--gold-pale);padding:6px 12px;border-radius:999px}
-.price-row{
-  width:100%;display:grid;grid-template-columns:minmax(96px,auto) 1fr auto;align-items:center;gap:8px 18px;
-  padding:17px 4px;border-bottom:1px solid var(--line);text-align:left;
-  transition:background .15s ease;border-radius:5px;
-}
-.price-group .price-row:last-child{border-bottom:0}
-.price-row:hover{background:#fdf7f0}
-.pr-type{font-size:16px;font-weight:800;color:var(--espresso);letter-spacing:-.02em}
-.pr-range{font-size:17px;font-weight:700;color:var(--burgundy);letter-spacing:-.02em;text-align:right}
-.pr-go{display:inline-flex;align-items:center;gap:4px;font-size:12.5px;font-weight:700;color:var(--muted);white-space:nowrap;border:1px solid var(--line);padding:5px 10px;border-radius:999px;transition:all .15s}
-.price-row:hover .pr-go{color:var(--burgundy);border-color:rgba(180,40,0,.35);background:#fff}
-.ph-row .pr-range{color:var(--espresso)}
-
-/* ---------- Calculator ---------- */
-.calc{
-  background:
-    radial-gradient(900px 480px at 88% 0%, rgba(255,150,80,.20), transparent 60%),
-    linear-gradient(160deg,#240700 0%,#451000 55%,#6c1800 100%);
-  color:#fff6ec;overflow:hidden;
-}
-.section-head.light .kicker{color:var(--gold-light)}
-.section-head.light h2{color:#fffaf3}
-.section-head.light .lead{color:rgba(255,240,226,.76)}
-.calc-grid{display:grid;grid-template-columns:1.04fr .96fr;gap:24px;align-items:stretch}
-.calc-panel{
-  background:rgba(255,255,255,.065);border:1px solid rgba(240,200,140,.28);
-  border-radius:24px;padding:30px 28px;
-  display:flex;flex-direction:column;gap:26px;
-}
-.calc-label{font-size:13.5px;font-weight:700;color:var(--gold-light);letter-spacing:.02em}
-.calc-chips{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-top:12px}
-.calc-chip{
-  display:flex;flex-direction:column;align-items:flex-start;gap:2px;
-  padding:12px 13px;border-radius:13px;text-align:left;
-  background:rgba(255,255,255,.055);border:1px solid rgba(240,200,140,.22);
-  font-size:15px;font-weight:800;color:#fff4e7;letter-spacing:-.01em;
-  transition:background .15s, border-color .15s, box-shadow .15s;
-}
-.calc-chip small{font-size:11px;font-weight:500;color:rgba(255,236,214,.62);letter-spacing:0}
-.calc-chip:hover{background:rgba(255,255,255,.11)}
-.calc-chip.active{background:linear-gradient(135deg,#f0d2a4,#c9944f);border-color:#f0d2a4;color:#2b0f03;box-shadow:0 8px 20px rgba(0,0,0,.25)}
-.calc-chip.active small{color:rgba(43,15,3,.72)}
-.calc-row-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
-.calc-type-name{font-size:13.5px;font-weight:700;color:rgba(255,240,225,.8)}
-.calc-price{margin-top:8px;font-size:clamp(1.9rem,3.4vw,2.5rem);font-weight:800;letter-spacing:-.045em;line-height:1.2;color:#fffaf3}
-input[type=range]#calcRange{
-  -webkit-appearance:none;appearance:none;width:100%;height:8px;border-radius:999px;
-  margin:20px 0 10px;background:linear-gradient(90deg,var(--gold-light),#c9944f);outline-offset:6px;
-}
-input[type=range]#calcRange::-webkit-slider-thumb{
-  -webkit-appearance:none;appearance:none;width:28px;height:28px;border-radius:50%;
-  background:#fffaf2;border:5px solid var(--burgundy);box-shadow:0 6px 16px rgba(0,0,0,.35);cursor:grab;
-}
-input[type=range]#calcRange::-moz-range-thumb{
-  width:28px;height:28px;border-radius:50%;background:#fffaf2;border:5px solid var(--burgundy);
-  box-shadow:0 6px 16px rgba(0,0,0,.35);cursor:grab;
-}
-.calc-range-ends{display:flex;justify-content:space-between;gap:10px;font-size:12px;color:rgba(255,236,214,.6)}
-.calc-ext{margin-top:16px;font-size:13px;color:rgba(255,240,225,.76)}
-.calc-ext strong{color:#ffe0b4}
-.calc-result{
-  background:#fffaf4;color:var(--espresso);
-  border-radius:24px;padding:30px 28px;
-  box-shadow:0 30px 60px rgba(0,0,0,.28);
-  display:flex;flex-direction:column;
-}
-.cr-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 14px}
-.cr-head h3{font-size:20px;font-weight:800;letter-spacing:-.03em}
-.cr-badge{font-size:12.5px;color:var(--muted);background:#f5e9dc;border-radius:999px;padding:6px 12px}
-.cr-badge b{color:var(--burgundy);font-weight:800;margin-left:3px}
-.cr-bar{display:flex;height:14px;border-radius:999px;overflow:hidden;margin-top:18px;background:#eee}
-.cr-bar .b1{width:5%;background:var(--burgundy)}
-.cr-bar .b2{width:60%;background:linear-gradient(90deg,#dfb575,#c9944f)}
-.cr-bar .b3{width:35%;background:var(--espresso)}
-.cr-legend{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:10px;font-size:12px;font-weight:600;color:var(--muted)}
-.cr-legend li{display:inline-flex;align-items:center;gap:6px}
-.cr-legend i{width:9px;height:9px;border-radius:3px;display:inline-block}
-.cr-legend .l1{background:var(--burgundy)}
-.cr-legend .l2{background:#c9944f}
-.cr-legend .l3{background:var(--espresso)}
-.cr-row{display:flex;justify-content:space-between;gap:14px;padding:16px 0;border-bottom:1px dashed var(--line)}
-.cr-row:first-of-type{margin-top:14px;border-top:1px solid var(--line)}
-.cr-t{display:flex;gap:11px;align-items:flex-start;min-width:0}
-.cr-step{
-  flex:0 0 auto;width:24px;height:24px;border-radius:50%;
-  background:var(--burgundy);color:#fff;font-size:12px;font-weight:800;
-  display:flex;align-items:center;justify-content:center;margin-top:2px;
-}
-.cr-t strong{display:block;font-size:15.5px;font-weight:800;color:var(--espresso);letter-spacing:-.02em}
-.cr-t small{display:block;font-size:12px;line-height:1.55;color:var(--muted);margin-top:2px}
-.cr-v{text-align:right;flex:0 0 auto}
-.cr-v b{display:block;font-size:16.5px;font-weight:800;color:var(--burgundy);letter-spacing:-.02em;white-space:nowrap}
-.cr-v small{display:block;font-size:12px;color:var(--muted);margin-top:3px;white-space:nowrap}
-.cr-note{font-size:12px;line-height:1.65;color:var(--muted);margin-top:12px}
-.cr-note[hidden]{display:none}
-.cr-actions{display:flex;gap:10px;margin-top:auto;padding-top:18px}
-.cr-actions .btn{flex:1;min-height:48px;font-size:15px}
-.cr-actions .btn-outline{background:#fff}
-
-/* ---------- FAQ ---------- */
-.faq{background:#fff}
-.faq-list{border-top:2px solid var(--espresso)}
-.faq-item{border-bottom:1px solid var(--line)}
-.faq-h{margin:0}
-.faq-q{
-  width:100%;display:flex;align-items:center;gap:14px;
-  padding:22px 6px;text-align:left;font-size:17px;font-weight:700;
-  letter-spacing:-.025em;color:var(--espresso);line-height:1.45;
-  transition:color .15s;
-}
-.faq-q:hover{color:var(--burgundy)}
-.faq-tag{
-  flex:0 0 auto;width:28px;height:28px;border-radius:9px;
-  background:#fbeee1;color:var(--burgundy);font-size:14px;font-weight:900;
-  display:flex;align-items:center;justify-content:center;font-family:Georgia,serif;
-}
-.faq-q > span:nth-child(2){flex:1;min-width:0}
-.faq-ic{position:relative;flex:0 0 auto;width:22px;height:22px}
-.faq-ic::before,.faq-ic::after{content:"";position:absolute;left:50%;top:50%;background:var(--burgundy);border-radius:2px;transform:translate(-50%,-50%);transition:transform .3s ease, opacity .3s ease}
-.faq-ic::before{width:14px;height:2px}
-.faq-ic::after{width:2px;height:14px}
-.faq-item.open .faq-ic::after{transform:translate(-50%,-50%) rotate(90deg);opacity:0}
-.faq-a{display:grid;grid-template-rows:0fr;transition:grid-template-rows .35s ease}
-.faq-item.open .faq-a{grid-template-rows:1fr}
-.faq-a > div{overflow:hidden;min-height:0}
-.faq-a p{margin:0;padding:0 48px 24px 48px;font-size:15px;line-height:1.8;color:var(--body)}
-.faq-a p strong{color:var(--espresso)}
-.faq-more{margin-top:26px;text-align:center;font-size:14px;color:var(--muted)}
-.faq-more a{color:var(--burgundy);font-weight:700;text-decoration:underline;text-underline-offset:3px}
-
-/* ---------- Reserve ---------- */
-.reserve{background:linear-gradient(180deg,var(--ivory) 0%,#f1e7dc 100%)}
-.reserve-grid{display:grid;grid-template-columns:.86fr 1.14fr;gap:24px;align-items:start}
-.reserve-card{
-  position:relative;overflow:hidden;
-  border-radius:24px;padding:36px 32px;color:#fff5ea;
-  background:radial-gradient(420px 280px at 100% 0%,rgba(255,164,90,.26),transparent 62%),linear-gradient(155deg,#2a0900,#571300 58%,#801d00);
-  box-shadow:0 26px 54px rgba(74,17,0,.25);
-}
-.rc-kicker{font-size:12.5px;font-weight:700;letter-spacing:.14em;color:var(--gold-light);margin-bottom:10px}
-.reserve-card h3{font-size:clamp(1.4rem,2.4vw,1.85rem);font-weight:800;letter-spacing:-.04em;line-height:1.35;color:#fffaf3}
-.rc-list{margin:26px 0;border-top:1px solid rgba(240,200,140,.25)}
-.rc-list li{padding:14px 0;border-bottom:1px solid rgba(240,200,140,.16)}
-.rc-list span{display:block;font-size:12px;letter-spacing:.08em;color:rgba(255,236,214,.62);margin-bottom:2px}
-.rc-list strong{font-size:15.5px;font-weight:700;color:#fff4e6;line-height:1.55}
-.rc-list a:hover{text-decoration:underline;text-underline-offset:3px}
-.rc-actions{display:flex;flex-wrap:wrap;gap:10px}
-.rc-actions .btn{flex:1;min-width:140px;min-height:50px;font-size:15px}
-.rc-note{margin-top:16px;font-size:12.5px;line-height:1.65;color:rgba(255,238,222,.66)}
-.form-card{background:#fff;border:1px solid var(--line);border-radius:24px;padding:26px 26px 20px;box-shadow:var(--shadow)}
-.fc-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px;margin-bottom:16px}
-.fc-kicker{font-size:12px;font-weight:800;letter-spacing:.14em;color:var(--burgundy);margin-bottom:2px}
-.fc-head h3{font-size:21px;font-weight:800;letter-spacing:-.03em;color:var(--espresso)}
-.form-frame{display:block;width:100%;height:820px;border:0;border-radius:16px;background:#faf7f3;border:1px solid var(--line)}
-.fc-fallback{margin-top:12px;font-size:12.5px;color:var(--muted);text-align:center}
-.fc-fallback a{color:var(--burgundy);font-weight:700;text-decoration:underline;text-underline-offset:3px}
-
-/* ---------- Footer ---------- */
-.footer{background:#1d0a03;color:rgba(255,240,226,.68);padding:60px 0 46px}
-.foot-top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:26px 40px;padding-bottom:28px;border-bottom:1px solid rgba(240,200,140,.18)}
-.foot-brand{display:flex;flex-direction:column;gap:16px;align-items:flex-start}
-.logo-plate{background:#fffaf4;border-radius:14px;padding:12px 16px;display:inline-flex}
-.cc-logo{height:34px;width:auto}
-.foot-brand p{font-size:13.5px;line-height:1.7;color:rgba(255,240,226,.66)}
-.foot-info{text-align:right;font-size:14.5px;line-height:1.9}
-.foot-info strong{color:#fff3e3}
-.foot-info a{color:var(--gold-light);font-weight:700}
-.foot-info a:hover{text-decoration:underline;text-underline-offset:3px}
-.foot-links{font-size:13px;color:rgba(255,240,226,.55)}
-.foot-links a{color:rgba(255,240,226,.8);font-weight:500}
-.foot-disc{margin-top:24px;font-size:12px;line-height:1.75;color:rgba(255,240,226,.5)}
-.foot-copy{margin-top:16px;font-size:12px;color:rgba(255,240,226,.42)}
-.foot-biz{margin:0;margin-top:24px;padding-top:20px;border-top:1px solid rgba(240,200,140,.16);display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:7px 28px;font-size:13px;line-height:1.7}
-.foot-biz>div{display:flex;gap:8px;min-width:0}
-.foot-biz dt{flex:0 0 auto;color:rgba(255,240,226,.55);font-weight:500}
-.foot-biz dd{margin:0;color:rgba(255,240,226,.78);word-break:keep-all;overflow-wrap:anywhere}
-.foot-biz a{color:rgba(255,240,226,.78)}
-
-/* ---------- Mobile bar ---------- */
-.mobile-bar{
-  display:none;position:fixed;left:0;right:0;bottom:0;z-index:90;
-  gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));
-  background:rgba(255,252,248,.96);border-top:1px solid var(--line);
-  -webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);
-  box-shadow:0 -10px 30px rgba(48,20,5,.12);
-}
-.mb-btn{
-  flex:1;display:inline-flex;align-items:center;justify-content:center;gap:5px;
-  min-height:48px;border-radius:13px;font-size:14.5px;font-weight:800;letter-spacing:-.02em;
-  background:#fff;border:1px solid var(--line-strong);color:var(--espresso);
-}
-.mb-btn.mb-primary{background:linear-gradient(135deg,var(--burgundy),var(--burgundy-700));color:#fff;border-color:transparent}
-
-/* ---------- Responsive ---------- */
-@media (max-width:1080px){
-  .hero-inner{grid-template-columns:1fr;padding-top:calc(var(--topbar-h) + 52px)}
-  .hero-visual{display:none}
-  .hero-lead{max-width:640px}
-  .points-grid{grid-template-columns:repeat(2,1fr)}
-  .info-grid{grid-template-columns:repeat(2,1fr)}
-  .reserve-grid{grid-template-columns:1fr}
-  .calc-grid{grid-template-columns:1fr}
-  .ov-table th{width:150px}
-}
-@media (max-width:880px){
-  :root{--topbar-h:60px}
-  .section{padding:76px 0}
-  .section-head{margin-bottom:34px}
-  .overview-grid{grid-template-columns:1fr}
-  .overview-card{order:-1}
-  .visit-strip{grid-template-columns:1fr}
-  .visit-strip li{border-left:0;border-top:1px solid var(--line)}
-  .visit-strip li:first-child{border-top:0}
-  .hero-stats{grid-template-columns:repeat(3,1fr)}
-  .hero-stats .stat{border-left:0;border-top:1px solid rgba(240,200,140,.18);padding:16px 14px}
-  .hero-stats .stat:nth-child(-n+3){border-top:0}
-  .hero-stats .stat:nth-child(3n+2),.hero-stats .stat:nth-child(3n){border-left:1px solid rgba(240,200,140,.18)}
-  .foot-info{text-align:left}
-  .mobile-bar{display:flex}
-  body{padding-bottom:76px}
-  .footer{padding-bottom:44px}
-}
-@media (max-width:720px){
-  .container{padding:0 18px}
-  .brand-name{font-size:15px}
-  .brand-sym{height:27px}
-  .top-phone{font-size:14px}
-  .points-grid{grid-template-columns:1fr}
-  .info-grid{grid-template-columns:1fr}
-  .price-group{padding:20px 18px 8px}
-  .price-row{grid-template-columns:1fr auto;gap:4px 12px;padding:15px 2px}
-  .pr-range{grid-column:1;grid-row:2;text-align:left;font-size:16px}
-  .pr-go{grid-column:2;grid-row:1 / span 2;align-self:center}
-  .calc-panel,.calc-result{padding:24px 20px;border-radius:20px}
-  .calc-chips{grid-template-columns:repeat(3,1fr)}
-  .calc-chip{padding:10px 9px;font-size:14px}
-  .calc-chip small{display:none}
-  .faq-q{font-size:15.5px;gap:10px;padding:18px 2px}
-  .faq-a p{padding:0 4px 20px 40px}
-  .form-card{padding:20px 16px 16px}
-  .form-frame{height:760px}
-  .reserve-card{padding:30px 22px}
-  .cr-row{flex-direction:column;gap:6px}
-  .cr-v{text-align:left}
-  .ov-table{font-size:14px}
-  .ov-table th,.ov-table td{padding:13px 14px}
-  .ov-table th{width:108px;white-space:normal}
-}
-@media (max-width:560px){
-  .topbar-in{gap:8px;padding:0 12px}
-  .container{padding:0 14px}
-  .brand{gap:6px}
-  .brand-name{font-size:13.5px;letter-spacing:-.04em}
-  .brand-sym{height:23px}
-  .topbar-cta{gap:6px}
-  .top-phone{font-size:12.5px;gap:3px}
-  .topbar-cta .btn-sm{min-height:36px;padding:6px 11px;font-size:12.5px;border-radius:9px}
-  .hero-inner{padding:calc(var(--topbar-h) + 40px) 0 32px}
-  .hero h1{font-size:clamp(2rem,10.5vw,2.7rem)}
-  .hero-actions{flex-direction:column}
-  .hero-actions .btn{width:100%;padding:14px 12px;font-size:15px}
-  .hero-stats{margin-bottom:32px}
-  .stat b{font-size:1.25rem}
-  .stat span{font-size:11.5px}
-  .tab{padding:10px 16px;font-size:14px}
-  .calc-chips{grid-template-columns:repeat(3,1fr);gap:7px}
-  .calc-chip{font-size:13.5px;padding:10px 7px}
-  .cr-actions{flex-direction:column}
-  .pg-head h3{font-size:19px}
-  .faq-a p{padding-left:2px}
-  .foot-top{flex-direction:column}
-  .foot-info{text-align:left}
-}
-@media (max-width:400px){
-  .topbar-in{gap:4px;padding:0 10px}
-  .container{padding:0 12px}
-  .brand{gap:5px}
-  .brand-name{font-size:12px;letter-spacing:-.05em}
-  .brand-sym{height:21px}
-  .topbar-cta{gap:4px}
-  .top-phone{font-size:11.5px;gap:2px}
-  .topbar-cta .btn-sm{min-height:34px;padding:6px 8px;font-size:11.5px}
-  .hero-meta li{font-size:12.5px;padding:7px 11px}
-  .calc-chip{font-size:12.5px;padding:9px 6px}
-  .cr-v b{font-size:15.5px}
-}
-@media (prefers-reduced-motion:reduce){
-  html{scroll-behavior:auto}
-  *,*::before,*::after{transition-duration:.01ms !important;animation-duration:.01ms !important}
-  .js .reveal{opacity:1;transform:none}
-}
-</style>
+  <link rel="stylesheet" href="./assets/css/style.css?v=3" />
+  <link rel="stylesheet" href="./assets/css/section-nav.css?v=3" />
+  <link rel="stylesheet" href="./assets/css/hero-content.css?v=3" />
+  <script src="./assets/js/app.js?v=3" defer></script>
+  <script src="./assets/js/section-nav.js?v=3" defer></script>
 </head>
 <body>
-<a class="skip" href="#main">본문 바로가기</a>
 
-<!-- ================= TOP BAR ================= -->
-<header class="topbar" id="topbar">
-  <div class="container topbar-in">
-    <a class="brand" href="#top" aria-label="올 뉴 챔피언스시티 1차 — 맨 위로">
-      <svg class="brand-sym" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 165" role="img" aria-label="챔피언스시티 심볼"><path d="M22.3541,164.1109c23.706,14.454,52.424,24.788,84.79,30.783l-26.787-30.81,26.787-30.814c-32.368,5.986-61.087,16.333-84.79,30.787h-.092a.4155.4155,0,0,0,.045.027c-.016.009-.029.018-.045.027Z" transform="translate(-22.2621 -83.1179)" fill="#b42800"/><path d="M111.4225,245.1179c71.84-28.294,87.362-81,87.362-81-.09-.333-15.524-52.704-87.362-81v50.374l80.388,30.626-80.388,30.625Z" transform="translate(-22.2621 -83.1179)" fill="#b42800"/></svg>
-      <span class="brand-name"><span class="lite">올 뉴</span> 챔피언스시티 1차</span>
+  <!-- ===== TOP BAR ===== -->
+  <header class="topbar" id="topbar">
+    <div class="topbar__inner">
+      <div class="topbar__left">
+        <img class="topbar__logo" src="./assets/images/logo.png" alt="올 뉴 챔피언스시티 로고" />
+        <div class="topbar__site">
+          <div class="topbar__siteSub"></div>
+        </div>
+      </div>
+
+      <nav class="section-nav" id="sectionNav" aria-label="주요 메뉴">
+        <a href="#overview">사업개요</a>
+        <a href="#location">입지환경</a>
+        <a href="#complex">단지안내</a>
+        <a href="#unit">세대안내</a>
+        <a href="#reserve">방문예약</a>
+      </nav>
+
+      <a class="topbar__call" href="tel:010-3204-0100" aria-label="전화 상담 010-3204-0100">
+        <img src="./assets/images/btn3.png" class="topbar__callIcon" alt="" />
+        <span class="topbar__phoneBlock"><span class="topbar__phoneLabel">상담문의</span><span class="topbar__callText">010-3204-0100</span></span>
+      </a>
+      <a class="topbar__reserve" href="#reserve">방문예약</a>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" aria-label="메인">
+    <div class="hero__bg"
+         role="img"
+         aria-label="올 뉴 챔피언스시티 1차 단지 조감도"></div>
+
+    <div class="hero__content">
+      <p class="hero__eyebrow">ALL NEW CHAMPIONSCITY</p>
+      <h1 class="hero__headline"><span>기다려온 찬스</span><span>올뉴챔피언스시티</span></h1>
+      <p class="hero__description">최고 49층, 최대 3,216세대 광주의 중심에 도시의 미래를 짓다</p>
+      <div class="hero__actions">
+        <a class="hero__button hero__button--call" href="tel:010-3204-0100">상담사전화연결</a>
+        <a class="hero__button hero__button--reserve" href="#reserve">방문예약</a>
+      </div>
+    </div>
+
+    <a class="hero__scroll" href="#section01" aria-label="아래로 스크롤"><span>SCROLL</span><i></i></a>
+  </section>
+
+  <!-- ===== 관심고객등록 (네이버 폼 연결) ===== -->
+  <section class="inline-resv inline-resv--first main-customer-form" aria-label="관심고객등록">
+    <div class="main-customer-card">
+      <div class="main-customer-heading">
+        <h2 class="main-customer-title">
+          <span class="main-customer-icon"></span>
+          관심고객등록
+        </h2>
+        <p class="main-customer-description">분양정보를 빠르게 받아보세요!</p>
+      </div>
+
+      <div class="mc-cta">
+        <a class="mc-cta__primary" href="https://naver.me/FCZmp8B1" target="_blank" rel="noopener">네이버 폼으로 관심고객등록하기 <span aria-hidden="true">↗</span></a>
+        <div class="mc-cta__sub">
+          <a class="mc-cta__ghost" href="tel:010-3204-0100">전화 상담 010-3204-0100</a>
+          <a class="mc-cta__ghost" href="sms:010-3204-0100">문자 문의</a>
+        </div>
+        <p class="mc-cta__note">버튼을 누르면 <strong>네이버 폼</strong>이 새 창으로 열립니다. 성함·연락처·방문일자를 남겨 주시면 확인 후 연락드립니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 현장 영상 ===== -->
+  <section class="media-section" aria-label="현장 영상">
+    <div class="media-section__inner">
+      <h2 class="media-section__title">현장 홍보 영상</h2>
+      <p class="media-section__desc">입지·상품성 핵심을 영상으로 빠르게 확인해보세요.</p>
+
+      <div class="media-video">
+        <iframe
+          src="https://www.youtube.com/embed/XHc0tVZzMDo"
+          title="챔피언스시티 컨셉영상"
+          loading="lazy"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen>
+        </iframe>
+      </div>
+
+      <p class="media-section__note">현장홍보영상</p>
+    </div>
+  </section>
+
+  <!-- ===== 모델하우스 방문예약 (네이버 폼 임베드) ===== -->
+  <section class="mh-resv" id="reserve" aria-label="방문예약신청">
+    <div class="mh-resv__inner">
+      <h2 class="mh-resv__title">모델하우스 방문예약</h2>
+      <p class="mh-resv__sub">원활한 관람을 위해 모델하우스 방문 예약제를 시행하고 있습니다.</p>
+
+      <div class="mh-info">
+        <div class="mh-info__row">
+          <div class="mh-info__label">운영시간</div>
+          <div class="mh-info__value">
+            <div class="mh-info__main">AM 10:00 ~ PM 18:00</div>
+            <div class="mh-info__note">* 매일 최종관람 입장 시간은 PM 18:00 입니다.</div>
+          </div>
+        </div>
+
+        <div class="mh-info__row">
+          <div class="mh-info__label">사전관람</div>
+          <div class="mh-info__value">
+            <ul class="mh-bullets">
+              <li>방문예약시 주차안내를 도와드립니다.</li>
+              <li>모델하우스는 안심방역 시스템을 실시하고 있어 안전한 관람이 가능합니다.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="mh-naver">
+        <div class="mh-naver__bar">
+          <div class="mh-naver__txt">
+            <strong>온라인 방문예약 · 네이버 폼</strong>
+            <span>아래 신청서에서 바로 접수하시거나, 버튼을 눌러 새 창에서 작성하실 수 있습니다.</span>
+          </div>
+          <div class="mh-naver__actions">
+            <a class="mh-naver__btn" href="https://naver.me/FCZmp8B1" target="_blank" rel="noopener">네이버 폼으로 방문예약하기 <span aria-hidden="true">↗</span></a>
+            <a class="mh-naver__call" href="tel:010-3204-0100">전화 상담 010-3204-0100</a>
+          </div>
+        </div>
+
+        <div class="mh-naver__frameWrap">
+          <iframe
+            class="mh-naver__frame"
+            src="https://naver.me/FCZmp8B1"
+            title="올 뉴 챔피언스시티 1차 모델하우스 방문예약 신청 (네이버 폼)"
+            loading="lazy">
+            이 브라우저에서는 신청서를 바로 표시할 수 없습니다. <a href="https://naver.me/FCZmp8B1" target="_blank" rel="noopener">새 창에서 방문예약 폼 열기</a>
+          </iframe>
+        </div>
+        <p class="mh-naver__fallback">신청서가 화면에 보이지 않으면 <a href="https://naver.me/FCZmp8B1" target="_blank" rel="noopener">여기에서 네이버 폼 새창으로 열기</a>를 눌러 주세요.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== IMAGE STACK ===== -->
+  <main class="stack" id="section01">
+    <section id="overview" class="image-section" aria-label="사업개요">
+    <img class="section-img" src="./assets/images/01.png" alt="올 뉴 챔피언스시티 1차 사업개요 단지 조감도" loading="lazy" width="1400" height="925">
+    <img class="section-img" src="./assets/images/02.png" alt="올 뉴 챔피언스시티 1차 사업개요 개요 표" loading="lazy" width="1969" height="596">
+    <img class="section-img" src="./assets/images/021.png" alt="올 뉴 챔피언스시티 1차 더현대 광주 조감도" loading="lazy" width="1775" height="824">
+    <img class="section-img" src="./assets/images/022.png" alt="올 뉴 챔피언스시티 1차 더현대 광주 실내 이미지" loading="lazy" width="1735" height="719">
+    </section>
+
+    <section id="location" class="image-section" aria-label="입지환경">
+    <img class="section-img" src="./assets/images/03.png" alt="올 뉴 챔피언스시티 1차 입지환경 타이틀" loading="lazy" width="1444" height="275">
+    <img class="section-img" src="./assets/images/04.png" alt="올 뉴 챔피언스시티 1차 입지환경 광역 위치도" loading="lazy" width="1895" height="1092">
+    <img class="section-img" src="./assets/images/05.png" alt="올 뉴 챔피언스시티 1차 입지환경 교통·생활 인프라" loading="lazy" width="1968" height="1049">
+    <img class="section-img" src="./assets/images/06.png" alt="올 뉴 챔피언스시티 1차 입지환경 단지 배치 조감도" loading="lazy" width="1400" height="818">
+    <img class="section-img" src="./assets/images/07.png" alt="올 뉴 챔피언스시티 1차 입지환경 복합용도개발 MXD" loading="lazy" width="1983" height="1041">
+    <img class="section-img" src="./assets/images/071.png" alt="올 뉴 챔피언스시티 1차 입지환경 개발 계획" loading="lazy" width="1822" height="1094">
+    </section>
+
+    <section id="complex" class="image-section" aria-label="단지안내">
+    <img class="section-img" src="./assets/images/08.png" alt="올 뉴 챔피언스시티 1차 단지안내 타이틀" loading="lazy" width="1843" height="260">
+    <img class="section-img" src="./assets/images/09.png" alt="올 뉴 챔피언스시티 1차 단지안내 단지 전경" loading="lazy" width="1948" height="969">
+    <img class="section-img" src="./assets/images/10.png" alt="올 뉴 챔피언스시티 1차 단지안내 랜드마크 디자인" loading="lazy" width="1854" height="469">
+    <img class="section-img" src="./assets/images/11.png" alt="올 뉴 챔피언스시티 1차 단지안내 공원·스카이 가든" loading="lazy" width="1963" height="989">
+    <img class="section-img" src="./assets/images/12.png" alt="올 뉴 챔피언스시티 1차 단지안내 커뮤니티·조경" loading="lazy" width="1826" height="422">
+    <img class="section-img" src="./assets/images/13.png" alt="올 뉴 챔피언스시티 1차 단지안내 세대 실내 이미지" loading="lazy" width="1959" height="1042">
+    <img class="section-img" src="./assets/images/14.png" alt="올 뉴 챔피언스시티 1차 단지안내 특화 설계" loading="lazy" width="1854" height="407">
+    <img class="section-img" src="./assets/images/15.png" alt="올 뉴 챔피언스시티 1차 단지안내 단지 배치도" loading="lazy" width="1400" height="991">
+    <img class="section-img" src="./assets/images/16.png" alt="올 뉴 챔피언스시티 1차 단지안내 단지 배치도 상세" loading="lazy" width="1400" height="1656">
+    <img class="section-img" src="./assets/images/17.png" alt="올 뉴 챔피언스시티 1차 단지안내 세대 구성·세대수" loading="lazy" width="1967" height="915">
+    <img class="section-img" src="./assets/images/18.png" alt="올 뉴 챔피언스시티 1차 단지안내 동·호 배치도" loading="lazy" width="1400" height="913">
+    <img class="section-img" src="./assets/images/19.png" alt="올 뉴 챔피언스시티 1차 단지안내 동·호 배치도 2" loading="lazy" width="1400" height="833">
+    <img class="section-img" src="./assets/images/20.png" alt="올 뉴 챔피언스시티 1차 단지안내 커뮤니티 시설 안내" loading="lazy" width="1276" height="209">
+    <img class="section-img" src="./assets/images/21.png" alt="올 뉴 챔피언스시티 1차 단지안내 B1F 커뮤니티 평면도" loading="lazy" width="1400" height="1200">
+    <img class="section-img" src="./assets/images/22.png" alt="올 뉴 챔피언스시티 1차 단지안내 커뮤니티 시설 이미지" loading="lazy" width="1951" height="998">
+    <img class="section-img" src="./assets/images/23.png" alt="올 뉴 챔피언스시티 1차 단지안내 44F 스카이라운지 평면도" loading="lazy" width="1400" height="1200">
+    <img class="section-img" src="./assets/images/24.png" alt="올 뉴 챔피언스시티 1차 단지안내 스카이라운지·게스트하우스 이미지" loading="lazy" width="1946" height="496">
+    <img class="section-img" src="./assets/images/25.png" alt="올 뉴 챔피언스시티 1차 단지안내 스마트 리빙" loading="lazy" width="1931" height="1122">
+    <img class="section-img" src="./assets/images/26.png" alt="올 뉴 챔피언스시티 1차 단지안내 스마트 시스템" loading="lazy" width="1942" height="1117">
+
+    <!-- 하단 관심고객등록 -->
+    <section class="inline-resv main-customer-form" aria-label="하단 관심고객등록">
+      <div class="main-customer-card">
+        <div class="main-customer-heading">
+          <h2 class="main-customer-title">
+            <span class="main-customer-icon"></span>
+            관심고객등록
+          </h2>
+          <p class="main-customer-description">분양정보를 빠르게 받아보세요!</p>
+        </div>
+
+        <div class="mc-cta">
+          <a class="mc-cta__primary" href="https://naver.me/FCZmp8B1" target="_blank" rel="noopener">네이버 폼으로 관심고객등록하기 <span aria-hidden="true">↗</span></a>
+          <div class="mc-cta__sub">
+            <a class="mc-cta__ghost" href="tel:010-3204-0100">전화 상담 010-3204-0100</a>
+            <a class="mc-cta__ghost" href="sms:010-3204-0100">문자 문의</a>
+          </div>
+          <p class="mc-cta__note">버튼을 누르면 <strong>네이버 폼</strong>이 새 창으로 열립니다. 성함·연락처·방문일자를 남겨 주시면 확인 후 연락드립니다.</p>
+        </div>
+      </div>
+    </section>
+    </section>
+
+    <section id="unit" class="image-section" aria-label="세대안내">
+    <img class="section-img" src="./assets/images/261.png" alt="올 뉴 챔피언스시티 1차 세대안내 타이틀" loading="lazy" width="1686" height="850">
+    <img class="section-img" src="./assets/images/27.png" alt="올 뉴 챔피언스시티 1차 84A 타입 개요" loading="lazy" width="1972" height="595">
+    <img class="section-img" src="./assets/images/28.png" alt="올 뉴 챔피언스시티 1차 84A 타입 평면도" loading="lazy" width="1400" height="820">
+    <img class="section-img" src="./assets/images/29.png" alt="올 뉴 챔피언스시티 1차 84A 타입 KEYMAP" loading="lazy" width="1400" height="680">
+    <img class="section-img" src="./assets/images/30.png" alt="올 뉴 챔피언스시티 1차 84B 타입 개요" loading="lazy" width="1973" height="592">
+    <img class="section-img" src="./assets/images/31.png" alt="올 뉴 챔피언스시티 1차 84B 타입 평면도" loading="lazy" width="1400" height="820">
+    <img class="section-img" src="./assets/images/32.png" alt="올 뉴 챔피언스시티 1차 84B 타입 KEYMAP" loading="lazy" width="1400" height="680">
+    <img class="section-img" src="./assets/images/33.png" alt="올 뉴 챔피언스시티 1차 84C 타입 개요" loading="lazy" width="1983" height="589">
+    <img class="section-img" src="./assets/images/34.png" alt="올 뉴 챔피언스시티 1차 84C 타입 평면도" loading="lazy" width="1400" height="820">
+    <img class="section-img" src="./assets/images/35.png" alt="올 뉴 챔피언스시티 1차 84C 타입 KEYMAP" loading="lazy" width="1400" height="680">
+    <img class="section-img" src="./assets/images/36.png" alt="올 뉴 챔피언스시티 1차 84D 타입 개요" loading="lazy" width="2003" height="597">
+    <img class="section-img" src="./assets/images/37.png" alt="올 뉴 챔피언스시티 1차 84D 타입 평면도" loading="lazy" width="1400" height="820">
+    <img class="section-img" src="./assets/images/38.png" alt="올 뉴 챔피언스시티 1차 84D 타입 KEYMAP" loading="lazy" width="1400" height="680">
+    <img class="section-img" src="./assets/images/39.png" alt="올 뉴 챔피언스시티 1차 84E 타입 개요" loading="lazy" width="1978" height="611">
+    <img class="section-img" src="./assets/images/40.png" alt="올 뉴 챔피언스시티 1차 84E 타입 평면도" loading="lazy" width="1400" height="820">
+    <img class="section-img" src="./assets/images/41.png" alt="올 뉴 챔피언스시티 1차 84E 타입 KEYMAP" loading="lazy" width="1400" height="680">
+    <img class="section-img" src="./assets/images/42.png" alt="올 뉴 챔피언스시티 1차 84F 타입 개요" loading="lazy" width="1967" height="608">
+    <img class="section-img" src="./assets/images/43.png" alt="올 뉴 챔피언스시티 1차 84F 타입 평면도" loading="lazy" width="1400" height="820">
+    <img class="section-img" src="./assets/images/44.png" alt="올 뉴 챔피언스시티 1차 84F 타입 KEYMAP" loading="lazy" width="1400" height="680">
+    <img class="section-img" src="./assets/images/441.png" alt="올 뉴 챔피언스시티 1차 103A1 타입 개요" loading="lazy" width="2073" height="621">
+    <img class="section-img" src="./assets/images/442.png" alt="올 뉴 챔피언스시티 1차 103A1 타입 평면도" loading="lazy" width="1400" height="820">
+    <img class="section-img" src="./assets/images/443.png" alt="올 뉴 챔피언스시티 1차 103A1 타입 KEYMAP" loading="lazy" width="1400" height="680">
+    <img class="section-img" src="./assets/images/444.png" alt="올 뉴 챔피언스시티 1차 103B1 타입 개요" loading="lazy" width="1994" height="604">
+    <img class="section-img" src="./assets/images/445.png" alt="올 뉴 챔피언스시티 1차 103B1 타입 평면도" loading="lazy" width="1400" height="820">
+    <img class="section-img" src="./assets/images/446.png" alt="올 뉴 챔피언스시티 1차 103B1 타입 KEYMAP" loading="lazy" width="1400" height="680">
+    <img class="section-img" src="./assets/images/447.png" alt="올 뉴 챔피언스시티 1차 112A1 타입 개요" loading="lazy" width="2021" height="608">
+    <img class="section-img" src="./assets/images/448.png" alt="올 뉴 챔피언스시티 1차 112A1 타입 평면도" loading="lazy" width="1400" height="820">
+    <img class="section-img" src="./assets/images/449.png" alt="올 뉴 챔피언스시티 1차 112A1 타입 KEYMAP" loading="lazy" width="1400" height="680">
+    <img class="section-img" src="./assets/images/45.png" alt="올 뉴 챔피언스시티 1차 84A 타입 인테리어 이미지" loading="lazy" width="1080" height="1456">
+    <img class="section-img" src="./assets/images/456.png" alt="올 뉴 챔피언스시티 1차 200B 타입 개요" loading="lazy" width="2065" height="590">
+    <img class="section-img" src="./assets/images/457.png" alt="올 뉴 챔피언스시티 1차 200B 타입 평면도" loading="lazy" width="1400" height="1510">
+    <img class="section-img" src="./assets/images/458.png" alt="올 뉴 챔피언스시티 1차 200B 타입 KEYMAP" loading="lazy" width="1400" height="680">
+    <img class="section-img" src="./assets/images/459.png" alt="올 뉴 챔피언스시티 1차 128A1 타입 개요" loading="lazy" width="2010" height="608">
+    <img class="section-img" src="./assets/images/460.png" alt="올 뉴 챔피언스시티 1차 128A1 타입 평면도" loading="lazy" width="1400" height="820">
+    <img class="section-img" src="./assets/images/461.png" alt="올 뉴 챔피언스시티 1차 128A1 타입 KEYMAP" loading="lazy" width="1400" height="680">
+    <img class="section-img" src="./assets/images/46.png" alt="올 뉴 챔피언스시티 1차 84D 타입 인테리어 이미지" loading="lazy" width="1080" height="1456">
+    <img class="section-img" src="./assets/images/47.png" alt="올 뉴 챔피언스시티 1차 103A3 타입 인테리어 이미지" loading="lazy" width="1080" height="1456">
+    <img class="section-img" src="./assets/images/48.png" alt="올 뉴 챔피언스시티 1차 128A2 타입 인테리어 이미지" loading="lazy" width="1080" height="1456">
+    </section>
+  </main>
+
+  <!-- ===== PC RIGHT RAIL ===== -->
+  <aside class="pc-rail" aria-label="우측 고정 메뉴">
+    <div id="countBalloon" class="count-balloon" role="status" aria-live="polite">
+      <div class="count-balloon__text">
+        모델하우스 <span class="count-num">사전예약제</span>로 운영합니다
+      </div>
+      <button class="count-balloon__close" type="button" aria-label="닫기" data-close-balloon>×</button>
+      <div class="count-balloon__tail" aria-hidden="true"></div>
+    </div>
+
+    <div class="float-rail">
+      <a class="float-btn" href="#reserve">방문<br>예약</a>
+      <a class="float-btn" href="tel:010-3204-0100">전화<br>상담</a>
+      <a class="float-btn" href="#top">TOP</a>
+    </div>
+  </aside>
+
+  <!-- ===== MOBILE BOTTOM BAR ===== -->
+  <nav class="m-bottombar" aria-label="하단 고정 메뉴">
+    <div id="countBalloonMobile" class="count-balloon count-balloon--mobile" role="status" aria-live="polite">
+      <div class="count-balloon__text">
+        모델하우스 <span class="count-num">사전예약제</span>로 운영합니다
+      </div>
+      <button class="count-balloon__close" type="button" aria-label="닫기" data-close-balloon-mobile>×</button>
+      <div class="count-balloon__tail" aria-hidden="true"></div>
+    </div>
+
+    <a class="m-btn m-btn--green" href="#reserve">
+      <img src="./assets/images/btn1.png" class="m-ico" alt="" />
+      <span>방문예약</span>
     </a>
-    <nav class="nav" aria-label="주요 메뉴">
-      <a href="#points">핵심 포인트</a>
-      <a href="#overview">사업개요</a>
-      <a href="#location">입지·커뮤니티</a>
-      <a href="#price">분양가</a>
-      <a href="#calc">견적 계산기</a>
-      <a href="#faq">FAQ</a>
-    </nav>
-    <div class="topbar-cta">
-      <a class="top-phone" href="tel:01032040100"><span aria-hidden="true">📞</span> 010-3204-0100</a>
-      <a class="btn btn-primary btn-sm" href="#reserve">방문예약</a>
+    <a class="m-btn m-btn--dark" href="tel:010-3204-0100">
+      <img src="./assets/images/btn2.png" class="m-ico" alt="" />
+      <span>전화하기</span>
+    </a>
+    <a class="m-btn m-btn--dark" href="#top">
+      <span class="m-ico">↑</span>
+      Top
+    </a>
+  </nav>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <img class="footer__logo" src="./assets/images/logo1.png" alt="올 뉴 챔피언스시티 로고" />
+      <div class="footer__meta">
+        <div class="footer__row"><span class="k">현장명</span> <span class="v">올뉴챔피언스시티</span></div>
+        <div class="footer__row"><span class="k">현장주소</span> <span class="v">전남광주통합특별시 북구 서림로 60</span></div>
+        <div class="footer__row"><span class="k">상호</span> <span class="v">상무평화공인중개사사무소</span></div>
+        <div class="footer__row"><span class="k">대표</span> <span class="v">강민희</span></div>
+        <div class="footer__row"><span class="k">사업자등록번호</span> <span class="v">410-09-47675</span></div>
+        <div class="footer__row"><span class="k">소재지</span> <span class="v">광주 서구 시청로 71, 103호</span></div>
+      </div>
+      <div class="footer__callBox">
+        <div class="footer__callTitle">상담문의</div>
+        <a class="footer__call" href="tel:010-3204-0100">010-3204-0100</a>
+      </div>
+      <p class="footer__note">본 페이지는 입주자모집공고 등 공개 자료를 바탕으로 분양 상담 안내를 위해 제작한 페이지이며, 사업주체의 공식 홈페이지가 아닙니다. 분양가·일정·개발 계획은 추진 과정에서 변경될 수 있으므로 계약 전 견본주택에서 반드시 확인하시기 바랍니다.</p>
     </div>
-  </div>
-</header>
+  </footer>
 
-<main id="main">
-  <!-- ================= HERO ================= -->
-  <section class="hero" id="top" aria-label="올 뉴 챔피언스시티 1차 소개">
-    <div class="hero-bg" aria-hidden="true">
-      <svg class="hero-sky" viewBox="0 0 1440 560" preserveAspectRatio="xMidYMax slice" focusable="false">
-        <defs>
-          <linearGradient id="skyTone" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0" stop-color="#ffd7a8" stop-opacity=".30"/>
-            <stop offset="1" stop-color="#ffd7a8" stop-opacity=".02"/>
-          </linearGradient>
-          <radialGradient id="skyGlow" cx="50%" cy="50%" r="50%">
-            <stop offset="0" stop-color="#ffbf80" stop-opacity=".38"/>
-            <stop offset="1" stop-color="#ffbf80" stop-opacity="0"/>
-          </radialGradient>
-        </defs>
-        <circle cx="1120" cy="170" r="250" fill="url(#skyGlow)"/>
-        <g fill="url(#skyTone)">
-          <rect x="0" y="430" width="78" height="130"/>
-          <rect x="84" y="380" width="62" height="180"/>
-          <rect x="152" y="440" width="90" height="120"/>
-          <rect x="250" y="350" width="58" height="210"/>
-          <rect x="316" y="410" width="76" height="150"/>
-          <rect x="400" y="300" width="54" height="260"/>
-          <rect x="462" y="368" width="84" height="192"/>
-          <rect x="554" y="318" width="50" height="242"/>
-          <rect x="612" y="400" width="70" height="160"/>
-          <rect x="690" y="252" width="60" height="308"/>
-          <rect x="758" y="342" width="88" height="218"/>
-          <rect x="854" y="286" width="54" height="274"/>
-          <rect x="916" y="392" width="70" height="168"/>
-          <rect x="994" y="190" width="64" height="370"/>
-          <path d="M994 190h64l-10-28h-44z"/>
-          <rect x="1066" y="330" width="80" height="230"/>
-          <rect x="1154" y="368" width="58" height="192"/>
-          <rect x="1220" y="300" width="72" height="260"/>
-          <rect x="1300" y="392" width="66" height="168"/>
-          <rect x="1374" y="336" width="66" height="224"/>
-        </g>
-        <g stroke="#ffe2bd" stroke-opacity=".16" stroke-width="1">
-          <line x1="0" y1="521" x2="1440" y2="521"/>
-          <line x1="0" y1="548" x2="1440" y2="548"/>
-          <line x1="1026" y1="190" x2="1026" y2="560"/>
-          <line x1="720" y1="252" x2="720" y2="560"/>
-        </g>
-      </svg>
-      <div class="hero-grain"></div>
-    </div>
-
-    <div class="container">
-      <div class="hero-inner">
-        <div class="hero-copy">
-          <p class="eyebrow">ALL NEW CHAMPIONS CITY · 1ST</p>
-          <h1>광주의 중심에<br><em>도시의 미래</em>를 짓다</h1>
-          <p class="hero-lead">옛 전방·일신방직 부지에 들어서는 4,315세대 복합개발 단지. 더현대 광주와 약 1만 평 문화공원, 최고 49층 랜드마크가 함께하는 광주 북구 임동의 새로운 중심입니다.</p>
-          <ul class="hero-meta" aria-label="단지 주요 정보">
-            <li>위치 <b>북구 임동 100-1 일원 (서림로 60)</b></li>
-            <li>1차 <b>3,216세대</b> (총 4,315세대)</li>
-            <li><b>지하 3층~지상 49층 · 12개동</b></li>
-            <li>시공 <b>우미건설 · 신영씨앤디</b></li>
-          </ul>
-          <div class="hero-actions">
-            <a class="btn btn-gold" href="tel:01032040100">📞 전화 상담 010-3204-0100</a>
-            <a class="btn btn-ghost" href="#reserve">방문예약 신청</a>
-          </div>
-          <p class="hero-note">민희 소장이 직접 상담해 드립니다 · 선착순 동·호 지정 계약 진행 중</p>
-        </div>
-
-        <div class="hero-visual" aria-hidden="true">
-          <div class="hero-poster">
-            <svg class="poster-art" viewBox="0 0 300 400" focusable="false">
-              <defs>
-                <linearGradient id="towerMain" x1="0" y1="0" x2="0" y2="1">
-                  <stop offset="0" stop-color="#ffe7c4"/>
-                  <stop offset="1" stop-color="#e08545" stop-opacity=".42"/>
-                </linearGradient>
-                <linearGradient id="towerSide" x1="0" y1="0" x2="0" y2="1">
-                  <stop offset="0" stop-color="#ffd9ac" stop-opacity=".5"/>
-                  <stop offset="1" stop-color="#ffd9ac" stop-opacity=".06"/>
-                </linearGradient>
-                <pattern id="floors" width="12" height="9" patternUnits="userSpaceOnUse">
-                  <line x1="0" y1="8" x2="12" y2="8" stroke="#4a1400" stroke-opacity=".26" stroke-width="1.2"/>
-                </pattern>
-              </defs>
-              <circle cx="150" cy="178" r="118" fill="none" stroke="#f0c894" stroke-opacity=".34" stroke-width="1.4"/>
-              <circle cx="150" cy="178" r="148" fill="none" stroke="#f0c894" stroke-opacity=".15" stroke-width="1"/>
-              <rect x="32" y="222" width="42" height="152" rx="3" fill="url(#towerSide)"/>
-              <rect x="82" y="188" width="34" height="186" rx="3" fill="url(#towerSide)"/>
-              <rect x="228" y="204" width="40" height="170" rx="3" fill="url(#towerSide)"/>
-              <rect x="180" y="242" width="38" height="132" rx="3" fill="url(#towerSide)"/>
-              <path d="M122 374V138l28-30 28 30v236z" fill="url(#towerMain)"/>
-              <path d="M126 370V140l24-26 24 26v230z" fill="url(#floors)"/>
-              <rect x="144" y="92" width="12" height="18" rx="2" fill="#ffe2ba"/>
-              <line x1="150" y1="92" x2="150" y2="58" stroke="#f0c894" stroke-width="2"/>
-              <line x1="8" y1="374" x2="292" y2="374" stroke="#f0c894" stroke-opacity=".55" stroke-width="1.4"/>
-              <text x="150" y="394" text-anchor="middle" fill="#f7d8ac" font-size="11" letter-spacing="4" font-family="Arial, sans-serif">SKY 139 · 49F</text>
-            </svg>
-            <div class="poster-tag t1"><b>3,216</b><span>1차 세대</span></div>
-            <div class="poster-tag t2"><b>49F</b><span>최고 층수</span></div>
-            <div class="poster-tag t3"><b>2030.11</b><span>입주 예정</span></div>
-          </div>
-        </div>
-      </div>
-
-      <ul class="hero-stats" aria-label="단지 규모 요약">
-        <li class="stat"><b>3,216<small>세대</small></b><span>1차 공급 (총 4,315세대)</span></li>
-        <li class="stat"><b>49<small>층</small></b><span>지하 3층~지상 · 12개동</span></li>
-        <li class="stat"><b>5,354<small>대</small></b><span>주차대수 (세대당 약 1.5대)</span></li>
-        <li class="stat"><b>84~214<small>㎡</small></b><span>전용면적</span></li>
-        <li class="stat"><b>2030.11</b><span>입주 예정</span></li>
-      </ul>
-    </div>
-  </section>
-
-  <!-- ================= KEY POINTS ================= -->
-  <section id="points" class="section points">
-    <div class="container">
-      <div class="section-head reveal">
-        <p class="kicker">KEY POINTS</p>
-        <h2>챔피언스시티, <span class="accent">6가지 핵심 포인트</span></h2>
-        <p class="lead">광주 북구 임동 옛 전방·일신방직 부지에 들어서는 복합개발 단지, 올 뉴 챔피언스시티 1차를 한눈에 정리했습니다.</p>
-      </div>
-      <div class="points-grid">
-        <article class="point-card reveal">
-          <span class="point-num" aria-hidden="true">01</span>
-          <div class="point-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V8l5-3v16"/><path d="M10 21V11l5-2v12"/><path d="M15 21V13l4-2v10"/><path d="M7.5 11h.01M7.5 15h.01M12.5 13h.01M12.5 17h.01"/></svg>
-          </div>
-          <h3>복합용도개발 MXD</h3>
-          <p>주거·상업·문화·업무가 하나로 모이는 <b>광주 최초 복합용도개발</b> 단지입니다.</p>
-        </article>
-        <article class="point-card reveal">
-          <span class="point-num" aria-hidden="true">02</span>
-          <div class="point-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8h12l-1 12H7L6 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/><path d="M9.5 12.5c.8.8 1.7 1.2 2.5 1.2s1.7-.4 2.5-1.2"/></svg>
-          </div>
-          <h3>더현대 광주</h3>
-          <p>더현대 서울 대비 <b>약 1.4배 규모</b>. 2029년 개장을 목표로 추진 중입니다(확정 개장일 미정).</p>
-        </article>
-        <article class="point-card reveal">
-          <span class="point-num" aria-hidden="true">03</span>
-          <div class="point-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V5"/><path d="M8 9l4-5 4 5"/><path d="M7 21h10"/><path d="M9.5 13h5M9.5 17h5"/></svg>
-          </div>
-          <h3>최고 49층 랜드마크</h3>
-          <p>지하 3층~지상 49층, <b>12개동</b>. 최고 높이 155m의 랜드마크 타워가 광주 스카이라인을 바꿉니다.</p>
-        </article>
-        <article class="point-card reveal">
-          <span class="point-num" aria-hidden="true">04</span>
-          <div class="point-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21v-8"/><path d="M12 13c0-4-2.5-7-7-7 0 4.5 2.5 7 7 7z"/><path d="M12 13c0-4 2.5-7 7-7 0 4.5-2.5 7-7 7z"/><path d="M8 21h8"/></svg>
-          </div>
-          <h3>약 1만 평 문화공원</h3>
-          <p>축구장 약 5개 규모의 도심 문화공원이 옛 전방·일신방직 부지에 조성됩니다.</p>
-        </article>
-        <article class="point-card reveal">
-          <span class="point-num" aria-hidden="true">05</span>
-          <div class="point-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4.2-2.9 7.5-7 9-4.1-1.5-7-4.8-7-9V6l7-3z"/><path d="M9 12l2.2 2.2L15.5 10"/></svg>
-          </div>
-          <h3>비규제지역</h3>
-          <p><b>실거주 의무 없음</b>. 전매 제한 6개월로 2027년 3월 22일 이후 전매가 가능합니다.</p>
-        </article>
-        <article class="point-card reveal">
-          <span class="point-num" aria-hidden="true">06</span>
-          <div class="point-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="15" r="4"/><path d="M11 12l8-8"/><path d="M16 4l4 4"/><path d="M18.5 6.5L21 9"/></svg>
-          </div>
-          <h3>선착순 동·호 지정 계약</h3>
-          <p>남은 세대 중 <b>원하는 동·호수를 직접 골라</b> 계약합니다. 2026년 10월 31일부터 견본주택에서 진행 중입니다.</p>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- ================= OVERVIEW ================= -->
-  <section id="overview" class="section overview">
-    <div class="container">
-      <div class="section-head reveal">
-        <p class="kicker">PROJECT OVERVIEW</p>
-        <h2>사업개요</h2>
-        <p class="lead">입주자 모집공고와 공식 분양 자료 기준입니다. 숫자로 보는 올 뉴 챔피언스시티 1차의 규모를 확인해 보세요.</p>
-      </div>
-      <div class="overview-grid">
-        <aside class="overview-card reveal" aria-label="단지 규모 요약">
-          <p class="oc-label">1차 공급 세대</p>
-          <p class="oc-big">3,216<small>세대</small></p>
-          <p class="oc-sub">총 4,315세대 중 1차 · 전용 84㎡ 2,534세대</p>
-          <ul class="oc-list">
-            <li><span>최고 층수 · 동수</span><strong>49층 · 12개동</strong></li>
-            <li><span>전용면적</span><strong>84 ~ 214㎡</strong></li>
-            <li><span>주차대수</span><strong>5,354대</strong></li>
-            <li><span>계약금</span><strong>5% · 1차 1,000만 원</strong></li>
-            <li><span>입주예정</span><strong>2030년 11월</strong></li>
-          </ul>
-          <a class="btn btn-gold btn-block" href="#reserve">방문예약 신청하기</a>
-        </aside>
-
-        <div class="table-wrap reveal">
-          <table class="ov-table">
-            <caption class="sr-only">올 뉴 챔피언스시티 1차 사업개요</caption>
-            <tbody>
-              <tr><th scope="row">단지명</th><td>올 뉴 챔피언스시티 1차</td></tr>
-              <tr><th scope="row">위치</th><td>전남광주통합특별시 북구 임동 100-1 일원 (서림로 60)</td></tr>
-              <tr><th scope="row">규모</th><td>지하 3층 ~ 지상 49층, 12개동</td></tr>
-              <tr><th scope="row">세대수</th><td>총 4,315세대 중 1차 <strong>3,216세대</strong> <span class="sub">(전용 84㎡ 2,534세대)</span></td></tr>
-              <tr><th scope="row">전용면적</th><td>84 · 103 · 112 · 128 · 200~214㎡</td></tr>
-              <tr><th scope="row">대지면적</th><td>97,730.70㎡ (약 29,564평)</td></tr>
-              <tr><th scope="row">건폐율 / 용적률</th><td>33.24% / 439.52%</td></tr>
-              <tr><th scope="row">주차대수</th><td><strong>5,354대</strong> (세대당 약 1.5대)</td></tr>
-              <tr><th scope="row">입주예정</th><td>2030년 11월 예정</td></tr>
-              <tr><th scope="row">시행 / 시공</th><td>챔피언스시티복합개발PFV / 우미건설 · 신영씨앤디</td></tr>
-            </tbody>
-          </table>
-          <p class="fine">※ 입주자 모집공고(공고번호 2026000419)와 분양 홍보물 기준입니다. 일정과 조건은 사업 추진 과정에서 변경될 수 있습니다.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ================= LOCATION / COMMUNITY ================= -->
-  <section id="location" class="section location">
-    <div class="container">
-      <div class="section-head reveal">
-        <p class="kicker">LOCATION &amp; COMMUNITY</p>
-        <h2>입지 · 교통 · 커뮤니티</h2>
-        <p class="lead">쇼핑·교육·문화·휴식이 단지 안팎에서 이어지는 복합 생활권. 탭을 눌러 자세히 확인해 보세요.</p>
-      </div>
-
-      <div class="tabs reveal">
-        <div class="tablist" role="tablist" aria-label="입지 · 교통 · 커뮤니티 안내">
-          <button type="button" class="tab" role="tab" id="tab-comm" aria-controls="panel-comm" aria-selected="true" tabindex="0">커뮤니티</button>
-          <button type="button" class="tab" role="tab" id="tab-biz" aria-controls="panel-biz" aria-selected="false" tabindex="-1">입지·상업</button>
-          <button type="button" class="tab" role="tab" id="tab-traffic" aria-controls="panel-traffic" aria-selected="false" tabindex="-1">교통·개발</button>
-        </div>
-
-        <div class="tabpanel" id="panel-comm" role="tabpanel" aria-labelledby="tab-comm">
-          <div class="info-grid">
-            <article class="info-card">
-              <span class="info-badge">B1F 챔스클럽</span>
-              <h3>실내수영장 · 사우나 · 피트니스</h3>
-              <p><b>25m 4레인 실내수영장</b>과 키즈풀, 남·녀 사우나, 피트니스(약 227평), 실내체육관이 지하 1층 챔스클럽에 들어섭니다.</p>
-            </article>
-            <article class="info-card">
-              <span class="info-badge">GOLF CLUB</span>
-              <h3>골프클럽</h3>
-              <p>전 타석 <b>GDR 스크린골프</b>, 20m 어프로치 4타석과 퍼팅존을 갖춘 실내 골프 시설이 마련됩니다.</p>
-            </article>
-            <article class="info-card">
-              <span class="info-badge">44F · SKY 139</span>
-              <h3>스카이라운지 · 게스트하우스</h3>
-              <p>44층 <b>스카이라운지</b>에서 무등산과 도심 파노라마를, <b>스카이 게스트하우스</b>(디럭스·그랜드 디럭스·패밀리 스위트 각 2실)에서 특별한 손님맞이를 즐기세요.</p>
-            </article>
-            <article class="info-card">
-              <span class="info-badge">DINING</span>
-              <h3>다이닝라운지</h3>
-              <p>조리시설을 갖춘 <b>프리미엄 주거 서비스</b> 공간. 모임과 식사를 단지 안에서 편하게 즐길 수 있습니다.</p>
-            </article>
-            <article class="info-card">
-              <span class="info-badge">EDU LOUNGE</span>
-              <h3>에듀라운지 · 독서실</h3>
-              <p>영풍문고 큐레이션 북카페와 카페형·관리형 독서실 등 아이와 온 가족이 함께하는 학습·문화 공간이 준비됩니다.</p>
-            </article>
-            <article class="info-card">
-              <span class="info-badge">EDUCATION</span>
-              <h3>입주민 교육 혜택</h3>
-              <p><b>YBM 원어민 영어 교육 프로그램</b> 입주민 무상 2년, <b>종로엠스쿨 입주민 특별 할인</b> 2년(분양 홍보물 기준). 챔피언스몰에는 종로엠스쿨·YBM·영풍문고 입점이 예정되어 있습니다.</p>
-            </article>
-          </div>
-          <p class="tab-note">※ 시설의 위치·규모·명칭·운영 방식과 교육 혜택은 실제 시공·운영 시 변경될 수 있습니다.</p>
-        </div>
-
-        <div class="tabpanel" id="panel-biz" role="tabpanel" aria-labelledby="tab-biz" hidden>
-          <div class="info-grid">
-            <article class="info-card">
-              <span class="info-badge">SHOPPING</span>
-              <h3>더현대 광주</h3>
-              <p>더현대 서울 대비 <b>약 1.4배 규모</b>. 2026년 1월 착공했으며 <b>2029년 개장 목표</b>(확정 개장일 미정)로 추진 중입니다.</p>
-            </article>
-            <article class="info-card">
-              <span class="info-badge">MALL</span>
-              <h3>챔피언스몰</h3>
-              <p><b>종로엠스쿨·YBM·영풍문고</b> 등 입점 예정. 교육·의료·식음이 어우러지는 복합상업시설입니다.</p>
-            </article>
-            <article class="info-card">
-              <span class="info-badge">PARK</span>
-              <h3>약 1만 평 문화공원</h3>
-              <p>축구장 약 5개 규모의 도심 문화공원이 옛 전방·일신방직 부지에 조성됩니다. 산책하며 전시와 공연을 즐기는 공간이 됩니다.</p>
-            </article>
-            <article class="info-card">
-              <span class="info-badge">CENTER</span>
-              <h3>광주기아챔피언스필드 인근</h3>
-              <p>경기장을 걸어서 즐기는 생활권. 광주 북구 임동 옛 전방·일신방직 부지에 들어섭니다.</p>
-            </article>
-            <article class="info-card">
-              <span class="info-badge">HOTEL &amp; OFFICE</span>
-              <h3>특급호텔 · 업무시설</h3>
-              <p>약 300실 규모의 호텔과 복합업무시설이 함께 계획되어 있어 지역의 새로운 비즈니스 중심이 됩니다.</p>
-            </article>
-            <article class="info-card">
-              <span class="info-badge">MODEL HOUSE</span>
-              <h3>견본주택</h3>
-              <p><b>전남광주통합특별시 북구 경양로 9</b>. 방문예약 후 방문하시면 원하시는 일정에 맞춰 상담해 드립니다.</p>
-            </article>
-          </div>
-          <p class="tab-note">※ 시설 계획과 입점 업체, 개발 일정은 사업 추진 과정에서 변경될 수 있습니다.</p>
-        </div>
-
-        <div class="tabpanel" id="panel-traffic" role="tabpanel" aria-labelledby="tab-traffic" hidden>
-          <div class="info-grid">
-            <article class="info-card">
-              <span class="info-badge">RAIL · 계획</span>
-              <h3>도시철도 상무광천선</h3>
-              <p><b>상무역~광천권역~광주역, 7.78km</b> 구간의 상무광천선이 부지를 지나도록 계획되어 있습니다. 완공 시기는 확정되지 않았습니다.</p>
-            </article>
-            <article class="info-card">
-              <span class="info-badge">ROAD · 계획</span>
-              <h3>도로 신설 계획</h3>
-              <p>광천1교~신안교 <b>35m 도로 신설</b> 등 도심과 용봉IC를 빠르게 잇는 도로가 계획되어 있습니다.</p>
-            </article>
-            <article class="info-card">
-              <span class="info-badge">VISION</span>
-              <h3>주변 개발 계획</h3>
-              <p>광천동 재개발, 광주터미널 개발 등 주변 정비 사업이 함께 추진되어 지역 가치 상승이 기대됩니다.</p>
-            </article>
-            <article class="info-card">
-              <span class="info-badge">MODEL HOUSE</span>
-              <h3>견본주택 안내</h3>
-              <p>견본주택은 <b>전남광주통합특별시 북구 경양로 9</b>에 있습니다. 방문 전 예약하시면 대기 없이 상담받으실 수 있습니다.</p>
-            </article>
-            <article class="info-card">
-              <span class="info-badge">현장</span>
-              <h3>사업부지</h3>
-              <p>전남광주통합특별시 북구 임동 100-1 일원 <b>(서림로 60)</b>. 옛 전방·일신방직 부지 A2BL입니다.</p>
-            </article>
-            <article class="info-card">
-              <span class="info-badge">TIP</span>
-              <h3>상담 시 함께 확인하세요</h3>
-              <p>교통·개발 계획은 관계기관 사정에 따라 변경·지연될 수 있습니다. 입주 예정 시점의 실제 교통 여건은 상담으로 확인해 주세요.</p>
-            </article>
-          </div>
-          <p class="tab-note">※ 교통·개발 계획은 관계기관의 사정에 따라 변경되거나 지연될 수 있습니다.</p>
-        </div>
-      </div>
-
-      <ul class="visit-strip reveal">
-        <li>
-          <span class="vs-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg></span>
-          <div><small>견본주택</small><strong>전남광주통합특별시 북구 경양로 9</strong></div>
-        </li>
-        <li>
-          <span class="vs-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V9l8-5 8 5v11"/><path d="M9 20v-6h6v6"/></svg></span>
-          <div><small>현장</small><strong>북구 임동 100-1 일원 (서림로 60)</strong></div>
-        </li>
-        <li>
-          <span class="vs-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A15 15 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span>
-          <div><small>분양 상담</small><a href="tel:01032040100"><strong>민희 소장 · 010-3204-0100</strong></a></div>
-        </li>
-      </ul>
-    </div>
-  </section>
-
-  <!-- ================= PRICE ================= -->
-  <section id="price" class="section price">
-    <div class="container">
-      <div class="section-head reveal">
-        <p class="kicker">PRICE GUIDE</p>
-        <h2>타입별 분양가 안내</h2>
-        <p class="lead">입주자 모집공고 기준 최저층~최고층 분양가입니다. <strong>발코니 확장비는 별도</strong>이며, 같은 타입도 동·호수·층·향에 따라 금액이 달라집니다. 원하는 타입을 누르면 견적 계산기로 이동합니다.</p>
-      </div>
-
-      <div class="price-list">
-        <div class="price-group reveal">
-          <div class="pg-head">
-            <div><span class="pg-size">34평형</span><h3>전용 84㎡</h3></div>
-            <span class="pg-ext">발코니 확장비 2,600~3,300만 원 별도</span>
-          </div>
-          <button type="button" class="price-row" data-calc="84AB" aria-label="84A 84B 타입 견적 계산하기">
-            <span class="pr-type">84A · 84B</span>
-            <span class="pr-range">7억 3,500만 ~ 8억 7,000만 원</span>
-            <span class="pr-go" aria-hidden="true">견적 계산 →</span>
-          </button>
-          <button type="button" class="price-row" data-calc="84C" aria-label="84C 타입 견적 계산하기">
-            <span class="pr-type">84C</span>
-            <span class="pr-range">7억 800만 ~ 8억 4,200만 원</span>
-            <span class="pr-go" aria-hidden="true">견적 계산 →</span>
-          </button>
-          <button type="button" class="price-row" data-calc="84D" aria-label="84D 타입 견적 계산하기">
-            <span class="pr-type">84D</span>
-            <span class="pr-range">7억 2,600만 ~ 8억 6,500만 원</span>
-            <span class="pr-go" aria-hidden="true">견적 계산 →</span>
-          </button>
-          <button type="button" class="price-row" data-calc="84EF" aria-label="84E 84F 타입 견적 계산하기">
-            <span class="pr-type">84E · 84F</span>
-            <span class="pr-range">7억 1,800만 ~ 8억 5,400만 원</span>
-            <span class="pr-go" aria-hidden="true">견적 계산 →</span>
-          </button>
-        </div>
-
-        <div class="price-group reveal">
-          <div class="pg-head">
-            <div><span class="pg-size">42평형</span><h3>전용 103㎡</h3></div>
-            <span class="pg-ext">발코니 확장비 3,500만 원 별도</span>
-          </div>
-          <button type="button" class="price-row" data-calc="103A" aria-label="103A 타입 견적 계산하기">
-            <span class="pr-type">103A</span>
-            <span class="pr-range">9억 1,500만 ~ 10억 5,300만 원</span>
-            <span class="pr-go" aria-hidden="true">견적 계산 →</span>
-          </button>
-          <button type="button" class="price-row" data-calc="103B" aria-label="103B 타입 견적 계산하기">
-            <span class="pr-type">103B</span>
-            <span class="pr-range">8억 8,000만 ~ 10억 3,600만 원</span>
-            <span class="pr-go" aria-hidden="true">견적 계산 →</span>
-          </button>
-        </div>
-
-        <div class="price-group reveal">
-          <div class="pg-head">
-            <div><span class="pg-size">45평형</span><h3>전용 112㎡</h3></div>
-            <span class="pg-ext">발코니 확장비 3,800만 원 별도</span>
-          </div>
-          <button type="button" class="price-row" data-calc="112A" aria-label="112A 타입 견적 계산하기">
-            <span class="pr-type">112A</span>
-            <span class="pr-range">10억 4,000만 ~ 11억 9,500만 원</span>
-            <span class="pr-go" aria-hidden="true">견적 계산 →</span>
-          </button>
-        </div>
-
-        <div class="price-group reveal">
-          <div class="pg-head">
-            <div><span class="pg-size">52평형</span><h3>전용 128㎡</h3></div>
-            <span class="pg-ext">발코니 확장비 4,300만 원 별도</span>
-          </div>
-          <button type="button" class="price-row" data-calc="128A" aria-label="128A 타입 견적 계산하기">
-            <span class="pr-type">128A</span>
-            <span class="pr-range">11억 7,900만 ~ 13억 5,500만 원</span>
-            <span class="pr-go" aria-hidden="true">견적 계산 →</span>
-          </button>
-        </div>
-
-        <div class="price-group reveal">
-          <div class="pg-head">
-            <div><span class="pg-size">펜트하우스 · 49층 6세대</span><h3>전용 200~214㎡</h3></div>
-            <span class="pg-ext">펜트하우스는 납부 조건 상담 필요</span>
-          </div>
-          <button type="button" class="price-row ph-row" data-calc="PH" aria-label="펜트하우스 견적 계산하기">
-            <span class="pr-type">PH (200~214㎡)</span>
-            <span class="pr-range">29억 2,000만 ~ 31억 6,000만 원</span>
-            <span class="pr-go" aria-hidden="true">견적 계산 →</span>
-          </button>
-        </div>
-      </div>
-
-      <p class="fine reveal">※ 입주자 모집공고(공고번호 2026000419) 공급금액 기준입니다. 발코니 확장비·취득세 등은 별도이며, 펜트하우스는 납부 조건이 다를 수 있습니다. 동·호수·층·향과 옵션에 따라 실제 계약 금액이 달라지므로 정확한 금액은 상담으로 확인해 주세요.</p>
-    </div>
-  </section>
-
-  <!-- ================= CALCULATOR ================= -->
-  <section id="calc" class="section calc">
-    <div class="container">
-      <div class="section-head light reveal">
-        <p class="kicker">QUOTE CALCULATOR</p>
-        <h2>맞춤 견적 계산기</h2>
-        <p class="lead">평형과 분양가를 선택하면 계약금 5%(계약 시 1차 1,000만 원 정액 + 30일 이내 잔액), 중도금 60%(6회 · 이자후불제), 잔금 35%를 입주자 모집공고 기준으로 바로 계산해 드립니다.</p>
-      </div>
-
-      <div class="calc-grid reveal">
-        <div class="calc-panel">
-          <div class="calc-field">
-            <p class="calc-label" id="calcTypeLabel">평형 선택</p>
-            <div class="calc-chips" role="group" aria-labelledby="calcTypeLabel">
-              <button type="button" class="calc-chip active" data-type="84AB" aria-pressed="true">84A/B<small>7억 3,500만~</small></button>
-              <button type="button" class="calc-chip" data-type="84C" aria-pressed="false">84C<small>7억 800만~</small></button>
-              <button type="button" class="calc-chip" data-type="84D" aria-pressed="false">84D<small>7억 2,600만~</small></button>
-              <button type="button" class="calc-chip" data-type="84EF" aria-pressed="false">84E/F<small>7억 1,800만~</small></button>
-              <button type="button" class="calc-chip" data-type="103A" aria-pressed="false">103A<small>9억 1,500만~</small></button>
-              <button type="button" class="calc-chip" data-type="103B" aria-pressed="false">103B<small>8억 8,000만~</small></button>
-              <button type="button" class="calc-chip" data-type="112A" aria-pressed="false">112A<small>10억 4,000만~</small></button>
-              <button type="button" class="calc-chip" data-type="128A" aria-pressed="false">128A<small>11억 7,900만~</small></button>
-              <button type="button" class="calc-chip" data-type="PH" aria-pressed="false">펜트하우스<small>29억 2,000만~</small></button>
-            </div>
-          </div>
-
-          <div class="calc-field">
-            <div class="calc-row-head">
-              <label class="calc-label" for="calcRange">분양가 선택</label>
-              <span class="calc-type-name" id="calcTypeName">전용 84㎡ A·B</span>
-            </div>
-            <p class="calc-price" id="calcPrice">7억 3,500만 원</p>
-            <input type="range" id="calcRange" min="73500" max="87000" step="100" value="73500" aria-label="분양가 조절">
-            <div class="calc-range-ends"><span id="calcMin">7억 3,500만 원</span><span id="calcMax">8억 7,000만 원</span></div>
-            <p class="calc-ext">발코니 확장비: <strong id="calcExt">2,600~3,300만 원</strong> (별도)</p>
-          </div>
-        </div>
-
-        <div class="calc-result">
-          <div class="cr-head">
-            <h3>예상 납부 금액</h3>
-            <span class="cr-badge">분양가<b id="outTotal">7억 3,500만 원</b></span>
-          </div>
-          <div class="cr-bar" aria-hidden="true"><span class="b1"></span><span class="b2"></span><span class="b3"></span></div>
-          <ul class="cr-legend" aria-hidden="true">
-            <li><i class="l1"></i>계약금 5%</li>
-            <li><i class="l2"></i>중도금 60%</li>
-            <li><i class="l3"></i>잔금 35%</li>
-          </ul>
-
-          <div class="cr-row">
-            <div class="cr-t">
-              <span class="cr-step" aria-hidden="true">1</span>
-              <div><strong>계약금 5%</strong><small>계약 시 1,000만 원 정액 + 계약 후 30일 이내 잔액</small></div>
-            </div>
-            <div class="cr-v"><b id="outDeposit">3,675만 원</b><small>30일 이내 잔액 <span id="outDepositRest">2,675만 원</span></small></div>
-          </div>
-
-          <div class="cr-row">
-            <div class="cr-t">
-              <span class="cr-step" aria-hidden="true">2</span>
-              <div><strong>중도금 60%</strong><small>6회 분납 · 이자후불제 (2027.07~2030.03 예정)</small></div>
-            </div>
-            <div class="cr-v"><b id="outMid">4억 4,100만 원</b><small id="outMidEach">회차당 7,350만 원 × 6회</small></div>
-          </div>
-
-          <div class="cr-row">
-            <div class="cr-t">
-              <span class="cr-step" aria-hidden="true">3</span>
-              <div><strong>잔금 35%</strong><small>입주 시 (2030년 11월 예정)</small></div>
-            </div>
-            <div class="cr-v"><b id="outFinal">2억 5,725만 원</b><small>발코니 확장비·취득세 별도</small></div>
-          </div>
-
-          <p class="cr-note" id="phNote" hidden>※ 펜트하우스는 실제 납부 조건이 다를 수 있으니 상담으로 확인해 주세요.</p>
-          <p class="cr-note">※ 중도금은 사업주체가 지정한 대출을 이용하면 이자를 입주 때 내는 이자후불제입니다. 대출 가능 여부·금리·한도는 금융기관 심사에 따르며, 실제 납부 일정은 견본주택에서 확인하세요.</p>
-          <div class="cr-actions">
-            <a class="btn btn-primary" href="tel:01032040100">전화 상담</a>
-            <a class="btn btn-outline" href="#reserve">방문예약</a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ================= FAQ ================= -->
-  <section id="faq" class="section faq">
-    <div class="container narrow">
-      <div class="section-head center reveal">
-        <p class="kicker">FAQ</p>
-        <h2>자주 묻는 질문</h2>
-        <p class="lead">상담 전에 가장 많이 여쭤보시는 내용을 모았습니다.</p>
-      </div>
-
-      <div class="faq-list reveal">
-        <div class="faq-item open">
-          <h3 class="faq-h"><button type="button" class="faq-q" id="faq-q1" aria-expanded="true" aria-controls="faq-a1"><span class="faq-tag" aria-hidden="true">Q</span><span>챔피언스시티는 어디에 있나요?</span><span class="faq-ic" aria-hidden="true"></span></button></h3>
-          <div class="faq-a" id="faq-a1" role="region" aria-labelledby="faq-q1" aria-hidden="false"><div><p>전남광주통합특별시 북구 임동 100-1 일원(서림로 60), 광주기아챔피언스필드 인근 옛 전방·일신방직 부지입니다. 견본주택은 <strong>북구 경양로 9</strong>에 있습니다.</p></div></div>
-        </div>
-        <div class="faq-item">
-          <h3 class="faq-h"><button type="button" class="faq-q" id="faq-q2" aria-expanded="false" aria-controls="faq-a2"><span class="faq-tag" aria-hidden="true">Q</span><span>몇 세대이고 어떤 평형으로 구성되나요?</span><span class="faq-ic" aria-hidden="true"></span></button></h3>
-          <div class="faq-a" id="faq-a2" role="region" aria-labelledby="faq-q2" aria-hidden="true" inert><div><p>총 4,315세대 중 1차 <strong>3,216세대</strong>이며, 전용 84·103·112·128㎡와 펜트하우스(200~214㎡)로 구성됩니다. 전용 84㎡가 2,534세대로 약 79%를 차지합니다.</p></div></div>
-        </div>
-        <div class="faq-item">
-          <h3 class="faq-h"><button type="button" class="faq-q" id="faq-q3" aria-expanded="false" aria-controls="faq-a3"><span class="faq-tag" aria-hidden="true">Q</span><span>지금 바로 계약할 수 있나요?</span><span class="faq-ic" aria-hidden="true"></span></button></h3>
-          <div class="faq-a" id="faq-a3" role="region" aria-labelledby="faq-q3" aria-hidden="true" inert><div><p>네. 2026년 10월 31일부터 남은 세대를 대상으로 <strong>견본주택에서 선착순 동·호수 지정 계약</strong>이 진행 중입니다. 남은 동·호수는 수시로 달라지므로 <strong>010-3204-0100</strong>으로 확인해 주세요.</p></div></div>
-        </div>
-        <div class="faq-item">
-          <h3 class="faq-h"><button type="button" class="faq-q" id="faq-q4" aria-expanded="false" aria-controls="faq-a4"><span class="faq-tag" aria-hidden="true">Q</span><span>계약금·중도금·잔금은 어떻게 나눠 내나요?</span><span class="faq-ic" aria-hidden="true"></span></button></h3>
-          <div class="faq-a" id="faq-a4" role="region" aria-labelledby="faq-q4" aria-hidden="true" inert><div><p>계약금 <strong>5%</strong>(계약 시 1,000만 원 정액 + 계약 후 30일 이내 잔액), 중도금 <strong>60%</strong>(6회 분납, 2027년 7월~2030년 3월 예정), 잔금 <strong>35%</strong>(입주 시)입니다. 중도금은 사업주체가 지정한 대출을 이용하면 이자를 입주 때 내는 <strong>이자후불제</strong>로 운영되며, 대출 가능 여부·금리·한도는 금융기관 심사에 따릅니다.</p></div></div>
-        </div>
-        <div class="faq-item">
-          <h3 class="faq-h"><button type="button" class="faq-q" id="faq-q5" aria-expanded="false" aria-controls="faq-a5"><span class="faq-tag" aria-hidden="true">Q</span><span>전매와 실거주 의무는 어떻게 되나요?</span><span class="faq-ic" aria-hidden="true"></span></button></h3>
-          <div class="faq-a" id="faq-a5" role="region" aria-labelledby="faq-q5" aria-hidden="true" inert><div><p>비규제지역으로 <strong>실거주 의무가 없습니다</strong>. 전매 제한은 최초 당첨자 발표일(2026년 9월 22일)부터 6개월이어서 <strong>2027년 3월 22일 이후 전매가 가능</strong>합니다. 관련 법령에 따라 달라질 수 있으니 계약 전 다시 확인하시기 바랍니다.</p></div></div>
-        </div>
-        <div class="faq-item">
-          <h3 class="faq-h"><button type="button" class="faq-q" id="faq-q6" aria-expanded="false" aria-controls="faq-a6"><span class="faq-tag" aria-hidden="true">Q</span><span>입주는 언제인가요?</span><span class="faq-ic" aria-hidden="true"></span></button></h3>
-          <div class="faq-a" id="faq-a6" role="region" aria-labelledby="faq-q6" aria-hidden="true" inert><div><p><strong>2030년 11월 예정</strong>입니다. 정확한 입주일은 사업 추진 과정에서 추후 통보됩니다.</p></div></div>
-        </div>
-        <div class="faq-item">
-          <h3 class="faq-h"><button type="button" class="faq-q" id="faq-q7" aria-expanded="false" aria-controls="faq-a7"><span class="faq-tag" aria-hidden="true">Q</span><span>더현대 광주는 언제 개장하나요?</span><span class="faq-ic" aria-hidden="true"></span></button></h3>
-          <div class="faq-a" id="faq-a7" role="region" aria-labelledby="faq-q7" aria-hidden="true" inert><div><p>2026년 1월 착공했고 <strong>2029년 개장을 목표</strong>로 추진 중이며, 확정 개장일은 정해지지 않았습니다. 일정은 변경될 수 있습니다.</p></div></div>
-        </div>
-        <div class="faq-item">
-          <h3 class="faq-h"><button type="button" class="faq-q" id="faq-q8" aria-expanded="false" aria-controls="faq-a8"><span class="faq-tag" aria-hidden="true">Q</span><span>타입별 분양가는 얼마인가요?</span><span class="faq-ic" aria-hidden="true"></span></button></h3>
-          <div class="faq-a" id="faq-a8" role="region" aria-labelledby="faq-q8" aria-hidden="true" inert><div><p>전용 84㎡ 7억 800만~8억 7,000만 원, 103㎡ 8억 8,000만~10억 5,300만 원, 112㎡ 10억 4,000만~11억 9,500만 원, 128㎡ 11억 7,900만~13억 5,500만 원, 펜트하우스 29억 2,000만~31억 6,000만 원입니다(발코니 확장비 별도). 같은 타입도 동·층·향에 따라 달라지니 정확한 금액은 상담으로 확인해 주세요.</p></div></div>
-        </div>
-        <div class="faq-item">
-          <h3 class="faq-h"><button type="button" class="faq-q" id="faq-q9" aria-expanded="false" aria-controls="faq-a9"><span class="faq-tag" aria-hidden="true">Q</span><span>견본주택 방문은 어떻게 예약하나요?</span><span class="faq-ic" aria-hidden="true"></span></button></h3>
-          <div class="faq-a" id="faq-a9" role="region" aria-labelledby="faq-q9" aria-hidden="true" inert><div><p>이 페이지 아래의 <strong>방문예약 신청서(네이버 폼)</strong>에 원하는 일정을 남겨 주시거나, <strong>010-3204-0100</strong>으로 전화·문자 주시면 확인 후 안내해 드립니다. 견본주택은 북구 경양로 9에 있습니다.</p></div></div>
-        </div>
-        <div class="faq-item">
-          <h3 class="faq-h"><button type="button" class="faq-q" id="faq-q10" aria-expanded="false" aria-controls="faq-a10"><span class="faq-tag" aria-hidden="true">Q</span><span>아이 학교는 어떻게 되나요?</span><span class="faq-ic" aria-hidden="true"></span></button></h3>
-          <div class="faq-a" id="faq-a10" role="region" aria-labelledby="faq-q10" aria-hidden="true" inert><div><p>현재 통학구역은 <strong>광주서림초등학교</strong>(도보 약 13분)입니다. 단지 내 초등학교 부지는 계획되어 있으나 개교 시기는 정해지지 않았습니다.</p></div></div>
-        </div>
-        <div class="faq-item">
-          <h3 class="faq-h"><button type="button" class="faq-q" id="faq-q11" aria-expanded="false" aria-controls="faq-a11"><span class="faq-tag" aria-hidden="true">Q</span><span>상무광천선은 언제 개통하나요?</span><span class="faq-ic" aria-hidden="true"></span></button></h3>
-          <div class="faq-a" id="faq-a11" role="region" aria-labelledby="faq-q11" aria-hidden="true" inert><div><p>도시철도 상무광천선(상무역~광천권역~광주역, 7.78km)이 계획되어 있으나 완공 시기는 확정되지 않았습니다. 2030년 11월 입주 시점에는 개통 전일 수 있어 주변 도로·교통 대책을 함께 살펴보시길 권해 드립니다.</p></div></div>
-        </div>
-      </div>
-      <p class="faq-more reveal">궁금한 점이 더 있으신가요? <a href="tel:01032040100">전화 010-3204-0100</a> 또는 <a href="sms:01032040100">문자</a>로 문의해 주세요.</p>
-    </div>
-  </section>
-
-  <!-- ================= RESERVE ================= -->
-  <section id="reserve" class="section reserve">
-    <div class="container">
-      <div class="section-head center reveal">
-        <p class="kicker">RESERVATION</p>
-        <h2>방문예약 · 상담</h2>
-        <p class="lead">견본주택 방문 일정을 남겨 주시면 확인 후 안내해 드립니다. 전화·문자 상담도 편하게 연락 주세요.</p>
-      </div>
-
-      <div class="reserve-grid">
-        <div class="reserve-card reveal">
-          <p class="rc-kicker">민희 소장에게 직접 문의</p>
-          <h3>올 뉴 챔피언스시티 1차<br>방문 상담 안내</h3>
-          <ul class="rc-list">
-            <li><span>견본주택</span><strong>전남광주통합특별시 북구 경양로 9</strong></li>
-            <li><span>현장</span><strong>북구 임동 100-1 일원 (서림로 60)</strong></li>
-            <li><span>분양 상담</span><strong><a href="tel:01032040100">010-3204-0100</a></strong></li>
-          </ul>
-          <div class="rc-actions">
-            <a class="btn btn-gold" href="tel:01032040100">📞 전화 바로 걸기</a>
-            <a class="btn btn-ghost" href="sms:01032040100">💬 문자 문의</a>
-          </div>
-          <p class="rc-note">방문 전 미리 예약하시면 원하시는 시간에 맞춰 상담해 드립니다. 선착순 동·호 지정 계약도 견본주택에서 진행 중입니다.</p>
-        </div>
-
-        <div class="form-card reveal">
-          <div class="fc-head">
-            <div><p class="fc-kicker">온라인 예약 · 네이버 폼</p><h3>방문예약 신청서</h3></div>
-            <a class="btn btn-primary btn-sm" href="https://naver.me/FCZmp8B1" target="_blank" rel="noopener">네이버 폼으로 예약하기 ↗</a>
-          </div>
-          <iframe class="form-frame" src="https://naver.me/FCZmp8B1" title="올 뉴 챔피언스시티 1차 모델하우스 방문예약 신청 (네이버 폼)" loading="lazy">이 브라우저에서는 신청서를 바로 표시할 수 없습니다. <a href="https://naver.me/FCZmp8B1" target="_blank" rel="noopener">새 창에서 방문예약 폼 열기</a></iframe>
-          <p class="fc-fallback">신청서가 화면에 보이지 않으면 <a href="https://naver.me/FCZmp8B1" target="_blank" rel="noopener">여기에서 네이버 폼 새 창으로 열기</a>를 눌러 주세요.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-</main>
-
-<!-- ================= FOOTER ================= -->
-<footer class="footer">
-  <div class="container">
-    <div class="foot-top">
-      <div class="foot-brand">
-        <span class="logo-plate"><svg class="cc-logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 621.9992 162" role="img" aria-label="올 뉴 챔피언스시티(ALL NEW CHAMPIONS CITY) 로고"><path d="M22.3541,164.1109c23.706,14.454,52.424,24.788,84.79,30.783l-26.787-30.81,26.787-30.814c-32.368,5.986-61.087,16.333-84.79,30.787h-.092a.4155.4155,0,0,0,.045.027c-.016.009-.029.018-.045.027Z" transform="translate(-22.2621 -83.1179)" fill="#b42800"/><path d="M111.4225,245.1179c71.84-28.294,87.362-81,87.362-81-.09-.333-15.524-52.704-87.362-81v50.374l80.388,30.626-80.388,30.625Z" transform="translate(-22.2621 -83.1179)" fill="#b42800"/><path d="M274.5623,144.7573c-.457-8.326-4.446-11.144-10.071-11.144-6.801,0-11.644,4.85-11.644,16.648v3.671c0,11.6,4.58,16.387,11.575,16.387,6.215,0,10.529-2.95,11.316-12.717h9.679c-1.174,14.222-9.614,19.597-20.993,19.597-12.688,0-22.498-8.849-22.498-23.794v-3.017c0-15.335,10.27-23.661,22.563-23.661,11.118,0,19.684,4.982,20.733,18.026H274.56Z" transform="translate(-22.2621 -83.1179)" fill="#301405"/><polygon points="280.18 44.199 280.18 64.124 298.425 64.124 298.425 44.199 309.152 44.199 309.152 93.36 298.425 93.36 298.425 71.008 280.18 71.008 280.18 93.36 269.453 93.36 269.453 44.199 280.18 44.199" fill="#301405"/><path d="M365.0793,127.3175l16.417,49.16H370.64l-4.515-13.766h-17.724l-4.579,13.766h-7.65l16.415-49.16Zm-1.244,28.578-6.607-20.056-6.603,20.056Z" transform="translate(-22.2621 -83.1179)" fill="#301405"/><polygon points="379.043 44.199 389.507 81.233 400.102 44.199 415.275 44.199 415.275 93.36 404.548 93.36 404.548 53.702 393.235 93.36 382.902 93.36 371.523 53.965 371.523 93.36 364 93.36 364 44.199 379.047 44.199 379.043 44.199" fill="#301405"/><path d="M465.5393,127.3173c10.986,0,18.837,4.391,18.837,14.814,0,9.963-6.606,14.616-18.837,14.616h-8.566v19.729h-10.727v-49.157h19.295Zm8.177,14.747c0-5.176-2.944-7.865-9.027-7.865h-7.716v15.732h7.716c6.083,0,9.027-2.687,9.027-7.867" transform="translate(-22.2621 -83.1179)" fill="#301405"/><rect x="467.512" y="44.1991" width="10.727" height="49.161" fill="#301405"/><path d="M553.3062,150.3922v3.017c0,14.945-10.595,23.794-23.023,23.794-12.49,0-23.087-8.849-23.087-23.794v-3.017c0-15.335,10.662-23.661,23.087-23.661,12.361,0,23.023,8.326,23.023,23.661m-35.187-.131v3.672c0,11.797,5.101,16.386,12.1639,16.386,6.999,0,12.165-4.589,12.165-16.386v-3.672c0-12.192-5.166-16.648-12.165-16.648-7.063,0-12.1639,4.458-12.1639,16.648" transform="translate(-22.2621 -83.1179)" fill="#301405"/><polygon points="551.402 44.199 569.319 79.66 569.319 44.199 577.107 44.199 577.107 93.36 565.329 93.36 545.452 54.029 545.452 93.36 537.668 93.36 537.668 44.199 551.402 44.199" fill="#301405"/><path d="M615.7453,139.38c0,3.801,2.751,5.111,10.599,7.014,12.95,3.279,17.917,6.948,17.917,16.255,0,8.391-6.802,14.551-18.377,14.551-11.641,0-20.276-5.768-20.798-17.566h10.399c.458,7.999,4.38,10.752,10.662,10.752,5.23,0,8.435-2.165,8.435-6.423,0-4.131-2.422-5.831-11.379-8.063-10.334-2.687-16.608-6.423-16.608-15.073,0-8.588,7.124-14.092,16.873-14.092,10.916,0,18.245,4.719,19.095,15.861h-9.877c-.658-6.88-4.126-9.045-9.027-9.045-4.507,0-7.916,1.506-7.916,5.833Z" transform="translate(-22.2621 -83.1179)" fill="#301405"/><path d="M274.5623,210.2949c-.457-8.326-4.446-11.142-10.071-11.142-6.801,0-11.644,4.85-11.644,16.649v3.672c0,11.601,4.58,16.388,11.575,16.388,6.215,0,10.529-2.951,11.316-12.717h9.679c-1.174,14.222-9.614,19.598-20.993,19.598-12.688,0-22.498-8.85-22.498-23.795v-3.016c0-15.34,10.27-23.662,22.563-23.662,11.118,0,19.684,4.982,20.733,18.027H274.56Z" transform="translate(-22.2621 -83.1179)" fill="#301405"/><rect x="269.531" y="109.7421" width="10.727" height="49.161" fill="#301405"/><polygon points="322.847 109.742 322.847 116.623 309.504 116.623 309.504 158.903 298.777 158.903 298.777 116.623 285.434 116.623 285.434 109.742 322.845 109.742 322.847 109.742" fill="#301405"/><polygon points="351.845 136.683 351.845 158.903 341.055 158.903 341.055 136.944 326.012 109.742 337.652 109.742 348.115 129.144 358.515 109.742 366.821 109.742 351.845 136.683" fill="#301405"/><path d="M256.4993,86.2627l8.276,24.716h-5.472l-2.276-6.92h-8.935l-2.309,6.92h-3.857l8.276-24.716Zm-.626,14.369-3.332-10.086-3.331,10.086Z" transform="translate(-22.2621 -83.1179)" fill="#301405"/><polygon points="250.599 3.145 250.599 24.402 261.283 24.402 261.283 27.863 245.191 27.863 245.191 3.145 250.599 3.145" fill="#301405"/><polygon points="269.9 3.145 269.9 24.402 280.583 24.402 280.583 27.863 264.492 27.863 264.492 3.145 269.9 3.145" fill="#301405"/><polygon points="298.266 3.145 307.302 20.973 307.302 3.145 311.225 3.145 311.225 27.861 305.29 27.861 295.268 8.089 295.268 27.861 291.344 27.861 291.344 3.145 298.267 3.145 298.266 3.145" fill="#301405"/><polygon points="332.573 3.145 332.573 6.606 321.263 6.606 321.263 13.263 331.486 13.263 331.486 16.69 321.263 16.69 321.263 24.4 332.935 24.4 332.935 27.861 315.855 27.861 315.855 3.145 332.573 3.145" fill="#301405"/><polygon points="335.232 3.145 340.706 3.145 344.828 21.173 349.476 3.145 354.784 3.145 359.335 21.04 363.455 3.145 367.445 3.145 361.641 27.861 356.038 27.861 351.354 9.736 346.64 27.861 341.034 27.861 335.23 3.145 335.232 3.145" fill="#301405"/></svg></span>
-        <p>광주의 중심에 도시의 미래를 짓다.<br>올 뉴 챔피언스시티 1차 분양 상담</p>
-      </div>
-      <div class="foot-info">
-        <p><strong>민희 소장</strong> · <a href="tel:01032040100">010-3204-0100</a> · 견본주택 북구 경양로 9</p>
-        <p class="foot-links"><a href="#price">타입별 분양가</a> · <a href="#calc">맞춤 견적 계산기</a> · <a href="#faq">자주 묻는 질문</a> · <a href="#reserve">방문예약</a></p>
-      </div>
-    </div>
-    <p class="foot-disc">본 페이지는 입주자모집공고(공고번호 2026000419)와 공식 분양 홍보물 등 공개 자료를 바탕으로 민희 소장이 상담 안내를 위해 제작한 페이지이며, 사업주체의 공식 홈페이지가 아닙니다. 분양가·일정·개발 계획은 사업 추진 과정에서 변경될 수 있으므로 계약 전 견본주택에서 반드시 확인하시기 바랍니다. 본문의 그래픽은 이해를 돕기 위한 일러스트로 실제와 다를 수 있습니다.</p>
-    <dl class="foot-biz" aria-label="사업자 정보">
-      <div><dt>상호</dt><dd>상무평화공인중개사사무소</dd></div>
-      <div><dt>대표</dt><dd>강민희</dd></div>
-      <div><dt>사업자등록번호</dt><dd>410-09-47675</dd></div>
-      <div><dt>소재지</dt><dd>광주 서구 시청로 71, 103호</dd></div>
-    </dl>
-    <p class="foot-copy">© 2026 올 뉴 챔피언스시티 1차 분양 상담 · 민희 소장</p>
-  </div>
-</footer>
-
-<!-- ================= MOBILE BAR ================= -->
-<nav class="mobile-bar" aria-label="빠른 상담 메뉴">
-  <a class="mb-btn" href="tel:01032040100"><span aria-hidden="true">📞</span>전화</a>
-  <a class="mb-btn" href="sms:01032040100"><span aria-hidden="true">💬</span>문자</a>
-  <a class="mb-btn mb-primary" href="#reserve">방문예약</a>
-</nav>
-
-<script>
-(function () {
-  'use strict';
-
-  /* ---------- sticky header shadow ---------- */
-  var topbar = document.getElementById('topbar');
-  function onScroll() {
-    if (window.scrollY > 8) topbar.classList.add('scrolled');
-    else topbar.classList.remove('scrolled');
-  }
-  window.addEventListener('scroll', onScroll, { passive: true });
-  onScroll();
-
-  /* ---------- reveal on scroll ---------- */
-  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var revealEls = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
-  if ('IntersectionObserver' in window && !reduced) {
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('in');
-          io.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
-    revealEls.forEach(function (el) { io.observe(el); });
-  } else {
-    revealEls.forEach(function (el) { el.classList.add('in'); });
-  }
-
-  /* ---------- tabs ---------- */
-  var tabs = Array.prototype.slice.call(document.querySelectorAll('[role="tab"]'));
-  function activateTab(tab) {
-    tabs.forEach(function (t) {
-      var selected = t === tab;
-      t.setAttribute('aria-selected', selected ? 'true' : 'false');
-      t.tabIndex = selected ? 0 : -1;
-      var panel = document.getElementById(t.getAttribute('aria-controls'));
-      if (panel) {
-        if (selected) panel.removeAttribute('hidden');
-        else panel.setAttribute('hidden', '');
-      }
-    });
-  }
-  tabs.forEach(function (tab, i) {
-    tab.addEventListener('click', function () { activateTab(tab); });
-    tab.addEventListener('keydown', function (e) {
-      var idx = i;
-      if (e.key === 'ArrowRight') idx = (i + 1) % tabs.length;
-      else if (e.key === 'ArrowLeft') idx = (i - 1 + tabs.length) % tabs.length;
-      else if (e.key === 'Home') idx = 0;
-      else if (e.key === 'End') idx = tabs.length - 1;
-      else return;
-      e.preventDefault();
-      tabs[idx].focus();
-      activateTab(tabs[idx]);
-    });
-  });
-
-  /* ---------- calculator ---------- */
-  var TYPES = {
-    '84AB': { label: '전용 84㎡ A·B', min: 73500, max: 87000, ext: '2,600~3,300만 원', step: 100 },
-    '84C':  { label: '전용 84㎡ C',   min: 70800, max: 84200, ext: '2,600~3,300만 원', step: 100 },
-    '84D':  { label: '전용 84㎡ D',   min: 72600, max: 86500, ext: '2,600~3,300만 원', step: 100 },
-    '84EF': { label: '전용 84㎡ E·F', min: 71800, max: 85400, ext: '2,600~3,300만 원', step: 100 },
-    '103A': { label: '전용 103㎡ A',  min: 91500, max: 105300, ext: '3,500만 원', step: 100 },
-    '103B': { label: '전용 103㎡ B',  min: 88000, max: 103600, ext: '3,500만 원', step: 100 },
-    '112A': { label: '전용 112㎡ A',  min: 104000, max: 119500, ext: '3,800만 원', step: 100 },
-    '128A': { label: '전용 128㎡ A',  min: 117900, max: 135500, ext: '4,300만 원', step: 100 },
-    'PH':   { label: '펜트하우스 200~214㎡', min: 292000, max: 316000, ext: '상담 시 확인', step: 1000 }
-  };
-  var state = { key: '84AB', price: TYPES['84AB'].min };
-
-  var chips = Array.prototype.slice.call(document.querySelectorAll('.calc-chip'));
-  var range = document.getElementById('calcRange');
-  var calcSection = document.getElementById('calc');
-
-  function $(id) { return document.getElementById(id); }
-  function setText(id, value) { var el = $(id); if (el) el.textContent = value; }
-  function comma(n) {
-    return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ',');
-  }
-  function fmt(man) {
-    man = Math.round(man);
-    var eok = Math.floor(man / 10000);
-    var rest = man % 10000;
-    if (eok > 0 && rest > 0) return comma(eok) + '억 ' + comma(rest) + '만 원';
-    if (eok > 0) return comma(eok) + '억 원';
-    return comma(rest) + '만 원';
-  }
-
-  function render() {
-    var t = TYPES[state.key];
-    var price = state.price;
-    var dep = price * 0.05;
-    var depRest = Math.max(dep - 1000, 0);
-    var mid = price * 0.6;
-    var each = mid / 6;
-    var fin = price * 0.35;
-
-    setText('calcTypeName', t.label);
-    setText('calcPrice', fmt(price));
-    setText('outTotal', fmt(price));
-    setText('outDeposit', fmt(dep));
-    setText('outDepositRest', fmt(depRest));
-    setText('outMid', fmt(mid));
-    setText('outMidEach', '회차당 ' + fmt(each) + ' × 6회');
-    setText('outFinal', fmt(fin));
-    if (range) range.setAttribute('aria-valuetext', fmt(price));
-  }
-
-  function selectType(key) {
-    if (!TYPES[key]) return;
-    state.key = key;
-    var t = TYPES[key];
-    state.price = t.min;
-    if (range) {
-      range.min = String(t.min);
-      range.max = String(t.max);
-      range.step = String(t.step || 100);
-      range.value = String(t.min);
-    }
-    chips.forEach(function (chip) {
-      var on = chip.getAttribute('data-type') === key;
-      chip.classList.toggle('active', on);
-      chip.setAttribute('aria-pressed', on ? 'true' : 'false');
-    });
-    setText('calcMin', fmt(t.min));
-    setText('calcMax', fmt(t.max));
-    setText('calcExt', t.ext);
-    var phNote = $('phNote');
-    if (phNote) phNote.hidden = key !== 'PH';
-    render();
-  }
-
-  chips.forEach(function (chip) {
-    chip.addEventListener('click', function () {
-      selectType(chip.getAttribute('data-type'));
-    });
-  });
-
-  if (range) {
-    range.addEventListener('input', function () {
-      state.price = Number(range.value);
-      render();
-    });
-  }
-
-  render();
-
-  /* price list -> calculator */
-  var priceRows = Array.prototype.slice.call(document.querySelectorAll('[data-calc]'));
-  priceRows.forEach(function (row) {
-    row.addEventListener('click', function () {
-      selectType(row.getAttribute('data-calc'));
-      if (calcSection) {
-        calcSection.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'start' });
-      }
-    });
-  });
-
-  /* ---------- FAQ accordion ---------- */
-  var faqItems = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
-  function setFaq(item, open) {
-    item.classList.toggle('open', open);
-    var btn = item.querySelector('.faq-q');
-    var panel = item.querySelector('.faq-a');
-    if (btn) btn.setAttribute('aria-expanded', open ? 'true' : 'false');
-    if (panel) {
-      panel.setAttribute('aria-hidden', open ? 'false' : 'true');
-      panel.toggleAttribute('inert', !open);
-    }
-  }
-  faqItems.forEach(function (item) {
-    var btn = item.querySelector('.faq-q');
-    if (!btn) return;
-    btn.addEventListener('click', function () {
-      var isOpen = item.classList.contains('open');
-      faqItems.forEach(function (other) {
-        if (other !== item && other.classList.contains('open')) setFaq(other, false);
-      });
-      setFaq(item, !isOpen);
-    });
-  });
-})();
-</script>
 </body>
 </html>
