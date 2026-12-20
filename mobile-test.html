@@ -8,5 +8,20 @@ iframe{border:0;background:#fff;width:390px;height:844px;display:block}
 <body>
 <div class="col"><span>hero 390px</span><iframe src="./?v=3#top"></iframe></div>
 <div class="col"><span>reserve 390px</span><iframe src="./?v=3#reserve"></iframe></div>
-<div class="col"><span>footer 390px</span><iframe src="./?v=3#unit"></iframe></div>
+<div class="col"><span>footer 390px</span><iframe id="fr" src="./?v=3"></iframe></div>
+<script>
+var fr = document.getElementById('fr');
+var tries = 0;
+var t = setInterval(function () {
+  tries++;
+  try {
+    var d = fr.contentDocument, w = fr.contentWindow;
+    if (w && d && d.documentElement.scrollHeight > 1000) {
+      w.scrollTo(0, d.documentElement.scrollHeight);
+      if (tries > 10) clearInterval(t);
+    }
+  } catch (e) {}
+  if (tries > 20) clearInterval(t);
+}, 500);
+</script>
 </body></html>
