@@ -2300,14 +2300,14 @@ img { width: 100%; height: auto; display: block; }
 
 
 /* =========================================================
-   ✅ 민희 소장 페이지 추가 스타일 (네이버 폼 예약·관심고객등록)
+   ✅ 민희 소장 페이지 추가 스타일 (관심고객등록·방문예약)
 ========================================================= */
 html { scroll-behavior: smooth; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
 
-/* 관심고객등록 → 네이버 폼 CTA */
+/* 관심고객등록 CTA */
 .mc-cta {
   width: 100%;
   max-width: 900px;
@@ -2370,109 +2370,6 @@ html { scroll-behavior: smooth; }
   .mc-cta__note { font-size: 12px; }
 }
 
-/* 모델하우스 방문예약 → 네이버 폼 임베드 */
-.mh-naver {
-  width: 100%;
-  margin: 0 auto;
-}
-.mh-naver__bar {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-  flex-wrap: wrap;
-  padding: 18px 20px;
-  background: #fff;
-  border: 1px solid rgba(0,0,0,0.08);
-  border-bottom: 0;
-}
-.mh-naver__txt { min-width: 0; flex: 1 1 320px; }
-.mh-naver__txt strong {
-  display: block;
-  font-size: 18px;
-  font-weight: 900;
-  letter-spacing: -0.02em;
-  color: #111;
-}
-.mh-naver__txt span {
-  display: block;
-  margin-top: 4px;
-  font-size: 13px;
-  line-height: 1.55;
-  color: #555;
-  word-break: keep-all;
-}
-.mh-naver__actions {
-  display: flex;
-  gap: 10px;
-  flex-wrap: wrap;
-  flex: 0 1 auto;
-}
-.mh-naver__btn {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 6px;
-  min-height: 52px;
-  padding: 0 24px;
-  border-radius: 999px;
-  background: #6f0512;
-  color: #fff;
-  font-size: 16px;
-  font-weight: 900;
-  letter-spacing: -0.02em;
-  text-align: center;
-  box-shadow: 0 10px 26px rgba(111,5,18,0.28);
-  transition: background 180ms ease, transform 180ms ease;
-}
-.mh-naver__btn:hover { background: #8a0a19; transform: translateY(-1px); }
-.mh-naver__call {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-height: 52px;
-  padding: 0 20px;
-  border: 2px solid #6f0512;
-  border-radius: 999px;
-  background: #fff;
-  color: #6f0512;
-  font-size: 15px;
-  font-weight: 900;
-  text-align: center;
-}
-.mh-naver__call:hover { background: #6f0512; color: #fff; }
-.mh-naver__frameWrap {
-  background: #fff;
-  border: 1px solid rgba(0,0,0,0.08);
-  overflow: hidden;
-}
-.mh-naver__frame {
-  display: block;
-  width: 100%;
-  height: 880px;
-  border: 0;
-  background: #fff;
-}
-.mh-naver__fallback {
-  margin: 10px 0 0;
-  text-align: center;
-  font-size: 12px;
-  line-height: 1.6;
-  color: #666;
-}
-.mh-naver__fallback a {
-  color: #6f0512;
-  font-weight: 800;
-  text-decoration: underline;
-}
-@media (max-width: 900px) {
-  .mh-naver__bar { padding: 16px; gap: 12px; }
-  .mh-naver__txt strong { font-size: 16px; }
-  .mh-naver__actions { width: 100%; flex-direction: column; gap: 8px; }
-  .mh-naver__btn, .mh-naver__call { width: 100%; min-height: 50px; padding: 0 14px; font-size: 15px; }
-  .mh-naver__frame { height: 800px; }
-}
-
 /* 푸터 면책 안내 */
 .footer__note {
   max-width: 860px;
@@ -2489,3 +2386,361 @@ html { scroll-behavior: smooth; }
 /* 모바일 하단 바 링크형 버튼 */
 a.m-btn { text-decoration: none; }
 a.float-btn { text-decoration: none; }
+/* =========================================================
+   ✅ 첫 화면 이벤트 팝업 (2026-12)
+========================================================= */
+.promo-overlay{
+  position: fixed;
+  inset: 0;
+  z-index: 300;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  padding: 16px;
+  background: rgba(0,0,0,0.74);
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+}
+.promo-overlay[hidden]{ display: none; }
+body.promo-open{ overflow: hidden; }
+
+.promo-modal{
+  position: relative;
+  width: min(430px, 84vw);
+  max-height: calc(100svh - 120px);
+  overflow-y: auto;
+  padding: 20px 16px 18px;
+  text-align: center;
+  color: #fff;
+  background-color: #b32801;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='72' viewBox='0 0 72 72'%3E%3Cg fill='none' stroke='%23d64a1b' stroke-width='1.3'%3E%3Cpath d='M36 0L72 36 36 72 0 36Z'/%3E%3Cpath d='M0 0L72 72M72 0L0 72' opacity='.55'/%3E%3Ccircle cx='36' cy='36' r='36'/%3E%3Ccircle cx='0' cy='0' r='36'/%3E%3Ccircle cx='72' cy='0' r='36'/%3E%3Ccircle cx='0' cy='72' r='36'/%3E%3Ccircle cx='72' cy='72' r='36'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 72px 72px;
+  box-shadow: 0 26px 70px rgba(0,0,0,0.55);
+}
+.promo-modal__close{
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 40px;
+  height: 40px;
+  border: 0;
+  border-radius: 999px;
+  background: rgba(30,6,0,0.82);
+  color: #fff;
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 1;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  z-index: 2;
+}
+.promo-modal__logo{
+  width: min(150px, 44%);
+  margin: 2px auto 8px;
+}
+.promo-modal__logo img{
+  filter: brightness(0) invert(1);
+  opacity: 0.96;
+}
+.promo-modal__kicker{
+  margin: 0;
+  font-size: clamp(30px, 10vw, 44px);
+  font-weight: 900;
+  line-height: 1.12;
+  letter-spacing: -0.04em;
+  text-shadow: 0 4px 14px rgba(0,0,0,0.18);
+}
+.promo-modal__title{
+  margin: 0;
+  font-size: clamp(34px, 12.2vw, 52px);
+  font-weight: 900;
+  line-height: 1.12;
+  letter-spacing: -0.045em;
+  text-shadow: 0 4px 14px rgba(0,0,0,0.18);
+}
+.promo-modal__price{
+  margin: 10px 0 16px;
+  color: #ffd200;
+  font-size: clamp(16px, 5.2vw, 22px);
+  font-weight: 900;
+  letter-spacing: -0.04em;
+  text-shadow: 0 2px 8px rgba(0,0,0,0.22);
+}
+.promo-card{
+  position: relative;
+  background: #fef7ed;
+  border-radius: 18px;
+  padding: 14px 11px 15px;
+  text-align: center;
+  color: #231106;
+  box-shadow: 0 10px 24px rgba(60,12,0,0.25);
+  overflow: hidden;
+}
+.promo-card::before,
+.promo-card::after{
+  content: "";
+  position: absolute;
+  top: 66px;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #b32801;
+}
+.promo-card::before{ left: -10px; }
+.promo-card::after{ right: -10px; }
+.promo-card__head{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 2px 0 11px;
+  border-bottom: 2px dashed #e2cdb3;
+  font-size: clamp(18px, 5.6vw, 24px);
+  font-weight: 900;
+  letter-spacing: -0.04em;
+  color: #231106;
+}
+.promo-card__head em{ font-style: normal; color: #c23a12; }
+.promo-card__shield{
+  display: inline-grid;
+  place-items: center;
+  width: 20px;
+  height: 22px;
+  flex: 0 0 20px;
+  border: 2px solid #c23a12;
+  border-radius: 4px 4px 10px 10px;
+  color: #c23a12;
+  font-size: 11px;
+  font-weight: 900;
+  line-height: 1;
+}
+.promo-card__list{
+  list-style: none;
+  margin: 13px 0 0;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+}
+.promo-card__item{
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 9px 11px;
+  border-radius: 999px;
+  background: #ece2d8;
+  color: #2b1a08;
+  font-size: clamp(12.5px, 3.9vw, 16px);
+  font-weight: 800;
+  letter-spacing: -0.045em;
+  line-height: 1.3;
+  text-align: left;
+  word-break: keep-all;
+}
+.promo-card__item em{ font-style: normal; color: #c23a12; }
+.promo-card__item strong{ color: #fff; font-weight: 900; }
+.promo-card__item--top{
+  background: #3f250c;
+  color: #e9d6bd;
+}
+.promo-check{
+  flex: 0 0 22px;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #111;
+  color: #fff;
+  display: inline-grid;
+  place-items: center;
+  font-size: 12px;
+  font-weight: 900;
+  line-height: 1;
+}
+.promo-card__item--top .promo-check{ background: #c8813a; }
+.promo-foot{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.promo-foot__today{
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  user-select: none;
+}
+.promo-foot__today input{
+  width: 22px;
+  height: 22px;
+  margin: 0;
+  accent-color: #fff;
+  cursor: pointer;
+}
+.promo-foot__close{
+  min-width: 86px;
+  height: 42px;
+  padding: 0 18px;
+  border: 0;
+  background: #fff;
+  color: #111;
+  font-size: 15px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+/* =========================================================
+   ✅ 방문예약 폼 (달력·시간 선택 → Google Form 접수) 보정
+========================================================= */
+.sr-only{
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0,0,0,0);
+  white-space: nowrap;
+  border: 0;
+}
+.mh-step{ font-size: 17px; padding: 14px 12px; letter-spacing: -0.02em; }
+.mh-field{ display: block; }
+.mh-grid{ margin-top: 14px; }
+.mh-cal__month{ font-size: 21px; letter-spacing: -0.02em; }
+.mh-cal__nav{ font-size: 22px; font-weight: 900; line-height: 1; color: #111; }
+.mh-cal__nav:disabled{ color: #ccc; cursor: default; }
+.mh-cal__dow{ font-size: 13px; padding: 4px 0; }
+.mh-cal__days{ min-height: 0; }
+.mh-day{
+  border: 0;
+  border-right: 1px solid rgba(0,0,0,0.10);
+  border-bottom: 1px solid rgba(0,0,0,0.10);
+  font: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  color: #111;
+  padding: 0;
+  background: #fff;
+}
+.mh-day:nth-child(7n){ border-right: none; }
+.mh-day.is-disabled{ color: #b9b9b9; background: #f7f7f7; cursor: not-allowed; }
+.mh-day:not(.is-disabled):hover{ background: #f6eaec; }
+.mh-day.is-selected{ background: #6f0512; color: #fff; font-weight: 900; }
+.mh-cal__hint{
+  margin: 0;
+  padding: 9px 12px;
+  border-top: 1px solid rgba(0,0,0,0.08);
+  background: #fff;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: #6f0512;
+  text-align: center;
+}
+.mh-cal__hint.is-selected{ background: #fbf3f4; }
+.mh-time__title{ font-size: 17px; letter-spacing: -0.02em; margin: 2px 0 12px; }
+.mh-time__grid{ grid-template-columns: repeat(2, 1fr); gap: 13px 14px; }
+.mh-radio{ font-size: 15px; gap: 9px; }
+.mh-radio input[type="radio"]{
+  width: 21px;
+  height: 21px;
+  margin: 0;
+  flex: 0 0 21px;
+  accent-color: #6f0512;
+  cursor: pointer;
+}
+.mh-radio input[type="radio"]:checked + span{ font-weight: 900; color: #6f0512; }
+.mh-agree{
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin: 16px 2px 0;
+  font-size: 13px;
+  line-height: 1.55;
+  font-weight: 600;
+  color: #222;
+  cursor: pointer;
+  word-break: keep-all;
+}
+.mh-agree input{
+  width: 19px;
+  height: 19px;
+  margin: 1px 0 0;
+  flex: 0 0 19px;
+  accent-color: #6f0512;
+  cursor: pointer;
+}
+.mh-error{
+  margin: 12px 0 0;
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: #fdecec;
+  color: #b30000;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.5;
+  text-align: center;
+}
+.mh-error[hidden]{ display: none; }
+.mh-submit{
+  width: 100%;
+  max-width: 360px;
+  min-height: 56px;
+  margin: 16px auto 0;
+  padding: 0 18px;
+  font-size: 17px;
+  transition: background 180ms ease;
+}
+.mh-submit:disabled{ opacity: 0.65; cursor: default; }
+.mh-done{
+  margin: 4px auto 0;
+  padding: 26px 18px 24px;
+  background: #fff;
+  border: 1px solid rgba(0,0,0,0.08);
+  border-radius: 12px;
+  text-align: center;
+}
+.mh-done[hidden]{ display: none; }
+.mh-done__icon{
+  width: 54px;
+  height: 54px;
+  margin: 0 auto 12px;
+  border-radius: 50%;
+  background: #6f0512;
+  color: #fff;
+  font-size: 26px;
+  font-weight: 900;
+  display: grid;
+  place-items: center;
+}
+.mh-done__title{ margin: 0 0 10px; font-size: 21px; font-weight: 900; letter-spacing: -0.02em; color: #111; }
+.mh-done__summary{
+  margin: 0 0 12px;
+  padding: 12px 14px;
+  border-radius: 10px;
+  background: #f7f2f3;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.7;
+  color: #222;
+  word-break: keep-all;
+}
+.mh-done__summary b{ color: #6f0512; }
+.mh-done__note{ margin: 0; font-size: 13px; line-height: 1.65; color: #555; word-break: keep-all; }
+.mh-done__note a{ color: #6f0512; font-weight: 900; }
+@media (max-width: 900px){
+  .mh-grid{ gap: 14px; }
+  .mh-time__grid{ grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 360px){
+  .promo-modal{ width: 88vw; padding: 18px 12px 16px; }
+  .promo-card__item{ padding: 8px 9px; gap: 7px; }
+  .promo-check{ flex-basis: 20px; width: 20px; height: 20px; font-size: 11px; }
+  .mh-time__grid{ gap: 11px 8px; }
+  .mh-radio{ font-size: 14px; }
+}

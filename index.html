@@ -19,13 +19,39 @@
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="canonical" href="https://kmh050100-dot.github.io/champions-city/" />
 
-  <link rel="stylesheet" href="./assets/css/style.css?v=3" />
-  <link rel="stylesheet" href="./assets/css/section-nav.css?v=3" />
-  <link rel="stylesheet" href="./assets/css/hero-content.css?v=3" />
-  <script src="./assets/js/app.js?v=3" defer></script>
-  <script src="./assets/js/section-nav.js?v=3" defer></script>
+  <link rel="stylesheet" href="./assets/css/style.css?v=4" />
+  <link rel="stylesheet" href="./assets/css/section-nav.css?v=4" />
+  <link rel="stylesheet" href="./assets/css/hero-content.css?v=4" />
+  <script src="./assets/js/app.js?v=4" defer></script>
+  <script src="./assets/js/section-nav.js?v=4" defer></script>
 </head>
 <body>
+
+  <!-- ===== 첫 화면 이벤트 팝업 ===== -->
+  <div class="promo-overlay" id="promoModal" hidden>
+    <div class="promo-modal" role="dialog" aria-modal="true" aria-labelledby="promoTitle">
+      <button class="promo-modal__close" type="button" aria-label="팝업 닫기" data-promo-close>×</button>
+      <div class="promo-modal__logo"><img src="./assets/images/logo.png" alt="ALL NEW CHAMPIONS CITY" /></div>
+      <p class="promo-modal__kicker">선착순</p>
+      <h2 class="promo-modal__title" id="promoTitle">동·호 지정<br />계약중</h2>
+      <p class="promo-modal__price">[동·호지정 계약금 500만원]</p>
+
+      <div class="promo-card">
+        <div class="promo-card__head"><span class="promo-card__shield" aria-hidden="true">✓</span> 계약조건 <em>안심보장제</em></div>
+        <ul class="promo-card__list">
+          <li class="promo-card__item promo-card__item--top"><span class="promo-check" aria-hidden="true">✓</span><span><strong>더현대 광주</strong>를 품은 복합도시</span></li>
+          <li class="promo-card__item"><span class="promo-check" aria-hidden="true">✓</span><span>광주 최대규모 <em>리조트형 커뮤니티</em></span></li>
+          <li class="promo-card__item"><span class="promo-check" aria-hidden="true">✓</span><span><em>3,216세대</em> 광주 최대규모 (단일단지 기준)</span></li>
+          <li class="promo-card__item"><span class="promo-check" aria-hidden="true">✓</span><span><em>896조</em> 호남 반도체클러스터</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="promo-foot">
+      <label class="promo-foot__today"><input type="checkbox" id="promoHideToday" /> 오늘 하루 보지 않기</label>
+      <button class="promo-foot__close" type="button" data-promo-close>닫기</button>
+    </div>
+  </div>
 
   <!-- ===== TOP BAR ===== -->
   <header class="topbar" id="topbar">
@@ -72,7 +98,7 @@
     <a class="hero__scroll" href="#section01" aria-label="아래로 스크롤"><span>SCROLL</span><i></i></a>
   </section>
 
-  <!-- ===== 관심고객등록 (네이버 폼 연결) ===== -->
+  <!-- ===== 관심고객등록 ===== -->
   <section class="inline-resv inline-resv--first main-customer-form" aria-label="관심고객등록">
     <div class="main-customer-card">
       <div class="main-customer-heading">
@@ -84,12 +110,12 @@
       </div>
 
       <div class="mc-cta">
-        <a class="mc-cta__primary" href="https://naver.me/FCZmp8B1" target="_blank" rel="noopener">네이버 폼으로 관심고객등록하기 <span aria-hidden="true">↗</span></a>
+        <a class="mc-cta__primary" href="#reserve">방문예약 신청하기 <span aria-hidden="true">↓</span></a>
         <div class="mc-cta__sub">
           <a class="mc-cta__ghost" href="tel:062-650-6188">전화 상담 062-650-6188</a>
           <a class="mc-cta__ghost" href="sms:062-650-6188">문자 문의</a>
         </div>
-        <p class="mc-cta__note">버튼을 누르면 <strong>네이버 폼</strong>이 새 창으로 열립니다. 성함·연락처·방문일자를 남겨 주시면 확인 후 연락드립니다.</p>
+        <p class="mc-cta__note">아래 <strong>모델하우스 방문예약</strong>에서 원하시는 방문 날짜와 시간을 선택해 신청하시면 확인 후 연락드립니다.</p>
       </div>
     </div>
   </section>
@@ -115,7 +141,7 @@
     </div>
   </section>
 
-  <!-- ===== 모델하우스 방문예약 (네이버 폼 임베드) ===== -->
+  <!-- ===== 모델하우스 방문예약 (자체 달력·시간 선택 → Google Form 접수) ===== -->
   <section class="mh-resv" id="reserve" aria-label="방문예약신청">
     <div class="mh-resv__inner">
       <h2 class="mh-resv__title">모델하우스 방문예약</h2>
@@ -141,28 +167,77 @@
         </div>
       </div>
 
-      <div class="mh-naver">
-        <div class="mh-naver__bar">
-          <div class="mh-naver__txt">
-            <strong>온라인 방문예약 · 네이버 폼</strong>
-            <span>아래 신청서에서 바로 접수하시거나, 버튼을 눌러 새 창에서 작성하실 수 있습니다.</span>
-          </div>
-          <div class="mh-naver__actions">
-            <a class="mh-naver__btn" href="https://naver.me/FCZmp8B1" target="_blank" rel="noopener">네이버 폼으로 방문예약하기 <span aria-hidden="true">↗</span></a>
-            <a class="mh-naver__call" href="tel:062-650-6188">전화 상담 062-650-6188</a>
-          </div>
-        </div>
+      <div class="mh-form" id="reserveFormWrap">
+        <form id="reserveForm" novalidate>
+          <div class="mh-step">01. 정보입력</div>
 
-        <div class="mh-naver__frameWrap">
-          <iframe
-            class="mh-naver__frame"
-            src="https://naver.me/FCZmp8B1"
-            title="올 뉴 챔피언스시티 1차 모델하우스 방문예약 신청 (네이버 폼)"
-            loading="lazy">
-            이 브라우저에서는 신청서를 바로 표시할 수 없습니다. <a href="https://naver.me/FCZmp8B1" target="_blank" rel="noopener">새 창에서 방문예약 폼 열기</a>
-          </iframe>
+          <div class="mh-fields">
+            <label class="mh-field">
+              <span class="sr-only">성함</span>
+              <input class="mh-input" type="text" id="resName" name="name" placeholder="성함" autocomplete="name" maxlength="30" required />
+            </label>
+            <label class="mh-field">
+              <span class="sr-only">연락처</span>
+              <input class="mh-input" type="tel" id="resPhone" name="phone" placeholder="연락처('-' 없이 입력)" inputmode="numeric" autocomplete="tel" maxlength="11" required />
+            </label>
+          </div>
+
+          <div class="mh-grid">
+            <div class="mh-cal" id="reserveCalendar">
+              <div class="mh-cal__head">
+                <button type="button" class="mh-cal__nav" id="calPrev" aria-label="이전 달">«</button>
+                <div class="mh-cal__month" id="calMonth" aria-live="polite">2026년 12월</div>
+                <button type="button" class="mh-cal__nav" id="calNext" aria-label="다음 달">»</button>
+              </div>
+              <div class="mh-cal__wrap">
+                <div class="mh-cal__dow" aria-hidden="true">
+                  <span>일</span><span>월</span><span>화</span><span>수</span><span>목</span><span>금</span><span>토</span>
+                </div>
+                <div class="mh-cal__days" id="calDays" role="group" aria-label="방문 날짜 선택"></div>
+              </div>
+              <p class="mh-cal__hint" id="calHint">날짜를 선택해 주세요.</p>
+            </div>
+
+            <div class="mh-time" id="reserveTime">
+              <div class="mh-time__title">예약시간 선택</div>
+              <div class="mh-time__grid" id="timeGrid" role="radiogroup" aria-label="예약시간 선택">
+                <label class="mh-radio"><input type="radio" name="visitTime" value="10:00" /><span>10:00</span></label>
+                <label class="mh-radio"><input type="radio" name="visitTime" value="10:30" /><span>10:30</span></label>
+                <label class="mh-radio"><input type="radio" name="visitTime" value="11:00" /><span>11:00</span></label>
+                <label class="mh-radio"><input type="radio" name="visitTime" value="11:30" /><span>11:30</span></label>
+                <label class="mh-radio"><input type="radio" name="visitTime" value="12:00" /><span>12:00</span></label>
+                <label class="mh-radio"><input type="radio" name="visitTime" value="12:30" /><span>12:30</span></label>
+                <label class="mh-radio"><input type="radio" name="visitTime" value="13:00" /><span>13:00</span></label>
+                <label class="mh-radio"><input type="radio" name="visitTime" value="13:30" /><span>13:30</span></label>
+                <label class="mh-radio"><input type="radio" name="visitTime" value="14:00" /><span>14:00</span></label>
+                <label class="mh-radio"><input type="radio" name="visitTime" value="14:30" /><span>14:30</span></label>
+                <label class="mh-radio"><input type="radio" name="visitTime" value="15:00" /><span>15:00</span></label>
+                <label class="mh-radio"><input type="radio" name="visitTime" value="15:30" /><span>15:30</span></label>
+                <label class="mh-radio"><input type="radio" name="visitTime" value="16:00" /><span>16:00</span></label>
+                <label class="mh-radio"><input type="radio" name="visitTime" value="16:30" /><span>16:30</span></label>
+                <label class="mh-radio"><input type="radio" name="visitTime" value="17:00" /><span>17:00</span></label>
+                <label class="mh-radio"><input type="radio" name="visitTime" value="17:30" /><span>17:30</span></label>
+                <label class="mh-radio"><input type="radio" name="visitTime" value="18:00" /><span>18:00</span></label>
+              </div>
+            </div>
+          </div>
+
+          <label class="mh-agree">
+            <input type="checkbox" id="resAgree" name="agree" required />
+            <span>개인정보 수집·이용에 동의합니다. (성함·연락처·방문일시는 방문예약 접수 및 상담 안내 목적으로만 사용합니다.)</span>
+          </label>
+
+          <p class="mh-error" id="resError" role="alert" hidden></p>
+
+          <button class="mh-submit" type="submit" id="resSubmit">방문예약 신청하기</button>
+        </form>
+
+        <div class="mh-done" id="resDone" hidden>
+          <div class="mh-done__icon" aria-hidden="true">✓</div>
+          <h3 class="mh-done__title">방문예약 신청이 접수되었습니다</h3>
+          <p class="mh-done__summary" id="resDoneSummary"></p>
+          <p class="mh-done__note">확인 후 남겨주신 연락처로 연락드립니다.<br />급한 문의는 <a href="tel:062-650-6188">062-650-6188</a>로 전화 주세요.</p>
         </div>
-        <p class="mh-naver__fallback">신청서가 화면에 보이지 않으면 <a href="https://naver.me/FCZmp8B1" target="_blank" rel="noopener">여기에서 네이버 폼 새창으로 열기</a>를 눌러 주세요.</p>
       </div>
     </div>
   </section>
@@ -218,12 +293,12 @@
         </div>
 
         <div class="mc-cta">
-          <a class="mc-cta__primary" href="https://naver.me/FCZmp8B1" target="_blank" rel="noopener">네이버 폼으로 관심고객등록하기 <span aria-hidden="true">↗</span></a>
+          <a class="mc-cta__primary" href="#reserve">방문예약 신청하기 <span aria-hidden="true">↓</span></a>
           <div class="mc-cta__sub">
             <a class="mc-cta__ghost" href="tel:062-650-6188">전화 상담 062-650-6188</a>
             <a class="mc-cta__ghost" href="sms:062-650-6188">문자 문의</a>
           </div>
-          <p class="mc-cta__note">버튼을 누르면 <strong>네이버 폼</strong>이 새 창으로 열립니다. 성함·연락처·방문일자를 남겨 주시면 확인 후 연락드립니다.</p>
+          <p class="mc-cta__note">위 <strong>모델하우스 방문예약</strong>에서 원하시는 방문 날짜와 시간을 선택해 신청하시면 확인 후 연락드립니다.</p>
         </div>
       </div>
     </section>
