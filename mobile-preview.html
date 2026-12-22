@@ -24,16 +24,16 @@
   <button type="button" id="btnTime">시간 선택·동의·버튼으로 스크롤</button>
 </div>
 <div class="frames">
-  <div class="frame"><iframe id="f1" src="./index.html"></iframe><div class="cap">첫 화면(팝업)</div></div>
-  <div class="frame"><iframe id="f2" src="./index.html#reserve"></iframe><div class="cap">방문예약</div></div>
+  <div class="frame"><iframe id="f1" src="./index.html?pv=5"></iframe><div class="cap">첫 화면(팝업)</div></div>
+  <div class="frame"><iframe id="f2" src="./index.html?pv=5#reserve"></iframe><div class="cap">방문예약</div></div>
 </div>
 <script>
   var KEY = 'championscity_promo_hide_date';
   function frame(id){ return document.getElementById(id); }
   document.getElementById('btnReset').addEventListener('click', function(){
     try { localStorage.removeItem(KEY); } catch(e){}
-    frame('f1').contentWindow.location.href = './index.html?m=1';
-    frame('f2').contentWindow.location.href = './index.html?m=2#reserve';
+    frame('f1').contentWindow.location.href = './index.html?pv=5&m=1';
+    frame('f2').contentWindow.location.href = './index.html?pv=5&m=2#reserve';
   });
   document.getElementById('btnClose').addEventListener('click', function(){
     ['f1','f2'].forEach(function(id){
