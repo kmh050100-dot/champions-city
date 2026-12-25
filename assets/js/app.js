@@ -306,7 +306,7 @@ function initReservation(){
           submitBtn.disabled = false;
           submitBtn.textContent = '방문예약 신청하기';
         }
-        showError('접수 중 오류가 발생했습니다. 잠시 후 다시 시도하시거나 1533-6895로 전화 주세요.');
+        showError('접수 중 오류가 발생했습니다. 잠시 후 다시 시도하시거나 010-3204-0100로 전화 주세요.');
       });
   });
 
